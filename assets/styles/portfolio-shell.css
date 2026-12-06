@@ -99,6 +99,53 @@
     radial-gradient(ellipse at 78% 4%, color-mix(in srgb, var(--shell-accent) 12%, transparent), transparent 38rem),
     var(--shell-ink);
   color: var(--shell-text);
+  position: relative;
+  isolation: isolate;
+  overflow-x: clip;
+}
+
+/* Ambient observatory layer: quiet motion, distant stars, and instrument-like signal rings. */
+.portfolio-page::before,
+.portfolio-page::after {
+  position: fixed;
+  z-index: -1;
+  inset: 0;
+  pointer-events: none;
+  content: "";
+}
+
+.portfolio-page::before {
+  opacity: .58;
+  background:
+    radial-gradient(circle at 12% 18%, #d9c6ff 0 1px, transparent 1.5px) 0 0 / 137px 173px,
+    radial-gradient(circle at 74% 38%, #8fe6ff 0 1px, transparent 1.45px) 0 0 / 211px 197px,
+    radial-gradient(circle at 41% 82%, #f5b6e9 0 .8px, transparent 1.35px) 0 0 / 181px 241px;
+  animation: star-drift 36s linear infinite;
+}
+
+.portfolio-page::after {
+  inset: -18rem -22rem auto auto;
+  width: min(68rem, 125vw);
+  height: min(68rem, 125vw);
+  border: 1px solid color-mix(in srgb, var(--shell-accent) 11%, transparent);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 4rem color-mix(in srgb, var(--shell-accent) 3%, transparent),
+    0 0 0 11rem color-mix(in srgb, #8fe6ff 3%, transparent);
+  transform: rotate(-19deg);
+  animation: orbital-drift 42s ease-in-out infinite alternate;
+}
+
+.portfolio-page .home-toolbar::after {
+  position: absolute;
+  right: max(1rem, calc((100vw - 75rem) / 2));
+  bottom: -1px;
+  width: 4.5rem;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--shell-accent), transparent);
+  box-shadow: 0 0 .6rem var(--shell-accent);
+  content: "";
+  animation: signal-pulse 4.5s ease-in-out infinite;
 }
 
 .portfolio-page .home-toolbar {
@@ -145,6 +192,35 @@ body.portfolio-page[data-design-page] main > .hero:has(> .cinematic-stage) {
     radial-gradient(ellipse at 90% 18%, color-mix(in srgb, var(--shell-accent) 17%, transparent), transparent 60%),
     linear-gradient(145deg, #171421, var(--shell-ink));
   box-shadow: inset 0 1px #ffffff12, 0 1rem 2.5rem #0005;
+  position: relative;
+  overflow: hidden;
+}
+
+.portfolio-page main > :is(.hero, .portfolio-hero)::after {
+  position: absolute;
+  right: 1.6rem;
+  bottom: 1.4rem;
+  width: 3.3rem;
+  height: 3.3rem;
+  border: 1px solid color-mix(in srgb, var(--shell-accent) 34%, transparent);
+  border-radius: 50%;
+  box-shadow: 0 0 0 .45rem color-mix(in srgb, var(--shell-accent) 4%, transparent), inset 0 0 1rem color-mix(in srgb, var(--shell-accent) 8%, transparent);
+  opacity: .8;
+  content: "";
+  pointer-events: none;
+}
+
+.portfolio-page main > :is(.hero, .portfolio-hero)::before {
+  position: absolute;
+  right: 3.15rem;
+  bottom: 2.98rem;
+  width: .45rem;
+  height: .45rem;
+  border-radius: 50%;
+  background: var(--shell-accent);
+  box-shadow: 0 0 .8rem var(--shell-accent);
+  content: "";
+  pointer-events: none;
 }
 
 .portfolio-page main > :is(.hero, .portfolio-hero) h1 {
@@ -350,11 +426,32 @@ html:has(.mobile-drawer[open]) { overflow: hidden; }
 }
 
 @media (prefers-reduced-motion: no-preference) {
+  @keyframes star-drift {
+    from { background-position: 0 0, 0 0, 0 0; }
+    to { background-position: 137px 173px, -211px 197px, 181px -241px; }
+  }
+
+  @keyframes orbital-drift {
+    from { transform: rotate(-19deg) translate3d(0, 0, 0); }
+    to { transform: rotate(-11deg) translate3d(-2rem, 1rem, 0); }
+  }
+
+  @keyframes signal-pulse {
+    0%, 100% { opacity: .35; transform: scaleX(.7); }
+    50% { opacity: 1; transform: scaleX(1); }
+  }
+
   .mobile-drawer[open] { animation: mobile-drawer-in .24s cubic-bezier(.2,.8,.2,1) both; }
 
   @keyframes mobile-drawer-in {
     from { transform: translateX(100%); }
   }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .portfolio-page::before,
+  .portfolio-page::after,
+  .portfolio-page .home-toolbar::after { animation: none; }
 }
 
 @media (max-width: 679px) {
@@ -571,4 +668,46 @@ footer.portfolio-footer {
 
 @media print {
   footer.portfolio-footer { display: none; }
+}
+
+body.portfolio-page[data-design-page] main > :is(.hero, .portfolio-hero):has(> .cinematic-stage) {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  grid-template-columns: minmax(0, 1fr);
+  padding-bottom: clamp(4.75rem, 8vw, 6.25rem);
+}
+
+body.portfolio-page[data-design-page] main > :is(.hero, .portfolio-hero):has(> .cinematic-stage) > :not(.cinematic-stage) {
+  position: relative;
+  z-index: 1;
+}
+
+body.portfolio-page[data-design-page] main > :is(.hero, .portfolio-hero) > .cinematic-stage {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: min(75%, 30rem);
+  aspect-ratio: auto;
+  isolation: auto;
+}
+
+.portfolio-page main > :is(.hero, .portfolio-hero) > .cinematic-stage :is(img, canvas) {
+  object-position: left center;
+  mix-blend-mode: screen;
+  opacity: .32;
+}
+
+.portfolio-page main > :is(.hero, .portfolio-hero) .cinematic-motion {
+  inset: auto auto 1rem 1rem;
+  z-index: 2;
+}
+
+.portfolio-page[data-design-page="about"] .portrait-stage {
+  border: 0;
+  border-radius: 0;
+  background: none;
+}
+
+.portfolio-page[data-design-page="about"] .portrait-stage img.cinematic-portrait {
+  object-position: left bottom;
 }
