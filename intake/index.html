@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project Intake | Robbie Calvin</title>
+  <meta name="description" content="Tell Robbie Calvin what you are building and receive a focused project scope, estimate, quote and payment plan.">
+  <link rel="canonical" href="https://robbiecalvin.com/intake/">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Project Intake | Robbie Calvin">
+  <meta property="og:description" content="A simple, guided way to scope your next website, product, WordPress, SEO or growth project.">
+  <meta property="og:url" content="https://robbiecalvin.com/intake/">
+  <meta property="og:site_name" content="Robbie Calvin">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body data-palette="royal-amethyst">
+  <div id="rch-mount"></div>
+  <script src="../assets/js/robbie-header.js" defer></script>
+
+  <main class="intake-page">
+    <section class="intake-hero">
+      <div class="intake-container intake-hero-grid">
+        <div>
+          <p class="intake-eyebrow"><span></span> A clearer way to get started</p>
+          <h1>Let’s work out<br><em>what comes next.</em></h1>
+          <p class="intake-lead">Answer a few focused questions. Your path will adapt as you go, and you’ll finish with a clear scope, estimate, payment plan, and next step.</p>
+        </div>
+        <aside class="intake-trust">
+          <span class="intake-trust-number">01—05</span>
+          <strong>One decision at a time.</strong>
+          <p>No giant form. No vague “we’ll get back to you.”</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="intake-shell intake-container" aria-labelledby="intake-heading">
+      <div class="intake-progress" aria-label="Questionnaire progress">
+        <div class="intake-progress-bar"><span id="progress-fill"></span></div>
+        <div class="intake-progress-meta"><span id="step-label">Step 1 of 5</span><span id="progress-percent">20%</span></div>
+      </div>
+
+      <div class="intake-layout">
+        <form id="intake-form" novalidate>
+          <div class="intake-step is-active" data-step="1">
+            <p class="intake-kicker">First, the direction</p>
+            <h2 id="intake-heading">What would you like help with?</h2>
+            <p class="intake-helper">Choose the closest fit. You can explain the nuance later.</p>
+            <div class="intake-options intake-options-wide">
+              <label class="intake-option"><input type="radio" name="service" value="landing" data-label="$100 Landing Page"><span><b>$100 Landing Page</b><small>One focused, mobile-ready page.</small></span></label>
+              <label class="intake-option"><input type="radio" name="service" value="wordpress" data-label="WordPress Management"><span><b>WordPress Management</b><small>Build, maintain, secure, and improve.</small></span></label>
+              <label class="intake-option"><input type="radio" name="service" value="seo" data-label="SEO + AEO"><span><b>SEO + AEO</b><small>Get found, understood, and recommended.</small></span></label>
+              <label class="intake-option"><input type="radio" name="service" value="vibe" data-label="Vibe Coding"><span><b>Vibe Coding</b><small>Learn or build with AI-assisted development.</small></span></label>
+              <label class="intake-option"><input type="radio" name="service" value="plugin" data-label="Plugin / WooCommerce Work"><span><b>Plugin / WooCommerce Work</b><small>Tools, catalogue workflows, and store operations.</small></span></label>
+              <label class="intake-option"><input type="radio" name="service" value="custom" data-label="Custom Website or Product"><span><b>Custom Website or Product</b><small>A larger or more unusual project.</small></span></label>
+            </div>
+          </div>
+
+          <div class="intake-step" data-step="2">
+            <p class="intake-kicker">Shape the scope</p>
+            <h2>What would success look like?</h2>
+            <p class="intake-helper" id="scope-helper">A little context helps me keep the recommendation useful.</p>
+            <div id="dynamic-questions"></div>
+            <label class="intake-field"><span>Tell me the short version</span><textarea name="brief" rows="5" placeholder="What are you trying to make easier, clearer, or possible?"></textarea></label>
+          </div>
+
+          <div class="intake-step" data-step="3">
+            <p class="intake-kicker">Timing and investment</p>
+            <h2>What shape should the project take?</h2>
+            <div class="intake-fields-two">
+              <label class="intake-field"><span>When would you like to begin?</span><select name="timing"><option value="asap">As soon as possible</option><option value="month">Within the next month</option><option value="quarter">Within the next 1–3 months</option><option value="exploring">I’m exploring for now</option></select></label>
+              <label class="intake-field"><span>What range feels realistic?</span><select name="budget"><option value="starter">Under $500 CAD</option><option value="growth">$500–$1,500 CAD</option><option value="serious">$1,500–$4,000 CAD</option><option value="custom">$4,000+ CAD</option><option value="unsure">I’m not sure yet</option></select></label>
+            </div>
+            <div class="intake-note"><strong>How payment works</strong><p id="payment-note">We’ll show you whether this recommendation is paid upfront or starts with a deposit before you reach the final review.</p></div>
+          </div>
+
+          <div class="intake-step" data-step="4">
+            <p class="intake-kicker">Make it yours</p>
+            <h2>Where should the reply go?</h2>
+            <div class="intake-fields-two">
+              <label class="intake-field"><span>Your name</span><input name="name" autocomplete="name" required></label>
+              <label class="intake-field"><span>Email address</span><input name="email" type="email" autocomplete="email" required></label>
+            </div>
+            <label class="intake-field"><span>Website or useful link <small>(optional)</small></span><input name="website" type="url" placeholder="https://"></label>
+            <label class="intake-consent"><input type="checkbox" name="consent" required><span>I’m happy for Robbie to use these details to respond about this project.</span></label>
+          </div>
+
+          <div class="intake-step" data-step="5">
+            <p class="intake-kicker">Your project snapshot</p>
+            <h2>Here’s the clearest next step.</h2>
+            <div id="review-summary" class="review-summary"></div>
+            <div class="intake-payment-placeholder"><span>Secure Stripe checkout</span><strong id="payment-cta-label">Your payment total will appear here</strong><p id="payment-copy">Your payment will open in Stripe Checkout. Your card details never pass through this site.</p></div>
+          </div>
+
+          <div class="intake-actions"><button type="button" class="intake-back" id="back-button">Back</button><button type="button" class="intake-next" id="next-button">Continue <span>→</span></button></div>
+        </form>
+
+        <aside class="intake-sidebar"><p class="intake-sidebar-label">LIVE SUMMARY</p><div id="live-summary"><span>Select a direction to begin.</span></div><div class="intake-sidebar-foot">Your answers stay in this browser until you submit the final step.</div></aside>
+      </div>
+    </section>
+  </main>
+
+  <div id="rcf-mount"></div>
+  <script src="../assets/js/robbie-footer.js" defer></script>
+  <script src="./script.js" defer></script>
+</body>
+</html>
