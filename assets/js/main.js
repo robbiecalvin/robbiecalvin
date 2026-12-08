@@ -328,6 +328,16 @@
             transition: transform .4s var(--rch-ease);
         }
 
+        #rch-root .rch-logo-image {
+            position: relative;
+            z-index: 1;
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            padding: 5px;
+        }
+
         #rch-root .rch-logo::before {
             content: "";
             position: absolute;
@@ -1334,10 +1344,14 @@
                         class="rch-brand"
                         aria-label="Robbie Calvin homepage">
 
-                        <div class="rch-logo"
-                            aria-hidden="true">
+                        <div class="rch-logo">
 
-                            <span>RC<b>.</b></span>
+                            <img
+                                class="rch-logo-image"
+                                src="/assets/images/robbie-calvin-cube-logo.png"
+                                alt="Robbie Calvin"
+                                width="43"
+                                height="43">
 
                         </div>
 

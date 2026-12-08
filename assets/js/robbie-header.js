@@ -326,6 +326,16 @@
             transition: transform .4s var(--rch-ease);
         }
 
+        #rch-root .rch-logo-image {
+            position: relative;
+            z-index: 1;
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            padding: 5px;
+        }
+
         #rch-root .rch-logo::before {
             content: "";
             position: absolute;
@@ -1332,10 +1342,14 @@
                         class="rch-brand"
                         aria-label="Robbie Calvin homepage">
 
-                        <div class="rch-logo"
-                            aria-hidden="true">
+                        <div class="rch-logo">
 
-                            <span>RC<b>.</b></span>
+                            <img
+                                class="rch-logo-image"
+                                src="/assets/images/robbie-calvin-cube-logo.png"
+                                alt="Robbie Calvin"
+                                width="43"
+                                height="43">
 
                         </div>
 
@@ -1598,3 +1612,742 @@
                         Open
 
                     </div>
+
+                </div>
+
+            </section>
+
+        `;
+
+        /* ==========================================
+           MOUNT
+           ========================================== */
+
+        const mount = document.getElementById("rch-mount");
+
+        if (mount) {
+
+            mount.replaceChildren(root);
+
+        } else {
+
+            document.body.prepend(root);
+
+        }
+
+        const $ = selector => root.querySelector(selector);
+
+        const $$ = selector =>
+            [...root.querySelectorAll(selector)];
+
+        const header = $("#rch-header");
+        const menu = $("#rch-menu");
+        const overlay = $("#rch-overlay");
+        const command = $("#rch-command");
+        const searchInput = $("#rch-search-input");
+        const results = $("#rch-results");
+        const menuButton = $("#rch-menu-button");
+
+        const motion = matchMedia(
+            "(prefers-reduced-motion: reduce)"
+        );
+
+        const finePointer = matchMedia("(pointer:fine)");
+
+        /* ==========================================
+           WORDPRESS ADMIN BAR SUPPORT
+           ========================================== */
+
+        function updateOffset() {
+
+            const adminBar =
+                document.getElementById("wpadminbar");
+
+            let offset = 0;
+
+            if (adminBar) {
+
+                const rect =
+                    adminBar.getBoundingClientRect();
+
+                offset = Math.max(0, rect.bottom);
+
+            }
+
+            root.style.setProperty(
+                "--rch-offset",
+                offset + "px"
+            );
+
+        }
+
+        updateOffset();
+
+        window.addEventListener("resize",updateOffset);
+
+        /* ==========================================
+           DYNAMIC PAGE PALETTES
+           ========================================== */
+
+        const palettes = {
+
+            "solar-gold": ["#ffc857","255,200,87"],
+
+            "platinum-lavender": ["#c4a5ff","196,165,255"],
+
+            "crimson-ruby": ["#ff657d","255,101,125"],
+
+            "rose-gold": ["#edb1a5","237,177,165"],
+
+            "emerald-jade": ["#66e5b0","102,229,176"],
+
+            "electric-sapphire": ["#6ab7ff","106,183,255"],
+
+            "royal-amethyst": ["#a855f7","168,85,247"],
+
+            "glacial-mint": ["#99f6e4","153,246,228"],
+
+            "burnished-copper": ["#d49563","212,149,99"],
+
+            "midnight-cobalt": ["#6366f1","99,102,241"],
+
+            "magenta-rose": ["#f472b6","244,114,182"],
+
+            "champagne-bronze": ["#d7b98e","215,185,142"],
+
+            "arctic-titanium": ["#b8c7d9","184,199,217"],
+
+            "golden-lime": ["#c5e86c","197,232,108"]
+
+        };
+
+        function applyPalette() {
+
+            const paletteName =
+                document.body.dataset.palette ||
+                document.documentElement.dataset.palette;
+
+            const palette = palettes[paletteName];
+
+            root.style.setProperty(
+                "--rch-accent",
+                palette ? palette[0] : CONFIG.accent
+            );
+
+            root.style.setProperty(
+                "--rch-rgb",
+                palette ? palette[1] : CONFIG.accentRGB
+            );
+
+        }
+
+        applyPalette();
+
+        if ("MutationObserver" in window) {
+
+            const paletteObserver =
+                new MutationObserver(applyPalette);
+
+            [document.body,document.documentElement]
+                .forEach(element => {
+
+                    paletteObserver.observe(element,{
+                        attributes: true,
+                        attributeFilter: ["data-palette"]
+                    });
+
+                });
+
+        }
+
+        /* ==========================================
+           OVERLAY MANAGEMENT
+           ========================================== */
+
+        let activeDialog = null;
+        let previousFocus = null;
+        let previousOverflow = "";
+        let closeTimer = null;
+        let inertElements = [];
+
+        function disableBackground() {
+
+            let branch = root;
+
+            while (branch && branch !== document.body) {
+
+                const parent = branch.parentElement;
+
+                if (!parent) break;
+
+                [...parent.children].forEach(element => {
+
+                    if (
+                        element !== branch &&
+                        !element.inert &&
+                        !["SCRIPT","STYLE","LINK"].includes(
+                            element.tagName
+                        )
+                    ) {
+
+                        element.inert = true;
+                        inertElements.push(element);
+
+                    }
+
+                });
+
+                branch = parent;
+
+            }
+
+            [header,$(".rch-rail")].filter(Boolean)
+                .forEach(element => {
+
+                    if (!element.inert) {
+
+                        element.inert = true;
+                        inertElements.push(element);
+
+                    }
+
+                });
+
+        }
+
+        function restoreBackground() {
+
+            inertElements.forEach(element => {
+                element.inert = false;
+            });
+
+            inertElements = [];
+
+        }
+
+        function showDialog(dialog) {
+
+            clearTimeout(closeTimer);
+
+            if (!activeDialog) {
+
+                previousFocus = document.activeElement;
+
+                previousOverflow =
+                    document.body.style.overflow;
+
+                document.body.style.overflow = "hidden";
+
+                disableBackground();
+
+            }
+
+            [menu,command].forEach(element => {
+
+                element.classList.remove("rch-open");
+                element.hidden = element !== dialog;
+
+            });
+
+            activeDialog = dialog;
+
+            overlay.hidden = false;
+            dialog.hidden = false;
+
+            header.classList.remove("rch-hidden");
+
+            menuButton.setAttribute(
+                "aria-expanded",
+                String(dialog === menu)
+            );
+
+            requestAnimationFrame(() => {
+
+                if (activeDialog !== dialog) return;
+
+                overlay.classList.add("rch-open");
+                dialog.classList.add("rch-open");
+
+                if (dialog === command) {
+
+                    searchInput.focus();
+
+                } else {
+
+                    $("#rch-menu-close").focus();
+
+                }
+
+            });
+
+        }
+
+        function closeDialog() {
+
+            if (!activeDialog) return;
+
+            const closingDialog = activeDialog;
+
+            activeDialog = null;
+
+            closingDialog.classList.remove("rch-open");
+            overlay.classList.remove("rch-open");
+
+            menuButton.setAttribute(
+                "aria-expanded","false"
+            );
+
+            document.body.style.overflow =
+                previousOverflow;
+
+            restoreBackground();
+
+            if (previousFocus && previousFocus.isConnected) {
+                previousFocus.focus();
+            }
+
+            closeTimer = setTimeout(() => {
+
+                if (activeDialog) return;
+
+                closingDialog.hidden = true;
+                overlay.hidden = true;
+
+            },motion.matches ? 0 : 500);
+
+        }
+
+        menuButton.addEventListener("click",() => {
+
+            showDialog(menu);
+
+        });
+
+        $("#rch-menu-close")
+            .addEventListener("click",closeDialog);
+
+        $("#rch-search-close")
+            .addEventListener("click",closeDialog);
+
+        overlay.addEventListener("click",closeDialog);
+
+        menu.addEventListener("click",event => {
+
+            if (event.target.closest("a")) {
+                closeDialog();
+            }
+
+        });
+
+        /* ==========================================
+           COMMAND PALETTE SEARCH
+           ========================================== */
+
+        let selectedIndex = 0;
+        let filteredPages = [];
+
+        function renderResults(query = "") {
+
+            const terms = query.toLowerCase()
+                .trim()
+                .split(/\s+/)
+                .filter(Boolean);
+
+            filteredPages = PAGES.filter(page => {
+
+                const haystack = [
+                    page.name,
+                    page.category,
+                    page.description
+                ].join(" ").toLowerCase();
+
+                return terms.every(term =>
+                    haystack.includes(term)
+                );
+
+            });
+
+            selectedIndex = 0;
+
+            if (!filteredPages.length) {
+
+                results.innerHTML = `
+                    <div class="rch-empty" role="status">
+                        No matching pages found.
+                    </div>
+                `;
+
+                return;
+
+            }
+
+            results.innerHTML = filteredPages
+                .map((page,index) => `
+
+                    <a href="${page.url}"
+                        class="rch-result
+                            ${index === 0 ? "rch-selected" : ""}"
+                        data-index="${index}">
+
+                        ${icon(page.icon)}
+
+                        <span class="rch-result-name">
+                            ${page.name}
+                        </span>
+
+                        <span class="rch-result-category">
+                            ${page.category}
+                        </span>
+
+                        ${icon("chevron")}
+
+                    </a>
+
+                `).join("");
+
+        }
+
+        function updateSelection(scroll = true) {
+
+            const items = $$(".rch-result");
+
+            items.forEach((item,index) => {
+
+                item.classList.toggle(
+                    "rch-selected",
+                    index === selectedIndex
+                );
+
+            });
+
+            if (scroll && items[selectedIndex]) {
+
+                items[selectedIndex].scrollIntoView({
+                    block: "nearest"
+                });
+
+            }
+
+        }
+
+        function openSearch() {
+
+            searchInput.value = "";
+
+            renderResults();
+
+            showDialog(command);
+
+        }
+
+        $("#rch-search-button")
+            .addEventListener("click",openSearch);
+
+        searchInput.addEventListener("input",() => {
+
+            renderResults(searchInput.value);
+
+        });
+
+        results.addEventListener("pointerover",event => {
+
+            const result =
+                event.target.closest(".rch-result");
+
+            if (!result) return;
+
+            selectedIndex = Number(result.dataset.index);
+
+            updateSelection(false);
+
+        });
+
+        results.addEventListener("click",event => {
+
+            if (event.target.closest("a")) {
+                closeDialog();
+            }
+
+        });
+
+        /* ==========================================
+           KEYBOARD SHORTCUTS & FOCUS TRAP
+           ========================================== */
+
+        document.addEventListener("keydown",event => {
+
+            if (
+                (event.metaKey || event.ctrlKey) &&
+                event.key.toLowerCase() === "k"
+            ) {
+
+                event.preventDefault();
+
+                if (activeDialog === command) {
+
+                    closeDialog();
+
+                } else {
+
+                    openSearch();
+
+                }
+
+                return;
+
+            }
+
+            if (!activeDialog) return;
+
+            if (event.key === "Escape") {
+
+                event.preventDefault();
+
+                closeDialog();
+
+                return;
+
+            }
+
+            if (event.key === "Tab") {
+
+                const focusable = [
+                    ...activeDialog.querySelectorAll(
+                        'a[href],button:not([disabled]),input:not([disabled])'
+                    )
+                ].filter(element =>
+                    element.getClientRects().length > 0
+                );
+
+                if (!focusable.length) return;
+
+                const first = focusable[0];
+                const last = focusable[focusable.length - 1];
+
+                if (
+                    event.shiftKey &&
+                    (
+                        document.activeElement === first ||
+                        !activeDialog.contains(
+                            document.activeElement
+                        )
+                    )
+                ) {
+
+                    event.preventDefault();
+                    last.focus();
+
+                } else if (
+                    !event.shiftKey &&
+                    (
+                        document.activeElement === last ||
+                        !activeDialog.contains(
+                            document.activeElement
+                        )
+                    )
+                ) {
+
+                    event.preventDefault();
+                    first.focus();
+
+                }
+
+            }
+
+            if (
+                activeDialog !== command ||
+                document.activeElement !== searchInput ||
+                !filteredPages.length
+            ) return;
+
+            if (event.key === "ArrowDown") {
+
+                event.preventDefault();
+
+                selectedIndex =
+                    (selectedIndex + 1) %
+                    filteredPages.length;
+
+                updateSelection();
+
+            }
+
+            if (event.key === "ArrowUp") {
+
+                event.preventDefault();
+
+                selectedIndex =
+                    (selectedIndex - 1 +
+                        filteredPages.length) %
+                    filteredPages.length;
+
+                updateSelection();
+
+            }
+
+            if (event.key === "Enter") {
+
+                event.preventDefault();
+
+                const page = filteredPages[selectedIndex];
+
+                if (page) {
+                    location.href = page.url;
+                }
+
+            }
+
+        });
+
+        /* ==========================================
+           SMART SCROLL HEADER
+           ========================================== */
+
+        let lastY = Math.max(0,window.scrollY);
+        let scrollPending = false;
+
+        function updateScroll() {
+
+            scrollPending = false;
+
+            const y = Math.max(0,window.scrollY);
+            const delta = y - lastY;
+
+            header.classList.toggle(
+                "rch-scrolled",
+                y > 30
+            );
+
+            if (
+                CONFIG.hideOnScroll &&
+                !motion.matches &&
+                !activeDialog &&
+                !header.contains(document.activeElement)
+            ) {
+
+                if (y < 100 || delta < -6) {
+
+                    header.classList.remove("rch-hidden");
+
+                } else if (delta > 6 && y > 180) {
+
+                    header.classList.add("rch-hidden");
+
+                }
+
+            } else {
+
+                header.classList.remove("rch-hidden");
+
+            }
+
+            if (Math.abs(delta) > 6) {
+                lastY = y;
+            }
+
+            const progressFill = $("#rch-progress-fill");
+
+            if (progressFill) {
+
+                const maxScroll =
+                    document.documentElement.scrollHeight -
+                    window.innerHeight;
+
+                const progress = maxScroll > 0
+                    ? Math.min(1,y / maxScroll)
+                    : 0;
+
+                progressFill.style.transform =
+                    "scaleX(" + progress + ")";
+
+            }
+
+            updateOffset();
+
+        }
+
+        window.addEventListener("scroll",() => {
+
+            if (scrollPending) return;
+
+            scrollPending = true;
+
+            requestAnimationFrame(updateScroll);
+
+        },{ passive:true });
+
+        window.addEventListener("resize",updateScroll);
+
+        updateScroll();
+
+        /* ==========================================
+           MAGNETIC CTA
+           ========================================== */
+
+        $$(".rch-magnetic").forEach(button => {
+
+            button.addEventListener("pointermove",event => {
+
+                if (motion.matches || !finePointer.matches) {
+                    return;
+                }
+
+                const rect = button.getBoundingClientRect();
+
+                const x = event.clientX -
+                    rect.left - rect.width / 2;
+
+                const y = event.clientY -
+                    rect.top - rect.height / 2;
+
+                button.style.transform =
+                    "translate(" +
+                    x * .1 + "px," +
+                    y * .1 + "px)";
+
+            });
+
+            const reset = () => {
+                button.style.transform = "";
+            };
+
+            button.addEventListener("pointerleave",reset);
+            button.addEventListener("blur",reset);
+
+        });
+
+        motion.addEventListener("change",() => {
+
+            header.classList.remove("rch-hidden");
+
+            $$(".rch-magnetic").forEach(button => {
+                button.style.transform = "";
+            });
+
+        });
+
+        console.info(
+            "[RobbieCalvin] Signature navigation initialized."
+        );
+
+    }
+
+    /* ==========================================
+       INITIALIZATION
+       ========================================== */
+
+    if (document.readyState === "loading") {
+
+        document.addEventListener(
+            "DOMContentLoaded",
+            initializeHeader,
+            { once:true }
+        );
+
+    } else {
+
+        initializeHeader();
+
+    }
+
+})();
