@@ -1681,7 +1681,7 @@ a.ab-contact-item:hover {
 }
 
 .ab-page.ab-js .ab-reveal {
-    opacity: 0;
+    opacity: 1;
     transform: translateY(28px);
 
     transition:
