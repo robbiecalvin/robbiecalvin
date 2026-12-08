@@ -336,10 +336,14 @@
             position: relative;
             z-index: 1;
             display: block;
-            width: 100%;
-            height: 100%;
-            object-fit: contain;
-            padding: 5px;
+            width: 100% !important;
+            height: 100% !important;
+            min-width: 0;
+            min-height: 0;
+            max-width: none;
+            object-fit: contain !important;
+            object-position: center;
+            padding: 4px;
         }
 
         #rch-root .rch-logo::before {
