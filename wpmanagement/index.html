@@ -23,8 +23,8 @@
     {"@context":"https://schema.org","@type":"Service","name":"WordPress Website Management","serviceType":["WordPress development","WordPress maintenance","WordPress security","Website updates","WooCommerce support"],"provider":{"@type":"Person","name":"Robbie Calvin","url":"https://robbiecalvin.com/aboutme/"},"areaServed":"Canada","url":"https://robbiecalvin.com/wpmanagement/"}
     </script>
 
-    <link rel="stylesheet" href="./style.css">
-    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="/wpmanagement/style.css">
+    <script src="/wpmanagement/script.js" defer></script>
 </head> 
 <body>
 <main id="rc-wordpress" class="wp-page">
@@ -898,3 +898,320 @@
                 what you already have, let's create a WordPress
                 experience that works for your business.
             </p>
+
+            <div class="wp-actions wp-center">
+                <a href="/intake/?service=wordpress"
+                   class="wp-button wp-primary">
+                    Get Started Today ↗
+                </a>
+
+                <button type="button"
+                        data-wp-service="management"
+                        class="wp-button wp-secondary">
+                    Discuss My Existing Website
+                </button>
+            </div>
+
+            <small>
+                DESIGNED. DEVELOPED. MAINTAINED. BY ROBBIE CALVIN.
+            </small>
+
+        </div>
+
+    </section>
+
+    <!-- PROJECT INTAKE -->
+    <section class="wp-section" id="wp-intake">
+
+        <div class="wp-container wp-narrow">
+
+            <div class="wp-heading wp-reveal">
+
+                <div class="wp-eyebrow">
+                    YOUR NEXT CHAPTER STARTS HERE.
+                </div>
+
+                <h2>
+                    Let's build
+                    <span class="wp-gradient-text">
+                        something together.
+                    </span>
+                </h2>
+
+                <p>
+                    Tell me a little about your business and
+                    what you'd like to achieve.
+                </p>
+
+            </div>
+
+            <div class="wp-wizard">
+
+                <div class="wp-wizard-progress-header">
+                    <span id="wp-step-label">STEP 01 OF 06</span>
+                    <span id="wp-step-percent">17%</span>
+                </div>
+
+                <div class="wp-wizard-progress">
+                    <span id="wp-wizard-progress-fill"></span>
+                </div>
+
+                <form id="wp-project-form">
+
+                    <!-- STEP 1 -->
+                    <fieldset class="wp-wizard-step">
+
+                        <legend>What can I help you with?</legend>
+
+                        <label class="wp-choice">
+                            <input type="radio" name="service"
+                                   value="development" required>
+                            <span>Build a new WordPress website</span>
+                        </label>
+
+                        <label class="wp-choice">
+                            <input type="radio" name="service"
+                                   value="redesign">
+                            <span>Redesign my existing website</span>
+                        </label>
+
+                        <label class="wp-choice">
+                            <input type="radio" name="service"
+                                   value="management">
+                            <span>Manage my existing website</span>
+                        </label>
+
+                        <label class="wp-choice">
+                            <input type="radio" name="service"
+                                   value="woocommerce">
+                            <span>Build a WooCommerce store</span>
+                        </label>
+
+                        <label class="wp-choice">
+                            <input type="radio" name="service"
+                                   value="assessment">
+                            <span>Assess, fix or improve my website</span>
+                        </label>
+
+                        <label class="wp-choice">
+                            <input type="radio" name="service"
+                                   value="unsure">
+                            <span>I'm not sure yet</span>
+                        </label>
+
+                    </fieldset>
+
+                    <!-- STEP 2 -->
+                    <fieldset class="wp-wizard-step" hidden>
+
+                        <legend>Tell me about your business.</legend>
+
+                        <label class="wp-field">
+                            Business name
+                            <input name="businessName"
+                                   autocomplete="organization"
+                                   required>
+                        </label>
+
+                        <label class="wp-field">
+                            Industry
+                            <input name="industry" required>
+                        </label>
+
+                        <label class="wp-field">
+                            Existing website (optional)
+                            <input name="website" type="url"
+                                   placeholder="https://">
+                        </label>
+
+                        <label class="wp-field">
+                            Describe your business
+                            <textarea name="businessDescription"
+                                      rows="4"></textarea>
+                        </label>
+
+                    </fieldset>
+
+                    <!-- STEP 3 -->
+                    <fieldset class="wp-wizard-step" hidden>
+
+                        <legend>What are your website goals?</legend>
+
+                        <div id="wp-goal-options"></div>
+
+                        <label class="wp-field">
+                            Additional requirements
+                            <textarea name="requirements"
+                                      rows="4"></textarea>
+                        </label>
+
+                    </fieldset>
+
+                    <!-- STEP 4 -->
+                    <fieldset class="wp-wizard-step" hidden>
+
+                        <legend>How should your website feel?</legend>
+
+                        <div id="wp-design-options"></div>
+
+                        <label class="wp-field">
+                            Design inspiration or existing branding
+                            <textarea name="designNotes"
+                                      rows="4"></textarea>
+                        </label>
+
+                    </fieldset>
+
+                    <!-- STEP 5 -->
+                    <fieldset class="wp-wizard-step" hidden>
+
+                        <legend>Review your selected package.</legend>
+
+                        <label class="wp-field">
+                            Development package
+                            <select name="developmentPlan"
+                                    id="wp-form-build"></select>
+                        </label>
+
+                        <label class="wp-field">
+                            Management package
+                            <select name="managementPlan"
+                                    id="wp-form-care"></select>
+                        </label>
+
+                        <div id="wp-form-estimate"
+                             class="wp-form-estimate"></div>
+
+                        <label class="wp-field">
+                            Preferred timeline
+                            <select name="timeline">
+                                <option value="flexible">
+                                    I'm flexible
+                                </option>
+                                <option value="asap">
+                                    As soon as possible
+                                </option>
+                                <option value="month">
+                                    Within a month
+                                </option>
+                                <option value="later">
+                                    Planning ahead
+                                </option>
+                            </select>
+                        </label>
+
+                    </fieldset>
+
+                    <!-- STEP 6 -->
+                    <fieldset class="wp-wizard-step" hidden>
+
+                        <legend>How can I reach you?</legend>
+
+                        <label class="wp-field">
+                            Your name
+                            <input name="customerName"
+                                   autocomplete="name" required>
+                        </label>
+
+                        <label class="wp-field">
+                            Email address
+                            <input name="email" type="email"
+                                   autocomplete="email" required>
+                        </label>
+
+                        <label class="wp-field">
+                            Phone number (optional)
+                            <input name="phone" type="tel"
+                                   autocomplete="tel">
+                        </label>
+
+                        <label class="wp-choice">
+                            <input name="consent"
+                                   type="checkbox" required>
+
+                            <span>
+                                I agree to be contacted about
+                                this project enquiry.
+                            </span>
+                        </label>
+
+                    </fieldset>
+
+                    <div class="wp-wizard-controls">
+
+                        <button type="button"
+                                id="wp-wizard-back"
+                                class="wp-button wp-secondary"
+                                hidden>
+                            ← Back
+                        </button>
+
+                        <button type="button"
+                                id="wp-wizard-next"
+                                class="wp-button wp-primary">
+                            Continue →
+                        </button>
+
+                        <button type="submit"
+                                id="wp-wizard-submit"
+                                class="wp-button wp-primary"
+                                hidden>
+                            Submit Project Enquiry ↗
+                        </button>
+
+                    </div>
+
+                    <p id="wp-form-status"
+                       class="wp-form-status"
+                       role="status"
+                       aria-live="polite"></p>
+
+                </form>
+
+                <div id="wp-form-success"
+                     class="wp-form-success"
+                     hidden>
+
+                    <div class="wp-success-icon">✓</div>
+
+                    <h3>Your project enquiry has been received.</h3>
+
+                    <p>
+                        Thank you for getting in touch.
+                        I'll review your requirements and
+                        contact you about the next steps.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FLOATING CTA -->
+    <div id="wp-sticky-cta" class="wp-sticky-cta" hidden>
+
+        <div>
+            <strong>Ready to get online?</strong>
+            <small>WordPress websites from $499</small>
+        </div>
+
+        <a href="/intake/?service=wordpress" class="wp-button wp-primary">
+            Get Started ↗
+        </a>
+
+    </div>
+
+    <div id="wp-scroll-progress" aria-hidden="true"></div>
+
+<div id="rcf-mount"></div>
+
+</main>
+
+<script src="../assets/js/robbie-header.js" defer></script>
+<script src="../assets/js/robbie-footer.js" defer></script>
+
+</body>
+</html>
