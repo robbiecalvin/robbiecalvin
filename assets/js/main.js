@@ -11484,8 +11484,10 @@ window.addEventListener(
   function renderQuestions() {
     const service = selectedService();
     if (!service) { dynamicQuestions.innerHTML = ""; return; }
+    const previousGoal = form.elements.goal?.value || "";
     document.querySelector("#scope-helper").textContent = `A few focused details about ${service.label.toLowerCase()} will make the estimate more useful.`;
     dynamicQuestions.innerHTML = `<label class="intake-field"><span>${service.question}</span><select name="goal" required><option value="">Choose one</option>${service.choices.map(choice => `<option>${choice}</option>`).join("")}</select></label>`;
+    if (previousGoal && service.choices.includes(previousGoal)) form.elements.goal.value = previousGoal;
     paymentNote.textContent = service.note;
   }
 
@@ -11545,7 +11547,10 @@ window.addEventListener(
     }
   }
 
-  form.addEventListener("change", () => { renderQuestions(); updateSummary(); });
+  form.addEventListener("change", event => {
+    if (event.target?.name === "service") renderQuestions();
+    updateSummary();
+  });
   nextButton.addEventListener("click", async () => {
     if (!validStep()) return;
     if (currentStep !== steps.length) return showStep(currentStep + 1);
