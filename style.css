@@ -685,7 +685,14 @@ body:has(.dashboard) .dashboard {
 
 @media (max-width: 800px) {
   body:has(.dashboard) .hero {
-    grid-template-columns: minmax(0, 1fr);
+    grid-template-columns: 1fr !important;
+    display: grid !important;
+  }
+
+  body:has(.dashboard) .hero-copy,
+  body:has(.dashboard) .dashboard {
+    width: 100%;
+    max-width: none;
   }
 }
 
