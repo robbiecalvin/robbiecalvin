@@ -217,6 +217,10 @@
             color: inherit;
         }
 
+        #rch-root nav {
+            display: block;
+        }
+
         #rch-root button,
         #rch-root input {
             font: inherit;
@@ -665,6 +669,13 @@
             scrollbar-width: thin;
             scrollbar-color:
                 rgba(var(--rch-rgb),.25) transparent;
+            box-sizing: border-box;
+        }
+
+        #rch-root .rch-category,
+        #rch-root .rch-menu-grid,
+        #rch-root .rch-menu-card {
+            min-width: 0;
         }
 
         #rch-root .rch-menu.rch-open {
@@ -1102,6 +1113,10 @@
             }
 
             #rch-root .rch-menu-card {
+                width: 100%;
+            }
+
+            #rch-root .rch-menu-card {
                 min-height: 72px;
             }
 
@@ -1167,6 +1182,15 @@
 
         }
 
+        `;
+
+        style.textContent += `
+            #rch-root .rch-menu-grid { grid-template-columns: 1fr; gap: 0; }
+            #rch-root .rch-menu-card { min-height: 0; padding: 14px 4px; border: 0; border-bottom: 1px solid var(--rch-border); border-radius: 0; background: transparent; }
+            #rch-root .rch-menu-card:hover { transform: translateX(4px); }
+            #rch-root .rch-card-icon { width: 28px; height: 28px; border: 0; background: transparent; }
+            #rch-root .rch-card-title { font-size: 15px; font-weight: 750; }
+            #rch-root .rch-card-description { display: none !important; }
         `;
 
         if (!document.getElementById(style.id)) {
@@ -1285,7 +1309,7 @@
 
         ];
 
-        const megaMenu = categories.map(category => `
+        const megaMenu = categories.filter(category => PAGES.some(page => page.category === category)).map(category => `
 
             <section class="rch-category">
 
