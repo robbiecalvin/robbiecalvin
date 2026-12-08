@@ -219,6 +219,10 @@
             color: inherit;
         }
 
+        #rch-root nav {
+            display: block;
+        }
+
         #rch-root button,
         #rch-root input {
             font: inherit;
@@ -667,6 +671,13 @@
             scrollbar-width: thin;
             scrollbar-color:
                 rgba(var(--rch-rgb),.25) transparent;
+            box-sizing: border-box;
+        }
+
+        #rch-root .rch-category,
+        #rch-root .rch-menu-grid,
+        #rch-root .rch-menu-card {
+            min-width: 0;
         }
 
         #rch-root .rch-menu.rch-open {
@@ -1101,6 +1112,10 @@
 
             #rch-root .rch-menu-grid {
                 grid-template-columns: 1fr;
+            }
+
+            #rch-root .rch-menu-card {
+                width: 100%;
             }
 
             #rch-root .rch-menu-card {

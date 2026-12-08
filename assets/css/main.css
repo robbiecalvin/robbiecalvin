@@ -595,6 +595,13 @@ footer {
   }
 }
 
+/* Keep the homepage hero isolated from similarly named page sections in the shared bundle. */
+body:has(.dashboard) .hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .9fr); align-items: center; gap: 80px; width: auto; max-width: none; margin: 0; padding: 130px max(24px, calc((100% - 1180px) / 2)); }
+body:has(.dashboard) .hero h1 { max-width: none; margin-bottom: 24px; font-size: clamp(3.4rem, 7vw, 6.8rem); line-height: .91; }
+body:has(.dashboard) .hero-copy, body:has(.dashboard) .dashboard { min-width: 0; }
+@media (max-width: 800px) { body:has(.dashboard) .hero { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 520px) { body:has(.dashboard) .hero h1 { font-size: clamp(2.85rem, 14vw, 4.4rem); } }
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
