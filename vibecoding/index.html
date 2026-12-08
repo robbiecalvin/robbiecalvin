@@ -1,0 +1,900 @@
+
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Vibe Coding | Learn AI-Assisted Development | Robbie Calvin</title>
+    <meta name="author" content="Robbie Calvin">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="canonical" href="https://robbiecalvin.com/vibecoding/">
+    <meta property="og:url" content="https://robbiecalvin.com/vibecoding/">
+    <meta property="og:site_name" content="Robbie Calvin">
+    <meta property="og:image" content="https://robbiecalvin.com/assets/images/robbiecalvin.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Vibe Coding | Learn AI-Assisted Development">
+    <meta name="twitter:description" content="Learn to turn ideas into websites, applications and digital products with AI-assisted development.">
+    <meta name="twitter:image" content="https://robbiecalvin.com/assets/images/robbiecalvin.png">
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"Course","name":"Vibe Coding: AI-Assisted Development","description":"Learn how to use AI to create websites, applications, automated systems and digital experiences.","provider":{"@type":"Person","name":"Robbie Calvin","url":"https://robbiecalvin.com/aboutme/"},"url":"https://robbiecalvin.com/vibecoding/","courseMode":"online","educationalLevel":"Beginner to intermediate","about":["AI-assisted development","Prompt engineering","Website development","Application development"]}
+    </script>
+
+    <meta name="description" content="Learn Vibe Coding, AI-assisted software development, prompt engineering, website creation and application development with Robbie Calvin.">
+
+    <meta name="theme-color" content="#0d0819">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Vibe Coding | Think It. Describe It. Build It.">
+    <meta property="og:description" content="Transform your imagination into real digital products through AI-assisted development.">
+
+    <link rel="stylesheet" href="./style.css">
+    <script src="./script.js" defer></script>
+</head>
+
+<body data-palette="royal-amethyst" style="margin:0">
+
+<div id="rch-mount"></div>
+
+<script src="../assets/js/robbie-header.js" defer></script>
+
+<main>
+
+<div id="vc-page" class="vc-page">
+
+    <!-- =====================================
+         HERO
+         ===================================== -->
+
+    <section class="vc-hero" id="vc-hero">
+
+        <canvas id="vc-particles" aria-hidden="true"></canvas>
+
+        <div class="vc-grid-background"></div>
+        <div class="vc-hero-glow"></div>
+        <div class="vc-orbit vc-orbit-one"></div>
+        <div class="vc-orbit vc-orbit-two"></div>
+
+        <div class="vc-container vc-hero-layout">
+
+            <div class="vc-hero-copy">
+
+                <div class="vc-eyebrow">
+                    <span class="vc-status-dot"></span>
+                    IMAGINATION IS THE NEW PROGRAMMING LANGUAGE
+                </div>
+
+                <h1>
+                    Think it.<br>
+                    Describe it.<br>
+                    <span class="vc-gradient">Build it.</span>
+                </h1>
+
+                <p class="vc-lead">
+                    The ability to create software is no longer
+                    limited to people who have spent years
+                    learning programming languages.
+                </p>
+
+                <p>
+                    Discover how artificial intelligence can help
+                    you transform your ideas into websites,
+                    applications, automated systems and
+                    extraordinary digital experiences.
+                </p>
+
+                <div class="vc-actions">
+
+                    <a href="/intake/?service=vibe"
+                       class="vc-button vc-primary vc-magnetic">
+                        Learn Vibe Coding ↗
+                    </a>
+
+                    <a href="#vc-lab"
+                       class="vc-button vc-secondary">
+                        Explore My Creations
+                    </a>
+
+                </div>
+
+                <div class="vc-hero-tags">
+                    <span>✓ Beginner Friendly</span>
+                    <span>✓ Personalized Learning</span>
+                    <span>✓ Real Development Skills</span>
+                </div>
+
+            </div>
+
+            <div class="vc-terminal">
+
+                <div class="vc-window-header">
+
+                    <div class="vc-window-dots">
+                        <i></i><i></i><i></i>
+                    </div>
+
+                    <span>AI DEVELOPMENT STUDIO</span>
+
+                    <span class="vc-live">● ONLINE</span>
+
+                </div>
+
+                <div class="vc-terminal-body">
+
+                    <div class="vc-terminal-label">
+                        <span>01</span> YOUR IMAGINATION
+                    </div>
+
+                    <div class="vc-prompt-box">
+
+                        <span class="vc-prompt-icon">✦</span>
+
+                        <span id="vc-hero-prompt">
+                            Build me something extraordinary.
+                        </span>
+
+                        <span class="vc-caret"></span>
+
+                    </div>
+
+                    <div class="vc-terminal-label">
+                        <span>02</span> AI DEVELOPMENT
+                    </div>
+
+                    <div id="vc-terminal-output"
+                         class="vc-terminal-output">
+
+                        <div>✓ Understanding requirements</div>
+                        <div>✓ Planning architecture</div>
+                        <div>✓ Generating interface</div>
+                        <div>✓ Implementing functionality</div>
+                        <div>✓ Preparing for testing</div>
+
+                    </div>
+
+                    <div class="vc-terminal-label">
+                        <span>03</span> YOUR CREATION
+                    </div>
+
+                    <div class="vc-terminal-product">
+
+                        <div class="vc-product-icon"
+                             id="vc-hero-product-icon">
+                            ◈
+                        </div>
+
+                        <div>
+                            <strong id="vc-hero-product">
+                                Your Next Application
+                            </strong>
+
+                            <small id="vc-hero-product-type">
+                                From imagination to implementation
+                            </small>
+                        </div>
+
+                        <span class="vc-product-ready">CONCEPT</span>
+
+                    </div>
+
+                </div>
+
+                <div class="vc-window-footer">
+                    Illustrative AI-assisted development workflow
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="vc-container vc-platform-strip">
+
+            <span>POWERED BY POSSIBILITIES</span>
+
+            <strong>ChatGPT</strong>
+            <strong>Codex</strong>
+            <strong>Claude</strong>
+            <strong>Gemini</strong>
+            <strong>GitHub</strong>
+            <strong>Cloudflare</strong>
+
+        </div>
+
+    </section>
+
+    <!-- =====================================
+         WHAT IS VIBE CODING?
+         ===================================== -->
+
+    <section class="vc-section vc-alt" id="vc-about">
+
+        <div class="vc-container vc-split">
+
+            <div class="vc-reveal">
+
+                <div class="vc-eyebrow">
+                    THE DEMOCRATIZATION OF DEVELOPMENT
+                </div>
+
+                <h2>
+                    Your ideas.
+                    <span class="vc-gradient">
+                        Without the traditional barriers.
+                    </span>
+                </h2>
+
+                <p>
+                    Vibe Coding is an approach to software
+                    development where you use natural language
+                    to communicate your ideas, requirements
+                    and desired functionality to artificial
+                    intelligence.
+                </p>
+
+                <p>
+                    Instead of writing every line of code yourself,
+                    you collaborate with AI to generate, refine,
+                    troubleshoot and develop software.
+                </p>
+
+                <p class="vc-emphasis">
+                    You become the architect of your ideas.
+                    Artificial intelligence becomes your
+                    development partner.
+                </p>
+
+                <p>
+                    Successful AI-assisted development is about
+                    more than simply asking AI to build something.
+                    It's about communicating your vision,
+                    evaluating results, solving problems and
+                    transforming concepts into functional products.
+                </p>
+
+            </div>
+
+            <div class="vc-definition-visual vc-reveal">
+
+                <div class="vc-definition-orb">
+                    <div class="vc-orb-ring"></div>
+                    <div class="vc-orb-ring"></div>
+                    <div class="vc-orb-ring"></div>
+                    <span>&lt;/&gt;</span>
+                </div>
+
+                <div class="vc-definition-caption">
+                    HUMAN CREATIVITY + ARTIFICIAL INTELLIGENCE
+                </div>
+
+                <div class="vc-definition-equation">
+
+                    <div>
+                        <strong>IDEA</strong>
+                        <small>Human imagination</small>
+                    </div>
+
+                    <span>+</span>
+
+                    <div>
+                        <strong>AI</strong>
+                        <small>Development assistance</small>
+                    </div>
+
+                    <span>=</span>
+
+                    <div>
+                        <strong>CREATE</strong>
+                        <small>Digital possibilities</small>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- =====================================
+         TRADITIONAL VS AI DEVELOPMENT
+         ===================================== -->
+
+    <section class="vc-section">
+
+        <div class="vc-container">
+
+            <div class="vc-heading vc-reveal">
+
+                <div class="vc-eyebrow">
+                    A DIFFERENT WAY TO BUILD
+                </div>
+
+                <h2>
+                    Software development
+                    <span class="vc-gradient">
+                        is evolving.
+                    </span>
+                </h2>
+
+                <p>
+                    AI changes how we approach development,
+                    not the importance of building reliable software.
+                </p>
+
+            </div>
+
+            <div class="vc-grid vc-two">
+
+                <article class="vc-comparison vc-reveal">
+
+                    <div class="vc-eyebrow">
+                        TRADITIONAL DEVELOPMENT
+                    </div>
+
+                    <h3>The conventional approach</h3>
+
+                    <div class="vc-flow-step">
+                        <span>01</span>
+                        Learn programming languages
+                    </div>
+
+                    <div class="vc-flow-step">
+                        <span>02</span>
+                        Design software architecture
+                    </div>
+
+                    <div class="vc-flow-step">
+                        <span>03</span>
+                        Write and implement code
+                    </div>
+
+                    <div class="vc-flow-step">
+                        <span>04</span>
+                        Debug, test and refine
+                    </div>
+
+                    <div class="vc-flow-step">
+                        <span>05</span>
+                        Deploy your product
+                    </div>
+
+                </article>
+
+                <article class="vc-comparison vc-comparison-featured vc-reveal">
+
+                    <div class="vc-eyebrow">
+                        AI-ASSISTED DEVELOPMENT
+                    </div>
+
+                    <h3>The Vibe Coding approach</h3>
+
+                    <div class="vc-flow-step">
+                        <span>01</span>
+                        Develop your idea
+                    </div>
+
+                    <div class="vc-flow-step">
+                        <span>02</span>
+                        Communicate requirements with AI
+                    </div>
+
+                    <div class="vc-flow-step">
+                        <span>03</span>
+                        Generate and review implementation
+                    </div>
+
+                    <div class="vc-flow-step">
+                        <span>04</span>
+                        Debug, test and refine
+                    </div>
+
+                    <div class="vc-flow-step">
+                        <span>05</span>
+                        Deploy your product
+                    </div>
+
+                </article>
+
+            </div>
+
+            <div class="vc-note">
+                Both approaches require sound judgment,
+                appropriate testing, security awareness
+                and an understanding of what the software does.
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- =====================================
+         TEACHING AREAS
+         ===================================== -->
+
+    <section class="vc-section vc-alt" id="vc-learning">
+
+        <div class="vc-container">
+
+            <div class="vc-heading vc-reveal">
+
+                <div class="vc-eyebrow">
+                    DEVELOP YOUR CAPABILITIES
+                </div>
+
+                <h2>
+                    From your first prompt
+                    <span class="vc-gradient">
+                        to your first product.
+                    </span>
+                </h2>
+
+                <p>
+                    Learn practical AI-assisted development
+                    skills through personalized instruction,
+                    real projects and hands-on experimentation.
+                </p>
+
+            </div>
+
+            <div class="vc-grid vc-three" id="vc-learning-grid"></div>
+
+        </div>
+
+    </section>
+
+    <!-- =====================================
+         TOOLKIT
+         ===================================== -->
+
+    <section class="vc-section" id="vc-toolkit">
+
+        <div class="vc-container">
+
+            <div class="vc-heading vc-reveal">
+
+                <div class="vc-eyebrow">
+                    THE MODERN DEVELOPMENT TOOLKIT
+                </div>
+
+                <h2>
+                    Different tools.
+                    <span class="vc-gradient">
+                        Extraordinary possibilities.
+                    </span>
+                </h2>
+
+                <p>
+                    Learn how to combine different technologies
+                    and AI platforms into a development workflow
+                    that works for you.
+                </p>
+
+            </div>
+
+            <div class="vc-grid vc-three" id="vc-tool-grid"></div>
+
+        </div>
+
+    </section>
+
+    <!-- =====================================
+         INTERACTIVE VIBE CODING LAB
+         ===================================== -->
+
+    <section class="vc-section" id="vc-lab">
+
+        <div class="vc-container">
+
+            <div class="vc-heading vc-reveal">
+
+                <div class="vc-eyebrow">
+                    THE INTERACTIVE VIBE CODING LAB
+                </div>
+
+                <h2>
+                    Don't just read about it.
+                    <span class="vc-gradient">
+                        Experience the process.
+                    </span>
+                </h2>
+
+                <p>
+                    Choose an idea and explore a simulated
+                    AI-assisted development workflow.
+                </p>
+
+            </div>
+
+            <div class="vc-lab vc-reveal">
+
+                <div class="vc-window-header">
+
+                    <div class="vc-window-dots">
+                        <i></i><i></i><i></i>
+                    </div>
+
+                    <span>ROBBIECALVIN DEVELOPMENT ENVIRONMENT</span>
+
+                    <span class="vc-live">● SIMULATION</span>
+
+                </div>
+
+                <div class="vc-lab-layout">
+
+                    <aside class="vc-lab-sidebar">
+
+                        <div class="vc-terminal-label">
+                            CHOOSE YOUR PROJECT
+                        </div>
+
+                        <button class="vc-lab-option"
+                                data-lab="website"
+                                aria-pressed="true">
+                            <span>◫</span>
+                            Business Website
+                        </button>
+
+                        <button class="vc-lab-option"
+                                data-lab="application"
+                                aria-pressed="false">
+                            <span>▦</span>
+                            Productivity App
+                        </button>
+
+                        <button class="vc-lab-option"
+                                data-lab="store"
+                                aria-pressed="false">
+                            <span>◇</span>
+                            Online Store
+                        </button>
+
+                        <button class="vc-lab-option"
+                                data-lab="automation"
+                                aria-pressed="false">
+                            <span>⌘</span>
+                            Automation System
+                        </button>
+
+                        <button class="vc-lab-option"
+                                data-lab="game"
+                                aria-pressed="false">
+                            <span>✦</span>
+                            Browser Game
+                        </button>
+
+                        <div class="vc-lab-sidebar-note">
+                            Educational simulation.
+                            No live AI requests or code execution.
+                        </div>
+
+                    </aside>
+
+                    <div class="vc-lab-main">
+
+                        <div class="vc-terminal-label">
+                            YOUR PROMPT
+                        </div>
+
+                        <div class="vc-prompt-box"
+                             id="vc-lab-prompt">
+                        </div>
+
+                        <div class="vc-terminal-label">
+                            DEVELOPMENT PROGRESS
+                        </div>
+
+                        <div class="vc-progress-track">
+                            <div id="vc-lab-progress"></div>
+                        </div>
+
+                        <div id="vc-lab-log"
+                             class="vc-lab-log"
+                             aria-live="polite">
+                            Ready to begin.
+                        </div>
+
+                        <button type="button"
+                                id="vc-lab-build"
+                                class="vc-button vc-primary">
+                            ✦ Start Building
+                        </button>
+
+                    </div>
+
+                    <div class="vc-lab-preview">
+
+                        <div class="vc-terminal-label">
+                            APPLICATION PREVIEW
+                        </div>
+
+                        <div id="vc-lab-preview"
+                             class="vc-preview-content">
+
+                            <div class="vc-preview-placeholder">
+                                <span>&lt;/&gt;</span>
+                                <p>Your concept will appear here.</p>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- =====================================
+         PHILOSOPHY
+         ===================================== -->
+
+    <section class="vc-section vc-alt" id="vc-philosophy">
+
+        <div class="vc-container vc-split">
+
+            <div class="vc-portrait vc-reveal">
+
+                <img src="../assets/images/robbiecalvin.png"
+                     alt="Robbie Calvin"
+                     loading="lazy"
+                     width="600"
+                     height="700">
+
+                <div class="vc-portrait-caption">
+                    <strong>ROBBIE CALVIN.</strong>
+                    <span>INDEPENDENT CREATOR</span>
+                </div>
+
+            </div>
+
+            <div class="vc-reveal">
+
+                <div class="vc-eyebrow">
+                    MORE THAN GENERATING CODE
+                </div>
+
+                <h2>
+                    AI is the tool.
+                    <span class="vc-gradient">
+                        You are the creator.
+                    </span>
+                </h2>
+
+                <p>
+                    I believe artificial intelligence represents
+                    one of the most significant opportunities
+                    for independent creators, entrepreneurs
+                    and ambitious individuals.
+                </p>
+
+                <p>
+                    My approach to development combines creativity,
+                    experimentation, strategic thinking and
+                    continuous learning.
+                </p>
+
+                <p>
+                    I don't believe in accepting the first thing
+                    AI generates. I believe in challenging it,
+                    refining it, testing it and pushing the
+                    boundaries of what can be created.
+                </p>
+
+                <blockquote class="vc-quote">
+                    An idea is only the beginning.
+                    The real achievement is turning that idea
+                    into something functional, meaningful
+                    and genuinely useful.
+                </blockquote>
+
+                <p>That's what I want to teach you.</p>
+
+                <a href="../about/"
+                   class="vc-button vc-secondary">
+                    More About Me ↗
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- =====================================
+         WHO IS IT FOR?
+         ===================================== -->
+
+    <section class="vc-section">
+
+        <div class="vc-container">
+
+            <div class="vc-heading vc-reveal">
+
+                <div class="vc-eyebrow">
+                    DEVELOPMENT WITHOUT UNNECESSARY BARRIERS
+                </div>
+
+                <h2>
+                    You don't need to be a developer.
+                    <span class="vc-gradient">
+                        You need somewhere to start.
+                    </span>
+                </h2>
+
+            </div>
+
+            <div class="vc-grid vc-three"
+                 id="vc-audience-grid"></div>
+
+        </div>
+
+    </section>
+
+    <!-- =====================================
+         LEARNING ROADMAP
+         ===================================== -->
+
+    <section class="vc-section vc-alt">
+
+        <div class="vc-container">
+
+            <div class="vc-heading vc-reveal">
+
+                <div class="vc-eyebrow">
+                    YOUR LEARNING JOURNEY
+                </div>
+
+                <h2>
+                    Learn by doing.
+                    <span class="vc-gradient">
+                        Build by learning.
+                    </span>
+                </h2>
+
+            </div>
+
+            <div class="vc-roadmap">
+
+                <article class="vc-reveal">
+                    <span>01</span>
+                    <h3>Imagine</h3>
+                    <p>Identify an idea worth exploring.</p>
+                </article>
+
+                <article class="vc-reveal">
+                    <span>02</span>
+                    <h3>Plan</h3>
+                    <p>Turn your idea into clear requirements.</p>
+                </article>
+
+                <article class="vc-reveal">
+                    <span>03</span>
+                    <h3>Build</h3>
+                    <p>Collaborate with AI to implement it.</p>
+                </article>
+
+                <article class="vc-reveal">
+                    <span>04</span>
+                    <h3>Refine</h3>
+                    <p>Test, troubleshoot and improve.</p>
+                </article>
+
+                <article class="vc-reveal">
+                    <span>05</span>
+                    <h3>Launch</h3>
+                    <p>Prepare your creation for the world.</p>
+                </article>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- =====================================
+         PRICING
+         ===================================== -->
+
+    <section class="vc-section" id="vc-pricing">
+
+        <div class="vc-container">
+
+            <div class="vc-heading vc-reveal">
+
+                <div class="vc-eyebrow">
+                    PERSONALIZED LEARNING PACKAGES
+                </div>
+
+                <h2>
+                    Invest in your ability
+                    <span class="vc-gradient">
+                        to create.
+                    </span>
+                </h2>
+
+                <p>
+                    Private instruction tailored to your experience,
+                    ambitions and the projects you want to build.
+                </p>
+
+            </div>
+
+            <div id="vc-pricing-grid"
+                 class="vc-grid vc-three"></div>
+
+            <p class="vc-small vc-center">
+                All prices in CAD. Applicable taxes are additional.
+                Third-party subscriptions, hosting and software
+                expenses are not included. Project completion
+                depends on complexity and available learning time.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- =====================================
+         FAQ
+         ===================================== -->
+
+    <section class="vc-section vc-alt" id="vc-faq">
+
+        <div class="vc-container vc-narrow">
+
+            <div class="vc-heading vc-reveal">
+
+                <div class="vc-eyebrow">
+                    FREQUENTLY ASKED QUESTIONS
+                </div>
+
+                <h2>
+                    Curious about Vibe Coding?
+                    <span class="vc-gradient">
+                        Start here.
+                    </span>
+                </h2>
+
+            </div>
+
+            <div class="vc-faq">
+
+                <details>
+                    <summary>Do I need to know how to code?</summary>
+                    <p>
+                        No prior programming experience is required
+                        for introductory sessions. Learning programming
+                        fundamentals will help you build more reliable
+                        and complex projects.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>Do I need paid AI subscriptions?</summary>
+                    <p>
+                        You can begin with free AI tools. Some advanced
+                        workflows may benefit from paid subscriptions,
+                        which are not included in session pricing.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>Can I actually build an application using AI?</summary>
+                    <p>
+                        Yes. AI can assist with application development,
+                        but project complexity determines how much
+                        technical knowledge, implementation and
+                        testing are required.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>Will you build my project for me?</summary>
+                    <p>
+                        These sessions focus on teaching and guided
+                        development. Full-service application
+                        development is available separately.
+                    </p>
+                </details>
