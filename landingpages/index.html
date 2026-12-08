@@ -24,8 +24,8 @@
     {"@context":"https://schema.org","@type":"Service","name":"$100 Landing Page Design","serviceType":"Landing page design","description":"A professionally designed, mobile-ready landing page with SEO foundations for a $100 one-time design fee.","provider":{"@type":"Person","name":"Robbie Calvin","url":"https://robbiecalvin.com/aboutme/"},"offers":{"@type":"Offer","price":"100","priceCurrency":"CAD","url":"https://robbiecalvin.com/landingpages/","availability":"https://schema.org/InStock"},"areaServed":"Canada","url":"https://robbiecalvin.com/landingpages/"}
     </script>
 
-    <link rel="stylesheet" href="./style.css">
-    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="/landingpages/style.css">
+    <script src="/landingpages/script.js" defer></script>
 </head>
 
 <body>
@@ -898,3 +898,1451 @@
                 </fieldset>
 
                 <!-- STEP FOUR -->
+
+                <fieldset class="wizard-step" hidden>
+
+                    <legend>What do you already have?</legend>
+                    <p>Select any existing branding assets.</p>
+
+                    <div class="choice-grid">
+
+                        <label class="choice">
+                            <input type="checkbox" name="assets"
+                                   value="Business logo">
+                            <span>Business logo</span>
+                        </label>
+
+                        <label class="choice">
+                            <input type="checkbox" name="assets"
+                                   value="Brand colours">
+                            <span>Brand colours</span>
+                        </label>
+
+                        <label class="choice">
+                            <input type="checkbox" name="assets"
+                                   value="Business photos">
+                            <span>Business photos</span>
+                        </label>
+
+                        <label class="choice">
+                            <input type="checkbox" name="assets"
+                                   value="Existing website">
+                            <span>Existing website</span>
+                        </label>
+
+                    </div>
+
+                    <label for="asset-notes">Additional information</label>
+                    <textarea id="asset-notes" name="assetNotes"
+                              rows="4"
+                              placeholder="Anything else I should know?"></textarea>
+
+                </fieldset>
+
+                <!-- STEP FIVE -->
+
+                <fieldset class="wizard-step" hidden>
+
+                    <legend>Let's bring it to life.</legend>
+
+                    <label for="customer-name">Your name *</label>
+                    <input id="customer-name" name="customerName"
+                           autocomplete="name" required>
+
+                    <label for="customer-email">Email address *</label>
+                    <input id="customer-email" name="email"
+                           type="email" autocomplete="email" required>
+
+                    <label for="customer-phone">Phone number</label>
+                    <input id="customer-phone" name="phone"
+                           type="tel" autocomplete="tel">
+
+                    <label class="choice consent-choice">
+                        <input type="checkbox" name="consent" required>
+                        <span>
+                            I agree to be contacted about
+                            my landing page project.
+                        </span>
+                    </label>
+
+                    <p class="form-disclaimer">
+                        No payment is collected through this form.
+                    </p>
+
+                </fieldset>
+
+                <div class="wizard-actions">
+
+                    <button type="button" id="wizard-back"
+                            class="button button-outline" hidden>
+                        ← Back
+                    </button>
+
+                    <button type="button" id="wizard-next"
+                            class="button">
+                        Continue →
+                    </button>
+
+                    <button type="submit" id="wizard-submit"
+                            class="button" hidden>
+                        Submit Project ↗
+                    </button>
+
+                </div>
+
+                <p id="form-status" role="status"
+                   aria-live="polite"></p>
+
+            </form>
+
+            <div id="form-success" hidden>
+                <div class="success-icon">✓</div>
+                <h3>You're one step closer.</h3>
+                <p>Your project enquiry has been received.</p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer class="footer">
+    <div class="container footer-inner">
+
+        <a href="/" class="brand">
+            ROBBIE<span>CALVIN.</span>
+        </a>
+
+        <p>Independent design. Exceptional digital experiences.</p>
+
+        <span>
+            © <span id="current-year"></span> Robbie Calvin
+        </span>
+
+    </div>
+</footer>
+
+<!-- STICKY CTA -->
+
+<div id="sticky-cta" class="sticky-cta" aria-hidden="true" inert>
+    <div>
+        <strong>$100</strong>
+        <span>Professional landing page</span>
+    </div>
+    <a href="/intake/?service=landing" class="button button-small">
+        Get Started ↗
+    </a>
+</div>
+
+<!-- EXPANDED SHOWCASE -->
+
+<dialog id="preview-dialog">
+
+    <div class="dialog-header">
+        <strong id="dialog-title">Website Preview</strong>
+        <button id="close-preview" class="icon-button"
+                aria-label="Close preview">✕</button>
+    </div>
+
+    <iframe id="fullscreen-frame"
+            title="Expanded website concept"
+            sandbox="">
+    </iframe>
+
+</dialog>
+
+<div id="rcf-mount"></div>
+
+<script>
+
+(() => {
+
+    "use strict";
+
+    /* ==========================================
+       WEBSITE PORTFOLIO CONFIGURATION
+
+       Edit screenshot paths and website URLs here.
+       Set published to true when a website is ready.
+       ========================================== */
+
+    const WEBSITES = [
+
+        {
+            name: "FobFather",
+            category: "Local Business",
+            description:
+                "A distinctive digital presence for a key fob duplication business.",
+            type: "Business Landing Page",
+            url: "https://fobfather.ca/",
+            screenshot: "/assets/images/showcase/fobfather.png",
+            accent: "#d7b98e",
+            symbol: "⌘",
+            published: true
+        },
+
+        {
+            name: "Direct Interact",
+            category: "Digital Services",
+            description:
+                "A modern digital brand focused on direct connections and meaningful interactions.",
+            type: "Business Landing Page",
+            url: "",
+            screenshot: "/images/showcase/direct-interact.webp",
+            accent: "#6ab7ff",
+            symbol: "◎",
+            published: false
+        },
+
+        {
+            name: "Crystal Eye",
+            category: "Technology",
+            description:
+                "A bold technology-focused identity with a distinctive visual experience.",
+            type: "Product Landing Page",
+            url: "https://robbiecalvin.github.io/crystaleye/",
+            screenshot: "/assets/images/showcase/crystal-eye.png",
+            accent: "#a855f7",
+            symbol: "◉",
+            published: true
+        },
+
+        {
+            name: "Trusted Cash Loans",
+            category: "Financial Services",
+            description:
+                "A professional financial services website designed around clarity and accessibility.",
+            type: "Business Landing Page",
+            url: "https://robbiecalvin.github.io/TrustedCashLoans/",
+            screenshot: "/assets/images/showcase/trusted-cash-loans.png",
+            accent: "#66e5b0",
+            symbol: "$",
+            published: true
+        }
+
+    ];
+
+    const CONFIG = {
+
+        autoplay: true,
+        autoplayDelay: 6000,
+        dragThreshold: 45,
+
+        // Keep unfinished projects hidden from visitors.
+        // Change to true to preview them during development.
+
+        showUnpublished: false
+
+    };
+
+    function initializeShowcase() {
+
+        const section =
+            document.getElementById("website-examples");
+
+        if (!section || section.dataset.initialized) return;
+
+        section.dataset.initialized = "true";
+
+        const $ = selector =>
+            section.querySelector(selector);
+
+        const track = $("#rc-carousel-track");
+        const viewport = $("#rc-carousel-viewport");
+        const pagination = $("#rc-carousel-pagination");
+
+        const previousButton = $("#rc-showcase-prev");
+        const nextButton = $("#rc-showcase-next");
+        const playButton = $("#rc-showcase-play");
+
+        const currentCounter = $("#rc-current-slide");
+        const totalCounter = $("#rc-total-slides");
+
+        const lightbox = $("#rc-screenshot-lightbox");
+        const lightboxImage = $("#rc-lightbox-image");
+        const lightboxTitle = $("#rc-lightbox-title");
+        const lightboxDescription =
+            $("#rc-lightbox-description");
+        const lightboxLink = $("#rc-lightbox-link");
+
+        const motion = window.matchMedia(
+            "(prefers-reduced-motion: reduce)"
+        );
+
+        const websites = WEBSITES.filter(site =>
+            site.published || CONFIG.showUnpublished
+        );
+
+        if (!websites.length) {
+
+            section.hidden = true;
+            return;
+
+        }
+
+        let visibleCards = 1;
+        let cloneCount = 0;
+        let position = 0;
+        let logicalIndex = 0;
+        let step = 0;
+
+        let transitioning = false;
+        let transitionTimer = null;
+        let autoplayTimer = null;
+
+        let userPaused = !CONFIG.autoplay;
+        let hovered = false;
+        let focused = false;
+        let inView = true;
+
+        let dragging = false;
+        let pointerId = null;
+        let startX = 0;
+        let startY = 0;
+        let dragDistance = 0;
+        let suppressClickUntil = 0;
+
+        let lightboxTrigger = null;
+
+        /* ==========================================
+           SAFE HTML HELPERS
+           ========================================== */
+
+        function escapeHTML(value) {
+
+            return String(value ?? "").replace(
+                /[&<>"']/g,
+                character => ({
+                    "&": "&amp;",
+                    "<": "&lt;",
+                    ">": "&gt;",
+                    '"': "&quot;",
+                    "'": "&#39;"
+                })[character]
+            );
+
+        }
+
+        function safeURL(value) {
+
+            if (!value) return "";
+
+            try {
+
+                const url = new URL(
+                    value,
+                    window.location.origin
+                );
+
+                return ["https:", "http:"].includes(
+                    url.protocol
+                ) ? url.href : "";
+
+            } catch {
+
+                return "";
+
+            }
+
+        }
+
+        function getDomain(url) {
+
+            if (!url) return "Website Preview";
+
+            try {
+
+                return new URL(url).hostname;
+
+            } catch {
+
+                return "Website Preview";
+
+            }
+
+        }
+
+        function formatNumber(number) {
+
+            return String(number).padStart(2, "0");
+
+        }
+
+        function normalizeIndex(index) {
+
+            return (
+                (index % websites.length) +
+                websites.length
+            ) % websites.length;
+
+        }
+
+        /* ==========================================
+           WEBSITE CARD GENERATOR
+           ========================================== */
+
+        function createCard(site, index, isClone = false) {
+
+            const url = safeURL(site.url);
+            const screenshot = safeURL(site.screenshot);
+
+            const accent = /^#[0-9a-f]{6}$/i.test(
+                site.accent
+            ) ? site.accent : "#c4a5ff";
+
+            const card = document.createElement("article");
+
+            card.className = "rc-website-card";
+            card.dataset.siteIndex = index;
+
+            card.style.setProperty(
+                "--site-accent",
+                accent
+            );
+
+            if (isClone) {
+
+                card.dataset.clone = "true";
+
+            }
+
+            card.innerHTML = `
+
+                <div class="rc-card-light"></div>
+
+                <div class="rc-browser">
+
+                    <div class="rc-browser-toolbar">
+
+                        <div class="rc-browser-dots"
+                            aria-hidden="true">
+
+                            <span></span>
+                            <span></span>
+                            <span></span>
+
+                        </div>
+
+                        <div class="rc-browser-address">
+
+                            ${escapeHTML(getDomain(url))}
+
+                        </div>
+
+                    </div>
+
+                    <button
+                        type="button"
+                        class="rc-website-preview"
+                        aria-label="View ${escapeHTML(site.name)} screenshot"
+                        disabled>
+
+                        <div class="rc-screenshot-placeholder">
+
+                            <div class="rc-placeholder-symbol">
+
+                                ${escapeHTML(site.symbol)}
+
+                            </div>
+
+                            <div class="rc-placeholder-name">
+
+                                ${escapeHTML(site.name)}
+
+                            </div>
+
+                            <div class="rc-placeholder-label">
+
+                                ${site.published
+                                    ? "SCREENSHOT COMING SOON"
+                                    : "IN DEVELOPMENT"}
+
+                            </div>
+
+                        </div>
+
+                        ${screenshot ? `
+
+                            <img
+                                src="${escapeHTML(screenshot)}"
+                                alt="${escapeHTML(site.name)} website"
+                                loading="lazy"
+                                decoding="async"
+                                draggable="false"
+                                hidden>
+
+                        ` : ""}
+
+                        <div class="rc-preview-overlay">
+
+                            <span class="rc-preview-expand">
+
+                                View Screenshot &#8599;
+
+                            </span>
+
+                        </div>
+
+                    </button>
+
+                </div>
+
+                <div class="rc-website-info">
+
+                    <div>
+
+                        <div class="rc-website-category">
+
+                            <span class="rc-category-dot"></span>
+
+                            ${escapeHTML(site.category)}
+
+                        </div>
+
+                        <h3 class="rc-website-title">
+
+                            ${escapeHTML(site.name)}
+
+                        </h3>
+
+                        <p class="rc-website-description">
+
+                            ${escapeHTML(site.description)}
+
+                        </p>
+
+                    </div>
+
+                    <div class="rc-website-card-bottom">
+
+                        <span class="rc-website-type">
+
+                            ${escapeHTML(site.type)}
+
+                        </span>
+
+                        ${url && site.published ? `
+
+                            <a
+                                href="${escapeHTML(url)}"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="rc-website-link">
+
+                                Visit Website
+                                <span>&#8599;</span>
+
+                            </a>
+
+                        ` : `
+
+                            <span class="rc-website-type">
+
+                                ${site.published
+                                    ? "Portfolio Project"
+                                    : "Coming Soon"}
+
+                            </span>
+
+                        `}
+
+                    </div>
+
+                </div>
+
+            `;
+
+            const image = card.querySelector("img");
+            const preview = card.querySelector(
+                ".rc-website-preview"
+            );
+
+            const placeholder = card.querySelector(
+                ".rc-screenshot-placeholder"
+            );
+
+            if (image) {
+
+                const onLoad = () => {
+
+                    image.hidden = false;
+                    placeholder.hidden = true;
+                    preview.disabled = false;
+
+                };
+
+                const onError = () => {
+
+                    image.hidden = true;
+                    placeholder.hidden = false;
+                    preview.disabled = true;
+
+                };
+
+                image.addEventListener("load", onLoad);
+                image.addEventListener("error", onError);
+
+                if (image.complete) {
+
+                    if (image.naturalWidth > 0) {
+
+                        onLoad();
+
+                    } else {
+
+                        onError();
+
+                    }
+
+                }
+
+            }
+
+            card.addEventListener(
+                "pointermove",
+                event => {
+
+                    if (motion.matches) return;
+
+                    const rect =
+                        card.getBoundingClientRect();
+
+                    card.style.setProperty(
+                        "--card-x",
+                        event.clientX - rect.left + "px"
+                    );
+
+                    card.style.setProperty(
+                        "--card-y",
+                        event.clientY - rect.top + "px"
+                    );
+
+                }
+            );
+
+            return card;
+
+        }
+
+        /* ==========================================
+           BUILD PAGINATION
+           ========================================== */
+
+        websites.forEach((site, index) => {
+
+            const button = document.createElement("button");
+
+            button.type = "button";
+            button.className = "rc-pagination-dot";
+
+            button.setAttribute(
+                "aria-label",
+                "Show " + site.name
+            );
+
+            button.addEventListener("click", () => {
+
+                goTo(index);
+
+            });
+
+            pagination.appendChild(button);
+
+        });
+
+        totalCounter.textContent =
+            formatNumber(websites.length);
+
+        /* ==========================================
+           CAROUSEL LAYOUT
+           ========================================== */
+
+        function updateCardAccessibility() {
+
+            const cards = [...track.children];
+
+            cards.forEach((card, index) => {
+
+                const visible =
+                    index >= position &&
+                    index < position + visibleCards;
+
+                card.inert = !visible;
+
+                card.setAttribute(
+                    "aria-hidden",
+                    String(!visible)
+                );
+
+            });
+
+        }
+
+        function updateIndicators() {
+
+            logicalIndex = normalizeIndex(
+                position - cloneCount
+            );
+
+            currentCounter.textContent =
+                formatNumber(logicalIndex + 1);
+
+            [...pagination.children].forEach(
+                (dot, index) => {
+
+                    const active = index === logicalIndex;
+
+                    dot.classList.toggle(
+                        "rc-active",
+                        active
+                    );
+
+                    if (active) {
+
+                        dot.setAttribute(
+                            "aria-current",
+                            "true"
+                        );
+
+                    } else {
+
+                        dot.removeAttribute(
+                            "aria-current"
+                        );
+
+                    }
+
+                }
+            );
+
+        }
+
+        function setTransform(animate = true, offset = 0) {
+
+            track.classList.toggle(
+                "rc-no-transition",
+                !animate || motion.matches
+            );
+
+            track.style.transform =
+                `translate3d(${-(position * step) + offset}px,0,0)`;
+
+        }
+
+        function finishTransition() {
+
+            clearTimeout(transitionTimer);
+
+            if (!transitioning) return;
+
+            transitioning = false;
+
+            const normalized = normalizeIndex(
+                position - cloneCount
+            );
+
+            const canonicalPosition =
+                cloneCount + normalized;
+
+            if (position !== canonicalPosition) {
+
+                position = canonicalPosition;
+
+                setTransform(false);
+
+            }
+
+            updateIndicators();
+            updateCardAccessibility();
+
+        }
+
+        function rebuild() {
+
+            clearTimeout(transitionTimer);
+
+            transitioning = false;
+            dragging = false;
+            pointerId = null;
+
+            viewport.classList.remove("rc-dragging");
+
+            const requestedVisible = parseInt(
+                getComputedStyle(track)
+                    .getPropertyValue("--rc-visible"),
+                10
+            ) || 1;
+
+            visibleCards = Math.min(
+                requestedVisible,
+                websites.length
+            );
+
+            track.style.setProperty(
+                "--rc-visible",
+                visibleCards
+            );
+
+            // Only loop when there are more websites
+            // than available visible slots.
+
+            cloneCount = websites.length > visibleCards
+                ? visibleCards
+                : 0;
+
+            const fragment =
+                document.createDocumentFragment();
+
+            for (let i = -cloneCount; i < 0; i++) {
+
+                const index = normalizeIndex(i);
+
+                fragment.appendChild(
+                    createCard(
+                        websites[index],
+                        index,
+                        true
+                    )
+                );
+
+            }
+
+            websites.forEach((site, index) => {
+
+                fragment.appendChild(
+                    createCard(site, index)
+                );
+
+            });
+
+            for (let i = 0; i < cloneCount; i++) {
+
+                const index = normalizeIndex(i);
+
+                fragment.appendChild(
+                    createCard(
+                        websites[index],
+                        index,
+                        true
+                    )
+                );
+
+            }
+
+            track.replaceChildren(fragment);
+
+            const firstCard = track.firstElementChild;
+
+            const gap = parseFloat(
+                getComputedStyle(track).columnGap
+            ) || 0;
+
+            step =
+                firstCard.getBoundingClientRect().width +
+                gap;
+
+            position = cloneCount
+                ? cloneCount + logicalIndex
+                : 0;
+
+            setTransform(false);
+            updateIndicators();
+            updateCardAccessibility();
+
+            const canScroll = cloneCount > 0;
+
+            previousButton.hidden = !canScroll;
+            nextButton.hidden = !canScroll;
+            playButton.hidden = !canScroll;
+            pagination.hidden = !canScroll;
+
+            $(".rc-showcase-hint").hidden = !canScroll;
+
+            syncAutoplay();
+
+        }
+
+        /* ==========================================
+           INFINITE NAVIGATION
+           ========================================== */
+
+        function moveBy(amount) {
+
+            if (
+                transitioning ||
+                !cloneCount ||
+                !amount
+            ) return;
+
+            position += amount;
+
+            transitioning = true;
+
+            setTransform(true);
+            updateIndicators();
+
+            if (motion.matches) {
+
+                finishTransition();
+
+            } else {
+
+                transitionTimer = setTimeout(
+                    finishTransition,
+                    750
+                );
+
+            }
+
+        }
+
+        function goTo(index) {
+
+            if (!cloneCount || transitioning) return;
+
+            const target = normalizeIndex(index);
+
+            let difference = target - logicalIndex;
+
+            if (difference > websites.length / 2) {
+
+                difference -= websites.length;
+
+            } else if (
+                difference < -websites.length / 2
+            ) {
+
+                difference += websites.length;
+
+            }
+
+            const candidate = position + difference;
+
+            if (
+                candidate < 0 ||
+                candidate + visibleCards >
+                    track.children.length
+            ) {
+
+                position = cloneCount + target;
+
+                setTransform(false);
+                updateIndicators();
+                updateCardAccessibility();
+
+            } else {
+
+                moveBy(difference);
+
+            }
+
+            syncAutoplay();
+
+        }
+
+        track.addEventListener(
+            "transitionend",
+            event => {
+
+                if (
+                    event.target === track &&
+                    event.propertyName === "transform"
+                ) {
+
+                    finishTransition();
+
+                }
+
+            }
+        );
+
+        previousButton.addEventListener("click", () => {
+
+            moveBy(-1);
+            syncAutoplay();
+
+        });
+
+        nextButton.addEventListener("click", () => {
+
+            moveBy(1);
+            syncAutoplay();
+
+        });
+
+        /* ==========================================
+           AUTOPLAY
+           ========================================== */
+
+        function syncAutoplay() {
+
+            clearInterval(autoplayTimer);
+
+            playButton.textContent =
+                userPaused ? "▶" : "Ⅱ";
+
+            playButton.setAttribute(
+                "aria-label",
+                userPaused
+                    ? "Play automatic slideshow"
+                    : "Pause automatic slideshow"
+            );
+
+            if (
+                userPaused ||
+                motion.matches ||
+                hovered ||
+                focused ||
+                dragging ||
+                !inView ||
+                document.hidden ||
+                lightbox.open ||
+                !cloneCount
+            ) return;
+
+            autoplayTimer = setInterval(() => {
+
+                moveBy(1);
+
+            }, CONFIG.autoplayDelay);
+
+        }
+
+        playButton.addEventListener("click", () => {
+
+            userPaused = !userPaused;
+
+            syncAutoplay();
+
+        });
+
+        section.addEventListener("pointerenter", event => {
+
+            if (event.pointerType !== "mouse") return;
+
+            hovered = true;
+
+            syncAutoplay();
+
+        });
+
+        section.addEventListener("pointerleave", () => {
+
+            hovered = false;
+
+            syncAutoplay();
+
+        });
+
+        section.addEventListener("focusin", () => {
+
+            focused = true;
+
+            syncAutoplay();
+
+        });
+
+        section.addEventListener("focusout", event => {
+
+            if (!section.contains(event.relatedTarget)) {
+
+                focused = false;
+
+                syncAutoplay();
+
+            }
+
+        });
+
+        document.addEventListener(
+            "visibilitychange",
+            syncAutoplay
+        );
+
+        if ("IntersectionObserver" in window) {
+
+            new IntersectionObserver(entries => {
+
+                inView = entries[0].isIntersecting;
+
+                syncAutoplay();
+
+            }, {
+                threshold: .1
+            }).observe(section);
+
+        }
+
+        /* ==========================================
+           TOUCH AND MOUSE DRAGGING
+           ========================================== */
+
+        viewport.addEventListener("pointerdown", event => {
+
+            if (
+                transitioning ||
+                !cloneCount ||
+                !event.isPrimary ||
+                event.button !== 0
+            ) return;
+
+            pointerId = event.pointerId;
+            startX = event.clientX;
+            startY = event.clientY;
+            dragDistance = 0;
+
+        });
+
+        viewport.addEventListener("pointermove", event => {
+
+            if (event.pointerId !== pointerId) return;
+
+            const deltaX = event.clientX - startX;
+            const deltaY = event.clientY - startY;
+
+            if (!dragging) {
+
+                if (Math.abs(deltaY) > Math.abs(deltaX)
+                    && Math.abs(deltaY) > 8) {
+
+                    pointerId = null;
+                    return;
+
+                }
+
+                if (Math.abs(deltaX) < 8) return;
+
+                dragging = true;
+
+                viewport.setPointerCapture(
+                    event.pointerId
+                );
+
+                viewport.classList.add("rc-dragging");
+
+                syncAutoplay();
+
+            }
+
+            if (event.cancelable) {
+
+                event.preventDefault();
+
+            }
+
+            dragDistance = deltaX;
+
+            const boundedDistance = Math.max(
+                -step,
+                Math.min(step, dragDistance)
+            );
+
+            setTransform(false, boundedDistance);
+
+        });
+
+        function endDrag(event, cancelled = false) {
+
+            if (event.pointerId !== pointerId) return;
+
+            pointerId = null;
+
+            if (!dragging) return;
+
+            dragging = false;
+
+            viewport.classList.remove("rc-dragging");
+
+            suppressClickUntil = performance.now() + 350;
+
+            if (
+                !cancelled &&
+                Math.abs(dragDistance) >
+                    CONFIG.dragThreshold
+            ) {
+
+                moveBy(dragDistance < 0 ? 1 : -1);
+
+            } else {
+
+                setTransform(true);
+
+            }
+
+            dragDistance = 0;
+
+            syncAutoplay();
+
+        }
+
+        viewport.addEventListener(
+            "pointerup",
+            event => endDrag(event)
+        );
+
+        viewport.addEventListener(
+            "pointercancel",
+            event => endDrag(event, true)
+        );
+
+        viewport.addEventListener(
+            "lostpointercapture",
+            event => endDrag(event, true)
+        );
+
+        viewport.addEventListener(
+            "dragstart",
+            event => event.preventDefault()
+        );
+
+        viewport.addEventListener(
+            "click",
+            event => {
+
+                if (performance.now() < suppressClickUntil) {
+
+                    event.preventDefault();
+                    event.stopImmediatePropagation();
+
+                }
+
+            },
+            true
+        );
+
+        /* ==========================================
+           KEYBOARD NAVIGATION
+           ========================================== */
+
+        viewport.addEventListener("keydown", event => {
+
+            if (event.key === "ArrowRight") {
+
+                event.preventDefault();
+                moveBy(1);
+
+            }
+
+            if (event.key === "ArrowLeft") {
+
+                event.preventDefault();
+                moveBy(-1);
+
+            }
+
+            if (event.key === "Home") {
+
+                event.preventDefault();
+                goTo(0);
+
+            }
+
+            if (event.key === "End") {
+
+                event.preventDefault();
+                goTo(websites.length - 1);
+
+            }
+
+        });
+
+        /* ==========================================
+           SCREENSHOT LIGHTBOX
+           ========================================== */
+
+        track.addEventListener("click", event => {
+
+            const preview = event.target.closest(
+                ".rc-website-preview"
+            );
+
+            if (!preview || preview.disabled) return;
+
+            const card = preview.closest(
+                ".rc-website-card"
+            );
+
+            const site = websites[
+                Number(card.dataset.siteIndex)
+            ];
+
+            if (!site) return;
+
+            const screenshot = safeURL(site.screenshot);
+            const url = safeURL(site.url);
+
+            if (!screenshot) return;
+
+            lightboxTrigger = preview;
+
+            lightboxTitle.textContent = site.name;
+
+            lightboxDescription.textContent =
+                site.description;
+
+            lightboxImage.src = screenshot;
+
+            lightboxImage.alt =
+                site.name + " full website screenshot";
+
+            lightboxLink.hidden =
+                !url || !site.published;
+
+            if (url) {
+
+                lightboxLink.href = url;
+
+            } else {
+
+                lightboxLink.removeAttribute("href");
+
+            }
+
+            lightbox.showModal();
+
+            syncAutoplay();
+
+        });
+
+        $("#rc-lightbox-close")
+            .addEventListener("click", () => {
+
+                lightbox.close();
+
+            });
+
+        lightbox.addEventListener("click", event => {
+
+            if (event.target !== lightbox) return;
+
+            const rect = lightbox.getBoundingClientRect();
+
+            if (
+                event.clientX < rect.left ||
+                event.clientX > rect.right ||
+                event.clientY < rect.top ||
+                event.clientY > rect.bottom
+            ) {
+
+                lightbox.close();
+
+            }
+
+        });
+
+        lightbox.addEventListener("close", () => {
+
+            lightboxImage.removeAttribute("src");
+
+            if (
+                lightboxTrigger &&
+                lightboxTrigger.isConnected
+            ) {
+
+                lightboxTrigger.focus();
+
+            }
+
+            syncAutoplay();
+
+        });
+
+        /* ==========================================
+           RESPONSIVE LAYOUT
+           ========================================== */
+
+        let resizeFrame = null;
+        let previousWidth = 0;
+
+        function scheduleResize() {
+
+            if (resizeFrame !== null) {
+
+                cancelAnimationFrame(resizeFrame);
+
+            }
+
+            resizeFrame = requestAnimationFrame(() => {
+
+                resizeFrame = null;
+
+                const width = viewport.clientWidth;
+
+                if (width === previousWidth) return;
+
+                previousWidth = width;
+
+                // Allow responsive CSS to determine
+                // the correct number of visible cards.
+
+                track.style.removeProperty("--rc-visible");
+
+                rebuild();
+
+            });
+
+        }
+
+        if ("ResizeObserver" in window) {
+
+            new ResizeObserver(
+                scheduleResize
+            ).observe(viewport);
+
+        }
+
+        window.addEventListener(
+            "resize",
+            scheduleResize
+        );
+
+        motion.addEventListener("change", () => {
+
+            finishTransition();
+
+            setTransform(false);
+
+            syncAutoplay();
+
+        });
+
+        /* ==========================================
+           INITIALIZE
+           ========================================== */
+
+        previousWidth = viewport.clientWidth;
+
+        rebuild();
+
+        console.info(
+            "[RobbieCalvin] Website showcase initialized."
+        );
+
+    }
+
+    if (document.readyState === "loading") {
+
+        document.addEventListener(
+            "DOMContentLoaded",
+            initializeShowcase,
+            { once: true }
+        );
+
+    } else {
+
+        initializeShowcase();
+
+    }
+
+})();
+
+</script>
+
+<script src="../assets/js/robbie-footer.js" defer></script>
+
+</body>
+</html>
