@@ -1,0 +1,1 @@
+(()=>{const b=document.querySelector('[data-copy-link]');if(b)b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(location.href);b.textContent='Link copied';setTimeout(()=>b.textContent='Copy link',1800)}catch{b.textContent='Copy unavailable'}})})();
