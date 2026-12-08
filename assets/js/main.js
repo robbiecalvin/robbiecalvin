@@ -1090,6 +1090,15 @@
                 padding: 25px 20px;
             }
 
+            #rch-root .rch-menu-heading {
+                align-items: flex-start;
+            }
+
+            #rch-root .rch-menu-title {
+                max-width: 12ch;
+                font-size: clamp(27px, 9vw, 38px);
+            }
+
             #rch-root .rch-menu-grid {
                 grid-template-columns: 1fr;
             }
@@ -1099,11 +1108,18 @@
             }
 
             #rch-root .rch-feature {
+                align-items: flex-start;
+                flex-direction: column;
                 padding: 18px;
             }
 
             #rch-root .rch-feature-title {
                 font-size: 18px;
+            }
+
+            #rch-root .rch-feature-price {
+                align-self: flex-end;
+                font-size: 42px;
             }
 
             #rch-root .rch-menu-footer {
