@@ -898,3 +898,571 @@ p {
 .service {
     padding: 18px;
     border: 1px solid ${demo.foreground}20;
+    font-size: 12px;
+}
+
+.service span {
+    display: block;
+    color: ${demo.accent};
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+.about {
+    padding: 40px 6%;
+}
+
+footer {
+    padding: 20px 6%;
+    border-top: 1px solid ${demo.foreground}20;
+    font-size: 10px;
+    opacity: .6;
+}
+
+@media(max-width: 600px) {
+
+    nav {
+        padding: 20px 6%;
+    }
+
+    .nav-links {
+        gap: 10px;
+        font-size: 9px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 40px 7%;
+        min-height: auto;
+    }
+
+    .artwork {
+        min-height: 180px;
+    }
+
+    .shape {
+        width: 50%;
+    }
+
+    .ring {
+        width: 60%;
+    }
+
+    .service-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media(prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+}
+
+</style>
+</head>
+<body>
+
+<nav>
+    <div class="brand">${demo.name}</div>
+    <div class="nav-links">
+        <a href="#about">ABOUT</a>
+        <a href="#services">SERVICES</a>
+    </div>
+</nav>
+
+<section class="hero">
+
+    <div class="content">
+        <div class="eyebrow">${demo.eyebrow}</div>
+        <h1>${demo.headline}</h1>
+        <p>${demo.description}</p>
+        <a class="cta" href="#services">${demo.cta} ↗</a>
+    </div>
+
+    <div class="artwork" aria-hidden="true">
+        <div class="shape"></div>
+        <div class="ring"></div>
+        <div class="number">${demo.number}</div>
+    </div>
+
+</section>
+
+<section class="services" id="services">
+
+    <h2>Designed around you.</h2>
+
+    <div class="service-grid">
+
+        ${demo.services.map((service, index) => `
+            <div class="service">
+                <span>0${index + 1}</span>
+                ${service}
+            </div>
+        `).join("")}
+
+    </div>
+
+</section>
+
+<section class="about" id="about">
+    <h2>${demo.name}</h2>
+    <p>${demo.description}</p>
+</section>
+
+<footer>
+    Original website design concept by Robbie Calvin.
+    Illustrative business, not a live client website.
+</footer>
+
+</body>
+</html>`;
+
+    }
+
+    /* =========================================
+       SHOWCASE INTERACTIONS
+       ========================================= */
+
+    const demoFrame = $("#demo-frame");
+    const previewDevice = $("#preview-device");
+    const previewDialog = $("#preview-dialog");
+
+    let activeDemo = "beauty";
+
+    function loadDemo(key) {
+
+        if (!Object.hasOwn(demos, key)) return;
+
+        activeDemo = key;
+
+        const demo = demos[key];
+
+        demoFrame.srcdoc = createDemoHTML(demo);
+
+        $("#demo-name").textContent = demo.name;
+
+        $("#demo-category").textContent = demo.category;
+
+        $("#demo-address").textContent = demo.address;
+
+        $$(".showcase-tab").forEach(button => {
+
+            const active = button.dataset.demo === key;
+
+            button.classList.toggle("active", active);
+
+            button.setAttribute(
+                "aria-pressed",
+                String(active)
+            );
+
+        });
+
+    }
+
+    $$(".showcase-tab").forEach(button => {
+
+        button.addEventListener("click", () => {
+
+            loadDemo(button.dataset.demo);
+
+        });
+
+    });
+
+    $$(".device-button").forEach(button => {
+
+        button.addEventListener("click", () => {
+
+            const device = button.dataset.device;
+
+            if (!["desktop", "tablet", "mobile"].includes(device)) {
+                return;
+            }
+
+            previewDevice.classList.remove(
+                "desktop",
+                "tablet",
+                "mobile"
+            );
+
+            previewDevice.classList.add(device);
+
+            $$(".device-button").forEach(item => {
+
+                const active = item === button;
+
+                item.classList.toggle("active", active);
+
+                item.setAttribute(
+                    "aria-pressed",
+                    String(active)
+                );
+
+            });
+
+        });
+
+    });
+
+    $("#fullscreen-preview").addEventListener("click", () => {
+
+        $("#dialog-title").textContent =
+            `${demos[activeDemo].name} — Design Concept`;
+
+        $("#fullscreen-frame").srcdoc =
+            createDemoHTML(demos[activeDemo]);
+
+        previewDialog.showModal();
+
+    });
+
+    $("#close-preview").addEventListener("click", () => {
+
+        previewDialog.close();
+
+    });
+
+    previewDialog.addEventListener("click", event => {
+
+        if (event.target === previewDialog) {
+            previewDialog.close();
+        }
+
+    });
+
+    previewDialog.addEventListener("close", () => {
+
+        $("#fullscreen-frame").srcdoc = "";
+
+        $("#fullscreen-preview").focus();
+
+    });
+
+    loadDemo(activeDemo);
+
+    /* =========================================
+       FAQ ACCORDION
+       ========================================= */
+
+    const faqItems = $$(".faq-list details");
+
+    faqItems.forEach(item => {
+
+        item.addEventListener("toggle", () => {
+
+            if (!item.open) return;
+
+            faqItems.forEach(other => {
+
+                if (other !== item && other.open) {
+                    other.open = false;
+                }
+
+            });
+
+        });
+
+    });
+
+    /* =========================================
+       MULTI-STEP PROJECT INTAKE
+       ========================================= */
+
+    const form = $("#project-form");
+
+    const steps = $$(".wizard-step", form);
+
+    const backButton = $("#wizard-back");
+    const nextButton = $("#wizard-next");
+    const submitButton = $("#wizard-submit");
+
+    const formStatus = $("#form-status");
+
+    let currentStep = 0;
+    let submitting = false;
+
+    function showStep(index, moveFocus = true) {
+
+        if (index < 0 || index >= steps.length) return;
+
+        currentStep = index;
+
+        steps.forEach((step, i) => {
+
+            const active = i === index;
+
+            step.hidden = !active;
+
+            step.classList.toggle("active", active);
+
+        });
+
+        const percentage = Math.round(
+            (index + 1) / steps.length * 100
+        );
+
+        $("#wizard-step-label").textContent =
+            `STEP ${index + 1} OF ${steps.length}`;
+
+        $("#wizard-percent").textContent =
+            `${percentage}%`;
+
+        $("#wizard-progress-fill").style.width =
+            `${percentage}%`;
+
+        $(".wizard-progress").setAttribute(
+            "aria-valuenow",
+            String(percentage)
+        );
+
+        backButton.hidden = index === 0;
+
+        nextButton.hidden = index === steps.length - 1;
+
+        submitButton.hidden = index !== steps.length - 1;
+
+        formStatus.textContent = "";
+
+        if (moveFocus) {
+
+            const legend = $("legend", steps[index]);
+
+            legend.setAttribute("tabindex", "-1");
+
+            legend.focus({ preventScroll: true });
+
+        }
+
+    }
+
+    function validateStep(index) {
+
+        const controls = $$(
+            "input, select, textarea",
+            steps[index]
+        );
+
+        for (const control of controls) {
+
+            if (!control.checkValidity()) {
+
+                showStep(index, false);
+
+                control.reportValidity();
+
+                control.focus();
+
+                return false;
+
+            }
+
+        }
+
+        return true;
+
+    }
+
+    nextButton.addEventListener("click", () => {
+
+        if (validateStep(currentStep)) {
+
+            showStep(currentStep + 1);
+
+        }
+
+    });
+
+    backButton.addEventListener("click", () => {
+
+        showStep(currentStep - 1);
+
+    });
+
+    // Native validation is handled step-by-step so that
+    // invalid fields on hidden steps can be revealed.
+
+    form.noValidate = true;
+
+    form.addEventListener("keydown", event => {
+
+        if (
+            event.key === "Enter" &&
+            event.target.tagName === "INPUT" &&
+            !["checkbox", "radio"].includes(event.target.type) &&
+            currentStep < steps.length - 1
+        ) {
+
+            event.preventDefault();
+
+            nextButton.click();
+
+        }
+
+    });
+
+    function collectProjectData() {
+
+        const data = new FormData(form);
+
+        return {
+
+            businessName: data.get("businessName"),
+            industry: data.get("industry"),
+            website: data.get("website"),
+
+            goals: data.getAll("goals"),
+            services: data.get("services"),
+
+            design: data.get("design"),
+            designNotes: data.get("designNotes"),
+
+            assets: data.getAll("assets"),
+            assetNotes: data.get("assetNotes"),
+
+            customerName: data.get("customerName"),
+            email: data.get("email"),
+            phone: data.get("phone"),
+
+            consent: data.has("consent"),
+
+            source: "100-dollar-landing-page",
+
+            submittedAt: new Date().toISOString()
+
+        };
+
+    }
+
+    form.addEventListener("submit", async event => {
+
+        event.preventDefault();
+
+        if (submitting) return;
+
+        if (currentStep !== steps.length - 1) {
+
+            if (validateStep(currentStep)) {
+                showStep(currentStep + 1);
+            }
+
+            return;
+
+        }
+
+        for (let i = 0; i < steps.length; i++) {
+
+            if (!validateStep(i)) return;
+
+        }
+
+        /*
+         * Never display a successful submission unless
+         * a configured backend actually accepts it.
+         */
+
+        if (!CONFIG.submissionEndpoint) {
+
+            formStatus.textContent =
+                "Your project details are ready. " +
+                "The submission service is not connected yet. " +
+                "No information has been sent.";
+
+            return;
+
+        }
+
+        submitting = true;
+
+        submitButton.disabled = true;
+        backButton.disabled = true;
+
+        submitButton.textContent = "Submitting...";
+
+        formStatus.textContent = "";
+
+        const controller = new AbortController();
+
+        const timeout = setTimeout(
+            () => controller.abort(),
+            15000
+        );
+
+        try {
+
+            const response = await fetch(
+                CONFIG.submissionEndpoint,
+                {
+                    method: "POST",
+
+                    headers: {
+                        "Content-Type": "application/json",
+                        "Accept": "application/json"
+                    },
+
+                    body: JSON.stringify(
+                        collectProjectData()
+                    ),
+
+                    signal: controller.signal,
+
+                    credentials: "same-origin"
+                }
+            );
+
+            if (!response.ok) {
+
+                throw new Error("Submission rejected");
+
+            }
+
+            const result = await response.json();
+
+            if (result.success !== true) {
+
+                throw new Error("Submission not confirmed");
+
+            }
+
+            form.hidden = true;
+
+            $("#form-success").hidden = false;
+
+            $("#wizard-step-label").textContent = "COMPLETE";
+
+            $("#wizard-percent").textContent = "100%";
+
+            $("#wizard-progress-fill").style.width = "100%";
+
+            const successHeading = $("#form-success h3");
+
+            successHeading.setAttribute("tabindex", "-1");
+
+            successHeading.focus();
+
+            form.reset();
+
+        } catch (error) {
+
+            formStatus.textContent =
+                "Your enquiry could not be submitted. " +
+                "Your details are still here. Please try again.";
+
+        } finally {
+
+            clearTimeout(timeout);
+
+            submitting = false;
+
+            submitButton.disabled = false;
+            backButton.disabled = false;
+
+            submitButton.textContent = "Submit Project ↗";
+
+        }
+
+    });
+
+    showStep(0, false);
+
+});
