@@ -595,7 +595,7 @@
         rgba(102,229,176,.12),
         transparent 75%
     );
-    opacity: 0;
+    opacity: 1;
     transition: opacity .3s;
 }
 
@@ -1212,7 +1212,7 @@
 }
 
 .sa-page.sa-js .sa-reveal {
-    opacity: 0;
+    opacity: 1;
     transform: translateY(25px);
     transition:
         opacity .7s var(--sa-ease),
