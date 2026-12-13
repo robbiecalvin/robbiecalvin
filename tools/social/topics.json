@@ -1,0 +1,352 @@
+{
+  "blog/ai-unlocked/understanding-artificial-intelligence/what-exactly-is-artificial-intelligence": {
+    "code": "01.01",
+    "icon": "BrainCircuit",
+    "hue": 202
+  },
+  "blog/ai-unlocked/understanding-artificial-intelligence/how-ai-actually-works": {
+    "code": "01.02",
+    "icon": "Cpu",
+    "hue": 204
+  },
+  "blog/ai-unlocked/understanding-artificial-intelligence/the-ai-ecosystem": {
+    "code": "01.03",
+    "icon": "Network",
+    "hue": 206
+  },
+  "blog/ai-unlocked/understanding-artificial-intelligence/what-ai-can-actually-do": {
+    "code": "01.04",
+    "icon": "Sparkles",
+    "hue": 208
+  },
+  "blog/ai-unlocked/understanding-artificial-intelligence/where-ai-goes-horribly-wrong": {
+    "code": "01.05",
+    "icon": "TriangleAlert",
+    "hue": 210
+  },
+  "blog/ai-unlocked/understanding-artificial-intelligence/your-first-conversation-with-ai": {
+    "code": "01.06",
+    "icon": "MessagesSquare",
+    "hue": 212
+  },
+  "blog/ai-unlocked/understanding-artificial-intelligence/memory-context-personalization": {
+    "code": "01.07",
+    "icon": "MemoryStick",
+    "hue": 214
+  },
+  "blog/ai-unlocked/understanding-artificial-intelligence/privacy-security-responsible-ai": {
+    "code": "01.08",
+    "icon": "ShieldCheck",
+    "hue": 216
+  },
+  "blog/ai-unlocked/understanding-artificial-intelligence/thinking-with-ai-instead-of-thinking-less": {
+    "code": "01.09",
+    "icon": "BrainCog",
+    "hue": 218
+  },
+  "blog/ai-unlocked/understanding-artificial-intelligence/building-your-personal-ai-assistant": {
+    "code": "01.10",
+    "icon": "Bot",
+    "hue": 220
+  },
+  "blog/ai-unlocked/the-art-of-prompt-engineering/the-anatomy-of-an-effective-prompt": {
+    "code": "02.01",
+    "icon": "TextCursorInput",
+    "hue": 270
+  },
+  "blog/ai-unlocked/the-art-of-prompt-engineering/roles-personas-behavioral-instructions": {
+    "code": "02.02",
+    "icon": "Drama",
+    "hue": 272
+  },
+  "blog/ai-unlocked/the-art-of-prompt-engineering/context-engineering": {
+    "code": "02.03",
+    "icon": "Layers",
+    "hue": 274
+  },
+  "blog/ai-unlocked/the-art-of-prompt-engineering/precision-constraints-output-formatting": {
+    "code": "02.04",
+    "icon": "ListChecks",
+    "hue": 276
+  },
+  "blog/ai-unlocked/the-art-of-prompt-engineering/examples-patterns-few-shot-prompting": {
+    "code": "02.05",
+    "icon": "GalleryHorizontalEnd",
+    "hue": 278
+  },
+  "blog/ai-unlocked/the-art-of-prompt-engineering/iterative-prompting-refinement": {
+    "code": "02.06",
+    "icon": "RefreshCw",
+    "hue": 280
+  },
+  "blog/ai-unlocked/the-art-of-prompt-engineering/reasoning-criticism-problem-decomposition": {
+    "code": "02.07",
+    "icon": "Split",
+    "hue": 282
+  },
+  "blog/ai-unlocked/the-art-of-prompt-engineering/master-prompts-reusable-templates": {
+    "code": "02.08",
+    "icon": "Files",
+    "hue": 284
+  },
+  "blog/ai-unlocked/the-art-of-prompt-engineering/execution-handoffs-multi-step-workflows": {
+    "code": "02.09",
+    "icon": "Workflow",
+    "hue": 286
+  },
+  "blog/ai-unlocked/the-art-of-prompt-engineering/building-your-prompt-engineering-toolkit": {
+    "code": "02.10",
+    "icon": "Toolbox",
+    "hue": 288
+  },
+  "blog/ai-unlocked/ai-research-analysis-critical-thinking/ai-as-a-research-assistant": {
+    "code": "03.01",
+    "icon": "SearchCheck",
+    "hue": 170
+  },
+  "blog/ai-unlocked/ai-research-analysis-critical-thinking/finding-reliable-information": {
+    "code": "03.02",
+    "icon": "LibraryBig",
+    "hue": 172
+  },
+  "blog/ai-unlocked/ai-research-analysis-critical-thinking/fact-checking-source-verification": {
+    "code": "03.03",
+    "icon": "FileCheck2",
+    "hue": 174
+  },
+  "blog/ai-unlocked/ai-research-analysis-critical-thinking/deep-research-methodologies": {
+    "code": "03.04",
+    "icon": "Telescope",
+    "hue": 176
+  },
+  "blog/ai-unlocked/ai-research-analysis-critical-thinking/data-analysis-interpretation": {
+    "code": "03.05",
+    "icon": "ChartNoAxesCombined",
+    "hue": 178
+  },
+  "blog/ai-unlocked/ai-research-analysis-critical-thinking/bias-misinformation-hallucinations": {
+    "code": "03.06",
+    "icon": "Scale",
+    "hue": 180
+  },
+  "blog/ai-unlocked/ai-research-analysis-critical-thinking/competitive-intelligence-market-research": {
+    "code": "03.07",
+    "icon": "Radar",
+    "hue": 182
+  },
+  "blog/ai-unlocked/ai-research-analysis-critical-thinking/strategic-analysis-decision-making": {
+    "code": "03.08",
+    "icon": "Milestone",
+    "hue": 184
+  },
+  "blog/ai-unlocked/ai-research-analysis-critical-thinking/professional-research-reports": {
+    "code": "03.09",
+    "icon": "FileChartColumn",
+    "hue": 186
+  },
+  "blog/ai-unlocked/ai-research-analysis-critical-thinking/building-your-research-intelligence-system": {
+    "code": "03.10",
+    "icon": "BookOpenCheck",
+    "hue": 188
+  },
+  "blog/ai-unlocked/ai-personal-executive-assistant/transforming-ai-into-your-executive-assistant": {
+    "code": "04.01",
+    "icon": "UserRoundCog",
+    "hue": 35
+  },
+  "blog/ai-unlocked/ai-personal-executive-assistant/personal-knowledge-context-management": {
+    "code": "04.02",
+    "icon": "NotepadText",
+    "hue": 37
+  },
+  "blog/ai-unlocked/ai-personal-executive-assistant/email-professional-communication": {
+    "code": "04.03",
+    "icon": "MailOpen",
+    "hue": 39
+  },
+  "blog/ai-unlocked/ai-personal-executive-assistant/calendar-scheduling-time-management": {
+    "code": "04.04",
+    "icon": "CalendarClock",
+    "hue": 41
+  },
+  "blog/ai-unlocked/ai-personal-executive-assistant/document-creation-management": {
+    "code": "04.05",
+    "icon": "FilePenLine",
+    "hue": 43
+  },
+  "blog/ai-unlocked/ai-personal-executive-assistant/personal-finance-budgeting": {
+    "code": "04.06",
+    "icon": "Wallet",
+    "hue": 45
+  },
+  "blog/ai-unlocked/ai-personal-executive-assistant/task-management-productivity-systems": {
+    "code": "04.07",
+    "icon": "ListTodo",
+    "hue": 47
+  },
+  "blog/ai-unlocked/ai-personal-executive-assistant/meetings-notes-action-items": {
+    "code": "04.08",
+    "icon": "Presentation",
+    "hue": 49
+  },
+  "blog/ai-unlocked/ai-personal-executive-assistant/personal-workflows-connected-applications": {
+    "code": "04.09",
+    "icon": "Cable",
+    "hue": 51
+  },
+  "blog/ai-unlocked/ai-personal-executive-assistant/building-your-personal-executive-assistant-system": {
+    "code": "04.10",
+    "icon": "PanelsTopLeft",
+    "hue": 53
+  },
+  "blog/ai-unlocked/ai-powered-design-content-creation/introduction-to-ai-powered-creativity": {
+    "code": "05.01",
+    "icon": "Lightbulb",
+    "hue": 322
+  },
+  "blog/ai-unlocked/ai-powered-design-content-creation/ai-image-generation-visual-prompting": {
+    "code": "05.02",
+    "icon": "ImagePlus",
+    "hue": 324
+  },
+  "blog/ai-unlocked/ai-powered-design-content-creation/graphic-design-visual-composition": {
+    "code": "05.03",
+    "icon": "Shapes",
+    "hue": 326
+  },
+  "blog/ai-unlocked/ai-powered-design-content-creation/brand-identity-logo-development": {
+    "code": "05.04",
+    "icon": "PenTool",
+    "hue": 328
+  },
+  "blog/ai-unlocked/ai-powered-design-content-creation/copywriting-creative-writing": {
+    "code": "05.05",
+    "icon": "Feather",
+    "hue": 330
+  },
+  "blog/ai-unlocked/ai-powered-design-content-creation/social-media-content-creation": {
+    "code": "05.06",
+    "icon": "Share2",
+    "hue": 332
+  },
+  "blog/ai-unlocked/ai-powered-design-content-creation/ai-audio-music-voice-production": {
+    "code": "05.07",
+    "icon": "AudioLines",
+    "hue": 334
+  },
+  "blog/ai-unlocked/ai-powered-design-content-creation/ai-video-animation": {
+    "code": "05.08",
+    "icon": "Video",
+    "hue": 336
+  },
+  "blog/ai-unlocked/ai-powered-design-content-creation/creative-workflows-content-production-systems": {
+    "code": "05.09",
+    "icon": "GitMerge",
+    "hue": 338
+  },
+  "blog/ai-unlocked/ai-powered-design-content-creation/building-your-ai-creative-portfolio": {
+    "code": "05.10",
+    "icon": "BriefcaseBusiness",
+    "hue": 340
+  },
+  "blog/ai-unlocked/building-websites-and-apps-with-ai/introduction-to-ai-assisted-software-development": {
+    "code": "06.01",
+    "icon": "Terminal",
+    "hue": 222
+  },
+  "blog/ai-unlocked/building-websites-and-apps-with-ai/understanding-html-css-javascript": {
+    "code": "06.02",
+    "icon": "FileCode2",
+    "hue": 224
+  },
+  "blog/ai-unlocked/building-websites-and-apps-with-ai/building-professional-websites-with-ai": {
+    "code": "06.03",
+    "icon": "PanelsTopLeft",
+    "hue": 226
+  },
+  "blog/ai-unlocked/building-websites-and-apps-with-ai/ui-ux-design-responsive-interfaces": {
+    "code": "06.04",
+    "icon": "MonitorSmartphone",
+    "hue": 228
+  },
+  "blog/ai-unlocked/building-websites-and-apps-with-ai/building-interactive-web-applications": {
+    "code": "06.05",
+    "icon": "MousePointerClick",
+    "hue": 230
+  },
+  "blog/ai-unlocked/building-websites-and-apps-with-ai/databases-apis-backend-development": {
+    "code": "06.06",
+    "icon": "Database",
+    "hue": 232
+  },
+  "blog/ai-unlocked/building-websites-and-apps-with-ai/ai-coding-agents-development-workflows": {
+    "code": "06.07",
+    "icon": "BotMessageSquare",
+    "hue": 234
+  },
+  "blog/ai-unlocked/building-websites-and-apps-with-ai/github-version-control-collaboration": {
+    "code": "06.08",
+    "icon": "GitBranch",
+    "hue": 236
+  },
+  "blog/ai-unlocked/building-websites-and-apps-with-ai/hosting-deployment-security-testing": {
+    "code": "06.09",
+    "icon": "CloudCheck",
+    "hue": 238
+  },
+  "blog/ai-unlocked/building-websites-and-apps-with-ai/building-launching-your-first-application": {
+    "code": "06.10",
+    "icon": "Rocket",
+    "hue": 240
+  },
+  "blog/ai-unlocked/building-a-business-with-ai/introduction-to-ai-powered-entrepreneurship": {
+    "code": "07.01",
+    "icon": "Store",
+    "hue": 146
+  },
+  "blog/ai-unlocked/building-a-business-with-ai/business-ideation-opportunity-discovery": {
+    "code": "07.02",
+    "icon": "Lightbulb",
+    "hue": 148
+  },
+  "blog/ai-unlocked/building-a-business-with-ai/market-research-competitive-intelligence": {
+    "code": "07.03",
+    "icon": "ChartSpline",
+    "hue": 150
+  },
+  "blog/ai-unlocked/building-a-business-with-ai/business-models-pricing-monetization": {
+    "code": "07.04",
+    "icon": "Coins",
+    "hue": 152
+  },
+  "blog/ai-unlocked/building-a-business-with-ai/business-planning-financial-forecasting": {
+    "code": "07.05",
+    "icon": "ChartColumnIncreasing",
+    "hue": 154
+  },
+  "blog/ai-unlocked/building-a-business-with-ai/branding-marketing-customer-acquisition": {
+    "code": "07.06",
+    "icon": "Megaphone",
+    "hue": 156
+  },
+  "blog/ai-unlocked/building-a-business-with-ai/sales-proposals-client-management": {
+    "code": "07.07",
+    "icon": "Handshake",
+    "hue": 158
+  },
+  "blog/ai-unlocked/building-a-business-with-ai/business-operations-ai-automation": {
+    "code": "07.08",
+    "icon": "Settings2",
+    "hue": 160
+  },
+  "blog/ai-unlocked/building-a-business-with-ai/funding-investment-business-growth": {
+    "code": "07.09",
+    "icon": "TrendingUp",
+    "hue": 162
+  },
+  "blog/ai-unlocked/building-a-business-with-ai/building-launching-your-ai-powered-business": {
+    "code": "07.10",
+    "icon": "Rocket",
+    "hue": 164
+  }
+}
