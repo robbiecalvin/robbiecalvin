@@ -11511,6 +11511,7 @@ window.addEventListener(
   "use strict";
 
   const form = document.querySelector("#intake-form");
+  if (!form) return;
   const steps = [...document.querySelectorAll(".intake-step")];
   const progressFill = document.querySelector("#progress-fill");
   const stepLabel = document.querySelector("#step-label");
@@ -11677,6 +11678,8 @@ document.addEventListener("DOMContentLoaded", () => {
     /* =========================================
        FOOTER YEAR
        ========================================= */
+
+    if (!$("#particle-canvas")) return;
 
     $("#current-year").textContent =
         new Date().getFullYear();

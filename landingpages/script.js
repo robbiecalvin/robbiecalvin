@@ -39,6 +39,8 @@ document.addEventListener("DOMContentLoaded", () => {
        FOOTER YEAR
        ========================================= */
 
+    if (!$("#particle-canvas")) return;
+
     $("#current-year").textContent =
         new Date().getFullYear();
 

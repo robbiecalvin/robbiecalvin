@@ -1,0 +1,39 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IntelliMail Wiz | Robbie Calvin</title><meta name="description" content="IntelliMail Wiz — Build reusable email templates and send WordPress messages using your chosen delivery service."><link rel="canonical" href="https://robbiecalvin.com/plugins/intellimail-wiz/">
+<meta property="og:title" content="IntelliMail Wiz | Robbie Calvin"><meta property="og:description" content="IntelliMail Wiz — Build reusable email templates and send WordPress messages using your chosen delivery service."><meta property="og:type" content="website"><meta property="og:url" content="https://robbiecalvin.com/plugins/intellimail-wiz/"><meta property="og:image" content="https://robbiecalvin.com/plugins/intellimail-wiz/overview.jpg"><meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "IntelliMail Wiz", "url": "https://robbiecalvin.com/plugins/intellimail-wiz/", "description": "Build reusable email templates and send WordPress messages using your chosen delivery service.", "operatingSystem": "WordPress", "applicationCategory": "BusinessApplication", "softwareVersion": "1.0.0", "softwareRequirements": "WordPress 6.2+ \u00b7 PHP 7.4+", "license": "https://www.gnu.org/licenses/old-licenses/gpl-2.0.html", "downloadUrl": "https://robbiecalvin.com/assets/plugins/intellimail-wiz.zip", "screenshot": ["https://robbiecalvin.com/plugins/intellimail-wiz/overview.jpg", "https://robbiecalvin.com/plugins/intellimail-wiz/workflow.jpg"], "author": {"@type": "Person", "name": "Robbie Calvin", "url": "https://robbiecalvin.com/aboutme/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://robbiecalvin.com/"}, {"@type": "ListItem", "position": 2, "name": "Plugins", "item": "https://robbiecalvin.com/plugins/"}, {"@type": "ListItem", "position": 3, "name": "IntelliMail Wiz", "item": "https://robbiecalvin.com/plugins/intellimail-wiz/"}]}]}</script>
+<link rel="stylesheet" href="/assets/css/main.css"><link rel="stylesheet" href="/plugins/catalog.css"><script defer src="/plugins/catalog.js"></script></head><body data-palette="emerald-jade">
+
+<div id="rch-mount"></div>
+
+
+<main class="rcp-page">
+
+    
+<div class="rcp-container collection"><nav aria-label="Breadcrumb"><a href="/plugins/#plugin-catalogue">← All plugins</a> / IntelliMail Wiz</nav>
+<article class="rcp-featured-card" data-platform="WordPress">
+ <div class="rcp-featured-visual"><div class="rcp-window-bar"><span class="rcp-window-dots"><i></i><i></i><i></i></span>WordPress admin</div><a href="#screenshots"><img fetchpriority="high" src="/plugins/intellimail-wiz/overview.jpg" alt="IntelliMail Wiz — Message templates"></a></div>
+ <div class="rcp-featured-content"><span class="rcp-product-category">WordPress · Email</span>
+ <h1>IntelliMail Wiz</h1><h3 class="rcp-gradient">Design reusable messages</h3><p>Build reusable email templates and send WordPress messages using your chosen delivery service.</p>
+ <ul class="rcp-checklist"><li>Event mappings</li><li>SMTP delivery</li></ul>
+ <div class="rcp-actions"><a class="rcp-button rcp-primary" href="/plugins/intellimail-wiz/#plugin-demo">Try interactive demo →</a><a href="#details" class="rcp-button rcp-secondary">Plugin details</a><a class="rcp-button rcp-secondary" download href="/assets/plugins/intellimail-wiz.zip">Download ZIP ↓</a></div></div></article><section id="plugin-demo" class="lab"><span class="rcp-eyebrow">Interactive demo</span><h2>Design reusable messages</h2><p>Experiment with sample data in your browser. Nothing is saved or sent.</p><div data-demo="intellimail-wiz"><noscript>Enable JavaScript to try this demo.</noscript></div></section>
+<section id="details" class="copy"><span class="rcp-eyebrow">Plugin details · v1.0.0</span><p>WordPress 6.2+ · PHP 7.4+ · GPL-2.0-or-later</p><h2>What does IntelliMail Wiz do?</h2>
+<p>Create reusable HTML and plain-text email templates, preview them, and map them to supported WordPress and WooCommerce events. Use the site&#x27;s default WordPress mail, SMTP, or a configured delivery API. Optional queueing uses WP-Cron. Administrators can review and export delivery logs.</p>
+<p>An existing Quick Mail installation can carry over its templates, mappings, settings, queue, and logs. Deactivate Quick Mail before activating IntelliMail Wiz. Existing QUICK_MAIL_* configuration constants and the quick_mail_send action remain supported. New integrations can use the intellimail_wiz_send action.</p>
+<h3>Related plugins</h3><p>Plan notifications around enquiries from <a href="/plugins/form-harbor/">Form Harbor</a> and consultations through <a href="/plugins/schedule-harbor/">Schedule Harbor</a>.</p><h2>How do I install IntelliMail Wiz?</h2>
+<p>1. Upload the ZIP from Plugins &gt; Add New Plugin and activate it.<br>2. Open IntelliMail Wiz in the WordPress dashboard.<br>3. Choose and configure a delivery mode and send a test email to an address you control.</p>
+<h2>External services</h2>
+<p>Default delivery uses the site&#x27;s WordPress mail transport. When you enable SMTP or an API provider, the plugin sends email data needed for delivery, including sender and recipient addresses, subject, message content, reply-to address when supported, and the authentication credential for that service. SMTP can also transmit attachments. The plugin calls a service when an email is sent using that transport. Queueing delays delivery until WP-Cron processes the message.</p>
+<p>* SMTP uses the server you configure. See your SMTP provider for its terms and privacy policy.<br>* SendGrid sends through the Twilio SendGrid Mail Send API. [Terms](https://www.twilio.com/en-us/legal/tos) | [Privacy](https://www.twilio.com/en-us/legal/privacy).<br>* Mailgun sends through the Mailgun Messages API. [Terms](https://www.mailgun.com/legal/terms/) | [Privacy](https://www.mailgun.com/legal/privacy-policy/).<br>* Postmark sends through the Postmark Email API. [Terms](https://postmarkapp.com/terms-of-service) | [Privacy](https://postmarkapp.com/privacy-policy).<br>* Webhook delivery sends message data and an optional authentication token to the public HTTPS endpoint you configure. Review the endpoint operator&#x27;s terms and privacy policy before enabling it.</p>
+<p>The site&#x27;s database stores settings, mail templates, queued messages, and delivery logs. Logs may contain recipient addresses, subjects, and delivery results. Configure log retention in the plugin settings. New logs store delivery metadata and omit message bodies. Email attachments use SMTP or the default WordPress mail transport. An existing Amazon SES configuration can use SMTP.</p>
+<h2>Changelog</h2>
+<p><strong>1.0.0</strong><br>* First standalone release as IntelliMail Wiz.</p>
+<a class="rcp-button rcp-secondary" download href="/assets/plugins/intellimail-wiz.zip">Download ZIP ↓</a></section>
+<section id="screenshots"><h2>WordPress screenshots</h2><div class="shots"><figure><a href="/plugins/intellimail-wiz/overview.jpg"><img loading="lazy" src="/plugins/intellimail-wiz/overview.jpg" alt="IntelliMail Wiz — Message templates"></a><figcaption>Message templates ↗</figcaption></figure><figure><a href="/plugins/intellimail-wiz/workflow.jpg"><img loading="lazy" src="/plugins/intellimail-wiz/workflow.jpg" alt="IntelliMail Wiz — Delivery options"></a><figcaption>Delivery options ↗</figcaption></figure></div></section></div></main>
+
+<div id="rcf-mount"></div>
+
+
+  <script src="/assets/js/main.js?v=20261213-1" defer></script>
+</body>
+</html>

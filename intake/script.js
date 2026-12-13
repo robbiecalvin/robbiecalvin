@@ -2,6 +2,7 @@
   "use strict";
 
   const form = document.querySelector("#intake-form");
+  if (!form) return;
   const steps = [...document.querySelectorAll(".intake-step")];
   const progressFill = document.querySelector("#progress-fill");
   const stepLabel = document.querySelector("#step-label");
