@@ -5,7 +5,8 @@
     "series": "How to Use AI Properly",
     "description": "How to use AI well without losing your judgment, privacy, or your own thinking.",
     "date": "2026-12-06",
-    "hosts": "Cosmos and Mercury"
+    "hosts": "Cosmos and Mercury",
+    "url": "/blog/podcast/how-to-use-ai-properly-episode-1-pilot/"
   },
   {
     "slug": "how-to-use-ai-properly-episode-2-prompting-in-practice",
@@ -13,7 +14,8 @@
     "series": "How to Use AI Properly",
     "description": "A practical guide to writing clearer AI prompts and getting more useful, verifiable results.",
     "date": "2026-12-06",
-    "hosts": "Cosmos and Mars"
+    "hosts": "Cosmos and Mars",
+    "url": "/blog/podcast/how-to-use-ai-properly-episode-2-prompting-in-practice/"
   },
   {
     "slug": "how-to-use-ai-properly-episode-3-learning-a-new-skill-with-ai",
@@ -21,7 +23,8 @@
     "series": "How to Use AI Properly",
     "description": "How to use an AI tutor to learn a new skill while keeping practice, feedback, and judgment in your hands.",
     "date": "2026-12-06",
-    "hosts": "Cosmos and Saturn"
+    "hosts": "Cosmos and Saturn",
+    "url": "/blog/podcast/how-to-use-ai-properly-episode-3-learning-a-new-skill-with-ai/"
   },
   {
     "slug": "how-to-use-ai-properly-episode-4-checking-ais-work",
@@ -29,7 +32,8 @@
     "series": "How to Use AI Properly",
     "description": "A step-by-step conversation about verifying AI outputs before you trust or publish them.",
     "date": "2026-12-06",
-    "hosts": "Cosmos and Jupiter"
+    "hosts": "Cosmos and Jupiter",
+    "url": "/blog/podcast/how-to-use-ai-properly-episode-4-checking-ais-work/"
   },
   {
     "slug": "ai-unlocked-lesson-1-what-exactly-is-artificial-intelligence",
@@ -37,7 +41,8 @@
     "series": "AI Unlocked",
     "description": "Start with the foundations: what artificial intelligence is, what it is not, and how to test the idea with examples.",
     "date": "2026-11-29",
-    "hosts": "Jupiter and Robbie"
+    "hosts": "Jupiter and Robbie",
+    "url": "/blog/podcast/ai-unlocked-lesson-1-what-exactly-is-artificial-intelligence/"
   },
   {
     "slug": "ai-unlocked-lesson-2-how-ai-actually-works",
@@ -45,7 +50,8 @@
     "series": "AI Unlocked",
     "description": "A plain-language introduction to models, patterns, predictions, limitations, and why confident answers can still be wrong.",
     "date": "2026-11-29",
-    "hosts": "Jupiter and Robbie"
+    "hosts": "Jupiter and Robbie",
+    "url": "/blog/podcast/ai-unlocked-lesson-2-how-ai-actually-works/"
   },
   {
     "slug": "ai-unlocked-lesson-3-the-ai-ecosystem",
@@ -53,7 +59,8 @@
     "series": "AI Unlocked",
     "description": "Map the modern AI ecosystem and understand how tools, models, products, and workflows fit together.",
     "date": "2026-11-29",
-    "hosts": "Jupiter and Robbie"
+    "hosts": "Jupiter and Robbie",
+    "url": "/blog/podcast/ai-unlocked-lesson-3-the-ai-ecosystem/"
   },
   {
     "slug": "ai-unlocked-lesson-4-what-ai-can-do",
@@ -61,7 +68,8 @@
     "series": "AI Unlocked",
     "description": "Explore practical AI capabilities across writing, research, design, data, coding, and automation.",
     "date": "2026-11-29",
-    "hosts": "Jupiter and Robbie"
+    "hosts": "Jupiter and Robbie",
+    "url": "/blog/podcast/ai-unlocked-lesson-4-what-ai-can-do/"
   },
   {
     "slug": "ai-unlocked-lesson-5-where-ai-goes-wrong",
@@ -69,7 +77,8 @@
     "series": "AI Unlocked",
     "description": "Learn why AI can sound convincing while being incorrect, biased, incomplete, or unsafe.",
     "date": "2026-11-29",
-    "hosts": "Jupiter and Robbie"
+    "hosts": "Jupiter and Robbie",
+    "url": "/blog/podcast/ai-unlocked-lesson-5-where-ai-goes-wrong/"
   },
   {
     "slug": "ai-unlocked-lesson-6-your-first-ai-conversation",
@@ -77,7 +86,8 @@
     "series": "AI Unlocked",
     "description": "A beginner-friendly way to start an AI conversation with a clear goal, useful context, and a review step.",
     "date": "2026-11-29",
-    "hosts": "Jupiter and Robbie"
+    "hosts": "Jupiter and Robbie",
+    "url": "/blog/podcast/ai-unlocked-lesson-6-your-first-ai-conversation/"
   },
   {
     "slug": "ai-unlocked-lesson-7-memory-context-and-personalization",
@@ -85,7 +95,8 @@
     "series": "AI Unlocked",
     "description": "Understand how memory and context shape AI interactions, and how to personalize responsibly.",
     "date": "2026-11-29",
-    "hosts": "Jupiter and Robbie"
+    "hosts": "Jupiter and Robbie",
+    "url": "/blog/podcast/ai-unlocked-lesson-7-memory-context-and-personalization/"
   },
   {
     "slug": "ai-unlocked-lesson-8-privacy-security-and-responsible-ai",
@@ -93,7 +104,8 @@
     "series": "AI Unlocked",
     "description": "Practical guardrails for protecting sensitive information and using AI responsibly.",
     "date": "2026-11-29",
-    "hosts": "Jupiter and Robbie"
+    "hosts": "Jupiter and Robbie",
+    "url": "/blog/podcast/ai-unlocked-lesson-8-privacy-security-and-responsible-ai/"
   },
   {
     "slug": "ai-unlocked-lesson-9-thinking-with-ai",
@@ -101,7 +113,8 @@
     "series": "AI Unlocked",
     "description": "Use AI as a thinking partner without outsourcing your judgment, curiosity, or ability to decide.",
     "date": "2026-11-29",
-    "hosts": "Jupiter and Robbie"
+    "hosts": "Jupiter and Robbie",
+    "url": "/blog/podcast/ai-unlocked-lesson-9-thinking-with-ai/"
   },
   {
     "slug": "ai-unlocked-lesson-10-building-your-personal-ai-assistant",
@@ -109,6 +122,7 @@
     "series": "AI Unlocked",
     "description": "Bring the lessons together into a reusable, useful, and responsible personal AI assistant.",
     "date": "2026-11-29",
-    "hosts": "Jupiter and Robbie"
+    "hosts": "Jupiter and Robbie",
+    "url": "/blog/podcast/ai-unlocked-lesson-10-building-your-personal-ai-assistant/"
   }
 ]

@@ -3,420 +3,490 @@
     "id": "C01",
     "title": "What Exactly Is Artificial Intelligence?",
     "course": "Understanding Artificial Intelligence",
-    "url": "/blog/ai-unlocked/understanding-artificial-intelligence/what-exactly-is-artificial-intelligence/"
+    "url": "/blog/ai-unlocked/understanding-artificial-intelligence/what-exactly-is-artificial-intelligence/",
+    "description": "Learn what artificial intelligence means, how it differs from traditional software and where you already encounter it in everyday life."
   },
   {
     "id": "C01",
     "title": "How AI Actually Works",
     "course": "Understanding Artificial Intelligence",
-    "url": "/blog/ai-unlocked/understanding-artificial-intelligence/how-ai-actually-works/"
+    "url": "/blog/ai-unlocked/understanding-artificial-intelligence/how-ai-actually-works/",
+    "description": "Follow a prompt from tokens to a response and see how training, inference and context affect the answers a language model gives you."
   },
   {
     "id": "C01",
     "title": "The AI Ecosystem",
     "course": "Understanding Artificial Intelligence",
-    "url": "/blog/ai-unlocked/understanding-artificial-intelligence/the-ai-ecosystem/"
+    "url": "/blog/ai-unlocked/understanding-artificial-intelligence/the-ai-ecosystem/",
+    "description": "Compare AI models, apps and platforms so you can choose a tool for the task you have in mind."
   },
   {
     "id": "C01",
     "title": "What AI Can Actually Do",
     "course": "Understanding Artificial Intelligence",
-    "url": "/blog/ai-unlocked/understanding-artificial-intelligence/what-ai-can-actually-do/"
+    "url": "/blog/ai-unlocked/understanding-artificial-intelligence/what-ai-can-actually-do/",
+    "description": "Explore practical uses for AI in writing, research and everyday work, and learn which results need a human check."
   },
   {
     "id": "C01",
     "title": "Where AI Goes Horribly Wrong",
     "course": "Understanding Artificial Intelligence",
-    "url": "/blog/ai-unlocked/understanding-artificial-intelligence/where-ai-goes-horribly-wrong/"
+    "url": "/blog/ai-unlocked/understanding-artificial-intelligence/where-ai-goes-horribly-wrong/",
+    "description": "Learn to spot confident errors, missing context and bias in AI answers before you rely on them."
   },
   {
     "id": "C01",
     "title": "Your First Conversation with AI",
     "course": "Understanding Artificial Intelligence",
-    "url": "/blog/ai-unlocked/understanding-artificial-intelligence/your-first-conversation-with-ai/"
+    "url": "/blog/ai-unlocked/understanding-artificial-intelligence/your-first-conversation-with-ai/",
+    "description": "Practise starting an AI conversation, giving useful context and asking follow-up questions that improve the answer."
   },
   {
     "id": "C01",
     "title": "Memory, Context & Personalization",
     "course": "Understanding Artificial Intelligence",
-    "url": "/blog/ai-unlocked/understanding-artificial-intelligence/memory-context-personalization/"
+    "url": "/blog/ai-unlocked/understanding-artificial-intelligence/memory-context-personalization/",
+    "description": "See how conversation history, saved preferences and context limits shape what an AI assistant remembers."
   },
   {
     "id": "C01",
     "title": "Privacy, Security & Responsible AI",
     "course": "Understanding Artificial Intelligence",
-    "url": "/blog/ai-unlocked/understanding-artificial-intelligence/privacy-security-responsible-ai/"
+    "url": "/blog/ai-unlocked/understanding-artificial-intelligence/privacy-security-responsible-ai/",
+    "description": "Learn what to leave out of prompts, how to protect sensitive information and when to review AI output before sharing it."
   },
   {
     "id": "C01",
     "title": "Thinking with AI Instead of Thinking Less",
     "course": "Understanding Artificial Intelligence",
-    "url": "/blog/ai-unlocked/understanding-artificial-intelligence/thinking-with-ai-instead-of-thinking-less/"
+    "url": "/blog/ai-unlocked/understanding-artificial-intelligence/thinking-with-ai-instead-of-thinking-less/",
+    "description": "Use AI to challenge assumptions, compare viewpoints and test your reasoning while keeping decisions in your hands."
   },
   {
     "id": "C01",
     "title": "Building Your Personal AI Assistant",
     "course": "Understanding Artificial Intelligence",
-    "url": "/blog/ai-unlocked/understanding-artificial-intelligence/building-your-personal-ai-assistant/"
+    "url": "/blog/ai-unlocked/understanding-artificial-intelligence/building-your-personal-ai-assistant/",
+    "description": "Build a personal AI assistant around recurring tasks, clear instructions and boundaries for what it can do."
   },
   {
     "id": "C02",
     "title": "The Anatomy of an Effective Prompt",
     "course": "The Art of Prompt Engineering",
-    "url": "/blog/ai-unlocked/the-art-of-prompt-engineering/the-anatomy-of-an-effective-prompt/"
+    "url": "/blog/ai-unlocked/the-art-of-prompt-engineering/the-anatomy-of-an-effective-prompt/",
+    "description": "Write more effective AI prompts by defining the task, audience, context and format of a useful answer."
   },
   {
     "id": "C02",
     "title": "Roles, Personas & Behavioral Instructions",
     "course": "The Art of Prompt Engineering",
-    "url": "/blog/ai-unlocked/the-art-of-prompt-engineering/roles-personas-behavioral-instructions/"
+    "url": "/blog/ai-unlocked/the-art-of-prompt-engineering/roles-personas-behavioral-instructions/",
+    "description": "Learn how roles and behavioural instructions influence an AI response and how to test whether a persona helps."
   },
   {
     "id": "C02",
     "title": "Context Engineering",
     "course": "The Art of Prompt Engineering",
-    "url": "/blog/ai-unlocked/the-art-of-prompt-engineering/context-engineering/"
+    "url": "/blog/ai-unlocked/the-art-of-prompt-engineering/context-engineering/",
+    "description": "Choose the background information, examples and reference material an AI model needs to complete a task."
   },
   {
     "id": "C02",
     "title": "Precision, Constraints & Output Formatting",
     "course": "The Art of Prompt Engineering",
-    "url": "/blog/ai-unlocked/the-art-of-prompt-engineering/precision-constraints-output-formatting/"
+    "url": "/blog/ai-unlocked/the-art-of-prompt-engineering/precision-constraints-output-formatting/",
+    "description": "Turn vague requests into precise prompts with measurable constraints and predictable output formats."
   },
   {
     "id": "C02",
     "title": "Examples, Patterns & Few-Shot Prompting",
     "course": "The Art of Prompt Engineering",
-    "url": "/blog/ai-unlocked/the-art-of-prompt-engineering/examples-patterns-few-shot-prompting/"
+    "url": "/blog/ai-unlocked/the-art-of-prompt-engineering/examples-patterns-few-shot-prompting/",
+    "description": "Use a few examples to teach an AI model the tone, structure or classification pattern you want it to follow."
   },
   {
     "id": "C02",
     "title": "Iterative Prompting & Refinement",
     "course": "The Art of Prompt Engineering",
-    "url": "/blog/ai-unlocked/the-art-of-prompt-engineering/iterative-prompting-refinement/"
+    "url": "/blog/ai-unlocked/the-art-of-prompt-engineering/iterative-prompting-refinement/",
+    "description": "Improve an AI response over several drafts by identifying specific problems and testing one change at a time."
   },
   {
     "id": "C02",
     "title": "Reasoning, Criticism & Problem Decomposition",
     "course": "The Art of Prompt Engineering",
-    "url": "/blog/ai-unlocked/the-art-of-prompt-engineering/reasoning-criticism-problem-decomposition/"
+    "url": "/blog/ai-unlocked/the-art-of-prompt-engineering/reasoning-criticism-problem-decomposition/",
+    "description": "Break a complex problem into smaller questions and use AI to challenge assumptions and check proposed solutions."
   },
   {
     "id": "C02",
     "title": "Master Prompts & Reusable Templates",
     "course": "The Art of Prompt Engineering",
-    "url": "/blog/ai-unlocked/the-art-of-prompt-engineering/master-prompts-reusable-templates/"
+    "url": "/blog/ai-unlocked/the-art-of-prompt-engineering/master-prompts-reusable-templates/",
+    "description": "Build reusable prompt templates with clear instructions, variable inputs and criteria for reviewing the result."
   },
   {
     "id": "C02",
     "title": "Execution Handoffs & Multi-Step Workflows",
     "course": "The Art of Prompt Engineering",
-    "url": "/blog/ai-unlocked/the-art-of-prompt-engineering/execution-handoffs-multi-step-workflows/"
+    "url": "/blog/ai-unlocked/the-art-of-prompt-engineering/execution-handoffs-multi-step-workflows/",
+    "description": "Design a multi-step AI workflow that passes context, decisions and deliverables from one task to the next."
   },
   {
     "id": "C02",
     "title": "Building Your Prompt Engineering Toolkit",
     "course": "The Art of Prompt Engineering",
-    "url": "/blog/ai-unlocked/the-art-of-prompt-engineering/building-your-prompt-engineering-toolkit/"
+    "url": "/blog/ai-unlocked/the-art-of-prompt-engineering/building-your-prompt-engineering-toolkit/",
+    "description": "Organize your best prompts into a toolkit you can test, adapt and reuse across projects."
   },
   {
     "id": "C03",
     "title": "AI as a Research Assistant",
     "course": "AI Research, Analysis & Critical Thinking",
-    "url": "/blog/ai-unlocked/ai-research-analysis-critical-thinking/ai-as-a-research-assistant/"
+    "url": "/blog/ai-unlocked/ai-research-analysis-critical-thinking/ai-as-a-research-assistant/",
+    "description": "Turn a broad topic into a research question and use AI to plan searches, organize sources and identify gaps."
   },
   {
     "id": "C03",
     "title": "Finding Reliable Information",
     "course": "AI Research, Analysis & Critical Thinking",
-    "url": "/blog/ai-unlocked/ai-research-analysis-critical-thinking/finding-reliable-information/"
+    "url": "/blog/ai-unlocked/ai-research-analysis-critical-thinking/finding-reliable-information/",
+    "description": "Find reliable sources by checking who published a claim, when it appeared and what evidence supports it."
   },
   {
     "id": "C03",
     "title": "Fact-Checking & Source Verification",
     "course": "AI Research, Analysis & Critical Thinking",
-    "url": "/blog/ai-unlocked/ai-research-analysis-critical-thinking/fact-checking-source-verification/"
+    "url": "/blog/ai-unlocked/ai-research-analysis-critical-thinking/fact-checking-source-verification/",
+    "description": "Trace AI-generated claims back to original sources and verify that citations support what the answer says."
   },
   {
     "id": "C03",
     "title": "Deep Research Methodologies",
     "course": "AI Research, Analysis & Critical Thinking",
-    "url": "/blog/ai-unlocked/ai-research-analysis-critical-thinking/deep-research-methodologies/"
+    "url": "/blog/ai-unlocked/ai-research-analysis-critical-thinking/deep-research-methodologies/",
+    "description": "Plan a deep research project, compare conflicting evidence and document what remains uncertain."
   },
   {
     "id": "C03",
     "title": "Data Analysis & Interpretation",
     "course": "AI Research, Analysis & Critical Thinking",
-    "url": "/blog/ai-unlocked/ai-research-analysis-critical-thinking/data-analysis-interpretation/"
+    "url": "/blog/ai-unlocked/ai-research-analysis-critical-thinking/data-analysis-interpretation/",
+    "description": "Use AI to explore a dataset, check calculations and distinguish meaningful patterns from misleading conclusions."
   },
   {
     "id": "C03",
     "title": "Bias, Misinformation & Hallucinations",
     "course": "AI Research, Analysis & Critical Thinking",
-    "url": "/blog/ai-unlocked/ai-research-analysis-critical-thinking/bias-misinformation-hallucinations/"
+    "url": "/blog/ai-unlocked/ai-research-analysis-critical-thinking/bias-misinformation-hallucinations/",
+    "description": "Recognize bias, misinformation and invented details in AI research and check findings against independent evidence."
   },
   {
     "id": "C03",
     "title": "Competitive Intelligence & Market Research",
     "course": "AI Research, Analysis & Critical Thinking",
-    "url": "/blog/ai-unlocked/ai-research-analysis-critical-thinking/competitive-intelligence-market-research/"
+    "url": "/blog/ai-unlocked/ai-research-analysis-critical-thinking/competitive-intelligence-market-research/",
+    "description": "Use public sources to compare competitors, investigate customer needs and identify gaps in a market."
   },
   {
     "id": "C03",
     "title": "Strategic Analysis & Decision-Making",
     "course": "AI Research, Analysis & Critical Thinking",
-    "url": "/blog/ai-unlocked/ai-research-analysis-critical-thinking/strategic-analysis-decision-making/"
+    "url": "/blog/ai-unlocked/ai-research-analysis-critical-thinking/strategic-analysis-decision-making/",
+    "description": "Compare strategic options with AI by weighing evidence, trade-offs and the assumptions behind each recommendation."
   },
   {
     "id": "C03",
     "title": "Professional Research Reports",
     "course": "AI Research, Analysis & Critical Thinking",
-    "url": "/blog/ai-unlocked/ai-research-analysis-critical-thinking/professional-research-reports/"
+    "url": "/blog/ai-unlocked/ai-research-analysis-critical-thinking/professional-research-reports/",
+    "description": "Turn research notes into a professional report with clear findings, supporting evidence and limitations."
   },
   {
     "id": "C03",
     "title": "Building Your Research Intelligence System",
     "course": "AI Research, Analysis & Critical Thinking",
-    "url": "/blog/ai-unlocked/ai-research-analysis-critical-thinking/building-your-research-intelligence-system/"
+    "url": "/blog/ai-unlocked/ai-research-analysis-critical-thinking/building-your-research-intelligence-system/",
+    "description": "Build a repeatable system for collecting, verifying and updating research so you can reuse evidence across projects."
   },
   {
     "id": "C04",
     "title": "Transforming AI into Your Executive Assistant",
     "course": "AI as Your Personal Executive Assistant",
-    "url": "/blog/ai-unlocked/ai-personal-executive-assistant/transforming-ai-into-your-executive-assistant/"
+    "url": "/blog/ai-unlocked/ai-personal-executive-assistant/transforming-ai-into-your-executive-assistant/",
+    "description": "Identify recurring administrative tasks an AI assistant can help with and decide where you need to approve its work."
   },
   {
     "id": "C04",
     "title": "Personal Knowledge & Context Management",
     "course": "AI as Your Personal Executive Assistant",
-    "url": "/blog/ai-unlocked/ai-personal-executive-assistant/personal-knowledge-context-management/"
+    "url": "/blog/ai-unlocked/ai-personal-executive-assistant/personal-knowledge-context-management/",
+    "description": "Organize notes, preferences and background information so your AI assistant has useful context for recurring tasks."
   },
   {
     "id": "C04",
     "title": "Email & Professional Communication",
     "course": "AI as Your Personal Executive Assistant",
-    "url": "/blog/ai-unlocked/ai-personal-executive-assistant/email-professional-communication/"
+    "url": "/blog/ai-unlocked/ai-personal-executive-assistant/email-professional-communication/",
+    "description": "Draft clearer emails with AI, adapt the tone to your reader and check details before sending."
   },
   {
     "id": "C04",
     "title": "Calendar, Scheduling & Time Management",
     "course": "AI as Your Personal Executive Assistant",
-    "url": "/blog/ai-unlocked/ai-personal-executive-assistant/calendar-scheduling-time-management/"
+    "url": "/blog/ai-unlocked/ai-personal-executive-assistant/calendar-scheduling-time-management/",
+    "description": "Use AI to plan your week, resolve scheduling conflicts and protect time for focused work."
   },
   {
     "id": "C04",
     "title": "Document Creation & Management",
     "course": "AI as Your Personal Executive Assistant",
-    "url": "/blog/ai-unlocked/ai-personal-executive-assistant/document-creation-management/"
+    "url": "/blog/ai-unlocked/ai-personal-executive-assistant/document-creation-management/",
+    "description": "Create, revise and organize documents with AI while keeping track of versions and review decisions."
   },
   {
     "id": "C04",
     "title": "Personal Finance & Budgeting",
     "course": "AI as Your Personal Executive Assistant",
-    "url": "/blog/ai-unlocked/ai-personal-executive-assistant/personal-finance-budgeting/"
+    "url": "/blog/ai-unlocked/ai-personal-executive-assistant/personal-finance-budgeting/",
+    "description": "Use sample income and expense data to build a budget with AI and check the calculations without exposing private details."
   },
   {
     "id": "C04",
     "title": "Task Management & Productivity Systems",
     "course": "AI as Your Personal Executive Assistant",
-    "url": "/blog/ai-unlocked/ai-personal-executive-assistant/task-management-productivity-systems/"
+    "url": "/blog/ai-unlocked/ai-personal-executive-assistant/task-management-productivity-systems/",
+    "description": "Turn a scattered task list into priorities, deadlines and manageable next steps with an AI assistant."
   },
   {
     "id": "C04",
     "title": "Meetings, Notes & Action Items",
     "course": "AI as Your Personal Executive Assistant",
-    "url": "/blog/ai-unlocked/ai-personal-executive-assistant/meetings-notes-action-items/"
+    "url": "/blog/ai-unlocked/ai-personal-executive-assistant/meetings-notes-action-items/",
+    "description": "Use AI to turn meeting notes into a concise summary with decisions, action items, owners and deadlines."
   },
   {
     "id": "C04",
     "title": "Personal Workflows & Connected Applications",
     "course": "AI as Your Personal Executive Assistant",
-    "url": "/blog/ai-unlocked/ai-personal-executive-assistant/personal-workflows-connected-applications/"
+    "url": "/blog/ai-unlocked/ai-personal-executive-assistant/personal-workflows-connected-applications/",
+    "description": "Connect apps in a personal workflow with clear triggers, approval steps and a recovery plan for failed actions."
   },
   {
     "id": "C04",
     "title": "Building Your Personal Executive Assistant System",
     "course": "AI as Your Personal Executive Assistant",
-    "url": "/blog/ai-unlocked/ai-personal-executive-assistant/building-your-personal-executive-assistant-system/"
+    "url": "/blog/ai-unlocked/ai-personal-executive-assistant/building-your-personal-executive-assistant-system/",
+    "description": "Combine calendars, tasks, documents and communication into a personal AI assistant system you can review and maintain."
   },
   {
     "id": "C05",
     "title": "Introduction to AI-Powered Creativity",
     "course": "AI-Powered Design & Content Creation",
-    "url": "/blog/ai-unlocked/ai-powered-design-content-creation/introduction-to-ai-powered-creativity/"
+    "url": "/blog/ai-unlocked/ai-powered-design-content-creation/introduction-to-ai-powered-creativity/",
+    "description": "Explore how AI can help you brainstorm, develop a creative brief and refine an idea while keeping your own direction."
   },
   {
     "id": "C05",
     "title": "AI Image Generation & Visual Prompting",
     "course": "AI-Powered Design & Content Creation",
-    "url": "/blog/ai-unlocked/ai-powered-design-content-creation/ai-image-generation-visual-prompting/"
+    "url": "/blog/ai-unlocked/ai-powered-design-content-creation/ai-image-generation-visual-prompting/",
+    "description": "Write image prompts that describe subject, composition, lighting and style, then refine the result through iteration."
   },
   {
     "id": "C05",
     "title": "Graphic Design & Visual Composition",
     "course": "AI-Powered Design & Content Creation",
-    "url": "/blog/ai-unlocked/ai-powered-design-content-creation/graphic-design-visual-composition/"
+    "url": "/blog/ai-unlocked/ai-powered-design-content-creation/graphic-design-visual-composition/",
+    "description": "Use visual hierarchy, contrast, alignment and spacing to make AI-assisted designs easier to read."
   },
   {
     "id": "C05",
     "title": "Brand Identity & Logo Development",
     "course": "AI-Powered Design & Content Creation",
-    "url": "/blog/ai-unlocked/ai-powered-design-content-creation/brand-identity-logo-development/"
+    "url": "/blog/ai-unlocked/ai-powered-design-content-creation/brand-identity-logo-development/",
+    "description": "Develop a brand identity from a creative brief and evaluate AI-generated logo concepts across different formats."
   },
   {
     "id": "C05",
     "title": "Copywriting & Creative Writing",
     "course": "AI-Powered Design & Content Creation",
-    "url": "/blog/ai-unlocked/ai-powered-design-content-creation/copywriting-creative-writing/"
+    "url": "/blog/ai-unlocked/ai-powered-design-content-creation/copywriting-creative-writing/",
+    "description": "Use AI to explore headlines, draft copy and revise creative writing for a consistent voice and audience."
   },
   {
     "id": "C05",
     "title": "Social Media Content Creation",
     "course": "AI-Powered Design & Content Creation",
-    "url": "/blog/ai-unlocked/ai-powered-design-content-creation/social-media-content-creation/"
+    "url": "/blog/ai-unlocked/ai-powered-design-content-creation/social-media-content-creation/",
+    "description": "Plan social posts from a single idea and adapt the writing and visuals for different platforms."
   },
   {
     "id": "C05",
     "title": "AI Audio, Music & Voice Production",
     "course": "AI-Powered Design & Content Creation",
-    "url": "/blog/ai-unlocked/ai-powered-design-content-creation/ai-audio-music-voice-production/"
+    "url": "/blog/ai-unlocked/ai-powered-design-content-creation/ai-audio-music-voice-production/",
+    "description": "Explore AI tools for voice, music and audio production and learn what to review before using a recording."
   },
   {
     "id": "C05",
     "title": "AI Video & Animation",
     "course": "AI-Powered Design & Content Creation",
-    "url": "/blog/ai-unlocked/ai-powered-design-content-creation/ai-video-animation/"
+    "url": "/blog/ai-unlocked/ai-powered-design-content-creation/ai-video-animation/",
+    "description": "Plan shots, write video prompts and review AI-generated motion for continuity and visual consistency."
   },
   {
     "id": "C05",
     "title": "Creative Workflows & Content Production Systems",
     "course": "AI-Powered Design & Content Creation",
-    "url": "/blog/ai-unlocked/ai-powered-design-content-creation/creative-workflows-content-production-systems/"
+    "url": "/blog/ai-unlocked/ai-powered-design-content-creation/creative-workflows-content-production-systems/",
+    "description": "Build a repeatable creative process from the first brief through drafting, feedback and final delivery."
   },
   {
     "id": "C05",
     "title": "Building Your AI Creative Portfolio",
     "course": "AI-Powered Design & Content Creation",
-    "url": "/blog/ai-unlocked/ai-powered-design-content-creation/building-your-ai-creative-portfolio/"
+    "url": "/blog/ai-unlocked/ai-powered-design-content-creation/building-your-ai-creative-portfolio/",
+    "description": "Select projects for an AI creative portfolio and explain your role, process and choices behind each finished piece."
   },
   {
     "id": "C06",
     "title": "Introduction to AI-Assisted Software Development",
     "course": "Building Websites & Apps with AI",
-    "url": "/blog/ai-unlocked/building-websites-and-apps-with-ai/introduction-to-ai-assisted-software-development/"
+    "url": "/blog/ai-unlocked/building-websites-and-apps-with-ai/introduction-to-ai-assisted-software-development/",
+    "description": "Follow an AI-assisted software project from requirements and design through implementation, testing and deployment."
   },
   {
     "id": "C06",
     "title": "Understanding HTML, CSS & JavaScript",
     "course": "Building Websites & Apps with AI",
-    "url": "/blog/ai-unlocked/building-websites-and-apps-with-ai/understanding-html-css-javascript/"
+    "url": "/blog/ai-unlocked/building-websites-and-apps-with-ai/understanding-html-css-javascript/",
+    "description": "Learn how HTML structures a page, CSS controls its layout and JavaScript adds interactive behaviour."
   },
   {
     "id": "C06",
     "title": "Building Professional Websites with AI",
     "course": "Building Websites & Apps with AI",
-    "url": "/blog/ai-unlocked/building-websites-and-apps-with-ai/building-professional-websites-with-ai/"
+    "url": "/blog/ai-unlocked/building-websites-and-apps-with-ai/building-professional-websites-with-ai/",
+    "description": "Plan, build and review a professional website with AI assistance, from page structure to mobile usability."
   },
   {
     "id": "C06",
     "title": "UI/UX Design & Responsive Interfaces",
     "course": "Building Websites & Apps with AI",
-    "url": "/blog/ai-unlocked/building-websites-and-apps-with-ai/ui-ux-design-responsive-interfaces/"
+    "url": "/blog/ai-unlocked/building-websites-and-apps-with-ai/ui-ux-design-responsive-interfaces/",
+    "description": "Design responsive interfaces that make navigation, content and actions easy to use across screen sizes."
   },
   {
     "id": "C06",
     "title": "Building Interactive Web Applications",
     "course": "Building Websites & Apps with AI",
-    "url": "/blog/ai-unlocked/building-websites-and-apps-with-ai/building-interactive-web-applications/"
+    "url": "/blog/ai-unlocked/building-websites-and-apps-with-ai/building-interactive-web-applications/",
+    "description": "Build an interactive expense tracker and learn how forms, events and application state work together."
   },
   {
     "id": "C06",
     "title": "Databases, APIs & Backend Development",
     "course": "Building Websites & Apps with AI",
-    "url": "/blog/ai-unlocked/building-websites-and-apps-with-ai/databases-apis-backend-development/"
+    "url": "/blog/ai-unlocked/building-websites-and-apps-with-ai/databases-apis-backend-development/",
+    "description": "See how a web application stores data, calls APIs and uses backend logic to handle requests."
   },
   {
     "id": "C06",
     "title": "AI Coding Agents & Development Workflows",
     "course": "Building Websites & Apps with AI",
-    "url": "/blog/ai-unlocked/building-websites-and-apps-with-ai/ai-coding-agents-development-workflows/"
+    "url": "/blog/ai-unlocked/building-websites-and-apps-with-ai/ai-coding-agents-development-workflows/",
+    "description": "Give coding agents focused tasks, review their changes and test results before integrating them into a project."
   },
   {
     "id": "C06",
     "title": "GitHub, Version Control & Collaboration",
     "course": "Building Websites & Apps with AI",
-    "url": "/blog/ai-unlocked/building-websites-and-apps-with-ai/github-version-control-collaboration/"
+    "url": "/blog/ai-unlocked/building-websites-and-apps-with-ai/github-version-control-collaboration/",
+    "description": "Learn how Git records changes and how GitHub branches, pull requests and reviews support collaborative development."
   },
   {
     "id": "C06",
     "title": "Hosting, Deployment, Security & Testing",
     "course": "Building Websites & Apps with AI",
-    "url": "/blog/ai-unlocked/building-websites-and-apps-with-ai/hosting-deployment-security-testing/"
+    "url": "/blog/ai-unlocked/building-websites-and-apps-with-ai/hosting-deployment-security-testing/",
+    "description": "Prepare a web application for hosting, test key features and review configuration before deployment."
   },
   {
     "id": "C06",
     "title": "Building & Launching Your First Application",
     "course": "Building Websites & Apps with AI",
-    "url": "/blog/ai-unlocked/building-websites-and-apps-with-ai/building-launching-your-first-application/"
+    "url": "/blog/ai-unlocked/building-websites-and-apps-with-ai/building-launching-your-first-application/",
+    "description": "Take your first application from a small feature set to a tested release with a practical launch plan."
   },
   {
     "id": "C07",
     "title": "Introduction to AI-Powered Entrepreneurship",
     "course": "Building a Business with AI",
-    "url": "/blog/ai-unlocked/building-a-business-with-ai/introduction-to-ai-powered-entrepreneurship/"
+    "url": "/blog/ai-unlocked/building-a-business-with-ai/introduction-to-ai-powered-entrepreneurship/",
+    "description": "Explore where AI can help a new business, from testing an idea to serving your first customers."
   },
   {
     "id": "C07",
     "title": "Business Ideation & Opportunity Discovery",
     "course": "Building a Business with AI",
-    "url": "/blog/ai-unlocked/building-a-business-with-ai/business-ideation-opportunity-discovery/"
+    "url": "/blog/ai-unlocked/building-a-business-with-ai/business-ideation-opportunity-discovery/",
+    "description": "Find business opportunities by identifying customer problems and testing whether a proposed solution meets a real need."
   },
   {
     "id": "C07",
     "title": "Market Research & Competitive Intelligence",
     "course": "Building a Business with AI",
-    "url": "/blog/ai-unlocked/building-a-business-with-ai/market-research-competitive-intelligence/"
+    "url": "/blog/ai-unlocked/building-a-business-with-ai/market-research-competitive-intelligence/",
+    "description": "Research potential customers and competitors with AI, then check the evidence behind your market assumptions."
   },
   {
     "id": "C07",
     "title": "Business Models, Pricing & Monetization",
     "course": "Building a Business with AI",
-    "url": "/blog/ai-unlocked/building-a-business-with-ai/business-models-pricing-monetization/"
+    "url": "/blog/ai-unlocked/building-a-business-with-ai/business-models-pricing-monetization/",
+    "description": "Compare revenue models and pricing options by considering customer value, costs and how often people buy."
   },
   {
     "id": "C07",
     "title": "Business Planning & Financial Forecasting",
     "course": "Building a Business with AI",
-    "url": "/blog/ai-unlocked/building-a-business-with-ai/business-planning-financial-forecasting/"
+    "url": "/blog/ai-unlocked/building-a-business-with-ai/business-planning-financial-forecasting/",
+    "description": "Build a business plan with explicit assumptions and compare financial forecasts across several scenarios."
   },
   {
     "id": "C07",
     "title": "Branding, Marketing & Customer Acquisition",
     "course": "Building a Business with AI",
-    "url": "/blog/ai-unlocked/building-a-business-with-ai/branding-marketing-customer-acquisition/"
+    "url": "/blog/ai-unlocked/building-a-business-with-ai/branding-marketing-customer-acquisition/",
+    "description": "Define a brand message and test marketing channels that can help your business reach its first customers."
   },
   {
     "id": "C07",
     "title": "Sales, Proposals & Client Management",
     "course": "Building a Business with AI",
-    "url": "/blog/ai-unlocked/building-a-business-with-ai/sales-proposals-client-management/"
+    "url": "/blog/ai-unlocked/building-a-business-with-ai/sales-proposals-client-management/",
+    "description": "Use AI to prepare sales conversations, write proposals and keep track of client commitments."
   },
   {
     "id": "C07",
     "title": "Business Operations & AI Automation",
     "course": "Building a Business with AI",
-    "url": "/blog/ai-unlocked/building-a-business-with-ai/business-operations-ai-automation/"
+    "url": "/blog/ai-unlocked/building-a-business-with-ai/business-operations-ai-automation/",
+    "description": "Map recurring business tasks and decide which steps to automate, monitor or reserve for human approval."
   },
   {
     "id": "C07",
     "title": "Funding, Investment & Business Growth",
     "course": "Building a Business with AI",
-    "url": "/blog/ai-unlocked/building-a-business-with-ai/funding-investment-business-growth/"
+    "url": "/blog/ai-unlocked/building-a-business-with-ai/funding-investment-business-growth/",
+    "description": "Compare ways to fund business growth and identify the evidence needed to support an investment decision."
   },
   {
     "id": "C07",
     "title": "Building & Launching Your AI-Powered Business",
     "course": "Building a Business with AI",
-    "url": "/blog/ai-unlocked/building-a-business-with-ai/building-launching-your-ai-powered-business/"
+    "url": "/blog/ai-unlocked/building-a-business-with-ai/building-launching-your-ai-powered-business/",
+    "description": "Bring your offer, target audience and operating plan together in a practical launch plan for an AI-powered business."
   }
 ]

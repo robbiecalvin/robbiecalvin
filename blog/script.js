@@ -35,7 +35,7 @@
 
         magneticStrength: 0.12,
 
-        showEditorialPreviews: true
+        showJournalPosts: true
 
     };
 
@@ -187,15 +187,10 @@
 
 
     /* =====================================================
-       EDITORIAL PREVIEW ARTICLES
-
-       These are original draft examples.
-       Review before publishing as authored articles.
-
-       Add new articles to this array or connect WordPress.
+       PUBLISHED JOURNAL POSTS
     ===================================================== */
 
-    const PREVIEW_ARTICLES = [
+    const JOURNAL_POSTS = [
 
         {
 
@@ -209,13 +204,13 @@
             excerpt:
                 "AI is changing who gets to build technology, how ideas become products and what it means to be a software creator.",
 
-            image: "../assets/images/blog/vibe-coding.webp",
+            url: "/blog/rise-of-vibe-coding/",
 
             featured: true,
 
-            date: null,
+            date: "2026-12-13T00:00:00-08:00",
 
-            preview: true,
+            preview: false,
 
             tags: [
                 "AI",
@@ -293,13 +288,13 @@
             excerpt:
                 "A practical exploration of AI-assisted development workflows, from initial ideas to functional applications.",
 
-            image: "../assets/images/blog/ai-development.webp",
+            url: "/blog/ai-development-workflow/",
 
             featured: true,
 
-            date: null,
+            date: "2026-12-13T00:00:00-08:00",
 
-            preview: true,
+            preview: false,
 
             tags: [
                 "CodexMaster",
@@ -373,13 +368,13 @@
             excerpt:
                 "Understanding search visibility in an increasingly AI-powered information landscape.",
 
-            image: "../assets/images/blog/seo-aeo.webp",
+            url: "/blog/seo-rules-changing/",
 
             featured: true,
 
-            date: null,
+            date: "2026-12-13T00:00:00-08:00",
 
-            preview: true,
+            preview: false,
 
             tags: [
                 "SEO",
@@ -455,13 +450,13 @@
             excerpt:
                 "Why adding more plugins doesn't necessarily create a better website.",
 
-            image: "../assets/images/blog/plugin-overload.webp",
+            url: "/blog/wordpress-plugin-overload/",
 
             featured: false,
 
-            date: null,
+            date: "2026-12-13T00:00:00-08:00",
 
-            preview: true,
+            preview: false,
 
             tags: [
                 "WordPress",
@@ -525,13 +520,13 @@
             excerpt:
                 "Exploring the ambition and challenges behind a growing portfolio of interconnected digital products.",
 
-            image: "../assets/images/blog/digital-ecosystem.webp",
+            url: "/blog/independent-digital-ecosystem/",
 
             featured: false,
 
-            date: null,
+            date: "2026-12-13T00:00:00-08:00",
 
-            preview: true,
+            preview: false,
 
             tags: [
                 "MasterSuite",
@@ -593,13 +588,13 @@
             excerpt:
                 "Exploring a more accessible approach to professional websites for independent businesses.",
 
-            image: "../assets/images/blog/landing-pages.webp",
+            url: "/blog/accessible-landing-pages/",
 
             featured: false,
 
-            date: null,
+            date: "2026-12-13T00:00:00-08:00",
 
-            preview: true,
+            preview: false,
 
             tags: [
                 "web design",
@@ -781,7 +776,7 @@
     function formatDate(date) {
 
         if (!date) {
-            return "Editorial preview";
+            return "The Journal";
         }
 
         const parsed = new Date(date);
@@ -962,7 +957,7 @@
                     if (!title || (!record.url && !record.slug)) return;
 
                     const url = record.url ||
-                        `${source.replace(/\/index\.json$/, "")}/${record.slug}/`;
+                        `${source.replace(/\/[^/]+\.json$/, "")}/${record.slug}/`;
 
                     loaded.push({
                         id: `static-${fallbackCategory}-${record.slug || index}`,
@@ -1008,8 +1003,8 @@
 
         root.dataset.initialized = "true";
 
-        let articles = CONFIG.showEditorialPreviews
-            ? PREVIEW_ARTICLES.slice()
+        let articles = CONFIG.showJournalPosts
+            ? JOURNAL_POSTS.slice()
             : [];
 
         const storedBookmarks = readStorage("bookmarks", []);
