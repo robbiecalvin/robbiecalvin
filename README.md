@@ -32,52 +32,56 @@ My work combines product design, software development, search optimization and e
 | [CodexMaster 3](https://github.com/robbiecalvin/codexmaster3) | Modular AI engineering governance and specialist instruction framework |
 | [Myra](https://github.com/robbiecalvin/myra) | Application development |
 | [SpeechFlow](https://github.com/robbiecalvin/speechflow) | Speech and voice technology |
-| [Badehaus X](https://github.com/robbiecalvin/red-door) | Social application development, formerly Red Door |
+| [Badehaus X](https://github.com/robbiecalvin/badehausx) | Social application development, formerly Red Door |
 | [QuickWoo Desktop](https://github.com/robbiecalvin/quickwoo-desktop) | Desktop tooling for WooCommerce |
-| [AIhub](https://github.com/robbiecalvin/AIhub) | AI project coordination and agent workflows |
-| [FobFather](https://github.com/robbiecalvin/FobFather) | RFID technology and access credential research |
+| [SEO Auditor CLI](https://github.com/robbiecalvin/seo-auditor) | Python website crawler with CSV/HTML audit reports and Docker support |
+| [LeadMaster](https://github.com/robbiecalvin/leadmaster) | Business lead discovery and opportunity analysis |
+| [FobFather](https://github.com/robbiecalvin/FobFather) | RFID laboratory workstation, media inventory and business workflows for macOS and Android (in development) |
 | [Launchboard](https://github.com/robbiecalvin/launchboard) | Digital product development |
 
 ## WordPress & WooCommerce product portfolio
 
-Seventeen specialized plugin projects spanning e-commerce operations, business management, developer productivity and website growth.
+A portfolio of 18 WordPress and WooCommerce plugin projects spanning commerce, business workflows, developer tooling, licensing and website growth. Versions below reflect repository documentation, not independently verified production releases or WordPress.org approval.
 
 ### E-commerce operations
 
 | Product | Purpose |
 | :--- | :--- |
-| [Multirow Product Creator](https://github.com/robbiecalvin/multirowproductcreator) | Bulk product creation |
-| [Multirow Product Editor](https://github.com/robbiecalvin/multirowproducteditor) | Bulk editing and catalogue management |
-| [Multirow Variations](https://github.com/robbiecalvin/multirowvariations) | Product variation management |
-| [Customer Loyalty](https://github.com/robbiecalvin/customerloyalty) | Customer retention and loyalty |
-| [Shipping Wiz](https://github.com/robbiecalvin/shippingwiz) | Shipping management |
-| [Batch Image Branding](https://github.com/robbiecalvin/batchimagebranding) | Product image branding |
-| [Digital Accounting](https://github.com/robbiecalvin/digitalaccounting) | E-commerce financial management |
+| [Multirow Product Creator](https://github.com/robbiecalvin/multirowproductcreator) | Table and JSON product creation, reusable templates and row-level results · v1.0.4 |
+| [Multirow Product Editor](https://github.com/robbiecalvin/multirowproducteditor) | Table-based catalogue editing, bulk-action previews and optional revision logging · v1.0.0 |
+| [Multirow Variations](https://github.com/robbiecalvin/multirowvariations) | Multi-product variation generation with combination previews and duplicate skipping · v1.0.0 |
+| [Customer Loyalty](https://github.com/robbiecalvin/customerloyalty) | Purchase points, rewards, tiers and classic-cart redemption · v1.0.0 |
+| [Shipping Wiz](https://github.com/robbiecalvin/shippingwiz) | Domestic and international shipping-zone setup wizard · v1.1.0 |
+| [Batch Image Branding](https://github.com/robbiecalvin/batchimagebranding) | Local batch watermarking and logo overlays for product photos · v1.1.0 |
+| [Digital Accounting](https://github.com/robbiecalvin/digitalaccounting) | Income, expenses, budgets and optional WooCommerce order ledger · v1.0.0 |
 
 ### Harbor business suite
 
 | Product | Purpose |
 | :--- | :--- |
-| [Form Harbor](https://github.com/robbiecalvin/formharbor) | Forms and data collection |
-| [Quote Harbor](https://github.com/robbiecalvin/quoteharbor) | Quotations and customer inquiries |
-| [Schedule Harbor](https://github.com/robbiecalvin/scheduleharbor) | Scheduling and appointments |
+| [Form Harbor](https://github.com/robbiecalvin/formharbor) | Conditional forms, submissions inbox, uploads and notifications · v1.0.1 |
+| [Quote Harbor](https://github.com/robbiecalvin/quoteharbor) | Itemized estimates, private links and optional WooCommerce payments · v1.0.1 |
+| [Schedule Harbor](https://github.com/robbiecalvin/scheduleharbor) | Consultation requests, signed quote handoffs and optional payment orders · v1.0.0 |
+
+**Connected workflow:** Form Harbor submissions can generate Quote Harbor estimates, which can hand off to Schedule Harbor for consultation requests. Optional WooCommerce payment orders support the workflow; payment does not confirm an appointment.
 
 ### Digital growth & optimization
 
 | Product | Purpose |
 | :--- | :--- |
-| [Optimization Auditor](https://github.com/robbiecalvin/optimizationauditor) | Website auditing and optimization opportunities |
-| [SEO Gladiator](https://github.com/robbiecalvin/seogladiator) | Search engine optimization |
-| [Site Amphetamine](https://github.com/robbiecalvin/siteamphetamine) | Website performance optimization |
-| [Traffic Gladiator](https://github.com/robbiecalvin/trafficgladiator) | Traffic analysis and growth |
+| [Optimization Auditor](https://github.com/robbiecalvin/optimizationauditor) | On-site crawling and metadata, heading and HTTP response audits · v1.0.0 |
+| [SEO Gladiator](https://github.com/robbiecalvin/seogladiator) | Bulk metadata, schema, canonical URLs, redirects and sitemap controls · v3.0.0 |
+| [Site Amphetamine](https://github.com/robbiecalvin/siteamphetamine) | Opt-in public-page caching and WordPress performance controls · v1.0.0 |
+| [Traffic Gladiator](https://github.com/robbiecalvin/trafficgladiator) | Consent-based local page views, referrers and estimated browser counts · v1.0.0 |
 
 ### Productivity & developer tools
 
 | Product | Purpose |
 | :--- | :--- |
-| [IntelliMail Wiz](https://github.com/robbiecalvin/intellimailwiz) | Email communications and marketing |
-| [Importer Express](https://github.com/robbiecalvin/importerexpress) | Bulk data importing |
-| [Clever Coding](https://github.com/robbiecalvin/clevercoding) | Custom code management |
+| [IntelliMail Wiz](https://github.com/robbiecalvin/intellimailwiz) | Reusable email templates, SMTP/API delivery, queues and delivery logs · v1.0.0 |
+| [Importer Express](https://github.com/robbiecalvin/importerexpress) | CSV import/export, column mapping, templates and batch processing · v1.0.0 |
+| [Clever Coding](https://github.com/robbiecalvin/clevercoding) | Conditional HTML, CSS and JavaScript snippets with test mode and history · v1.0.0 |
+| Quick License | Self-hosted license generation and activation authority · v1.0.0 (private project) |
 
 ## More projects
 
