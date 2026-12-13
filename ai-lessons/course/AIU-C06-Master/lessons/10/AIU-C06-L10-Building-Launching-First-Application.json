@@ -1,0 +1,117 @@
+{
+  "course_id": "C06",
+  "lesson_id": "L10",
+  "pass_percentage": 80,
+  "questions": [
+    {
+      "question": "What defines an MVP?",
+      "options": [
+        "Smallest useful validated feature set",
+        "Every possible feature",
+        "A logo",
+        "A large codebase"
+      ],
+      "correct_index": 0,
+      "explanation": "An MVP solves a narrow problem with minimal scope."
+    },
+    {
+      "question": "Which amount representation avoids floating-point currency rounding?",
+      "options": [
+        "Formatted strings only",
+        "Integer cents",
+        "Random decimals",
+        "CSS values"
+      ],
+      "correct_index": 1,
+      "explanation": "Integer cents support exact arithmetic for ordinary currency amounts."
+    },
+    {
+      "question": "Where must ownership be enforced?",
+      "options": [
+        "Button visibility",
+        "Page title",
+        "Trusted backend or database policies",
+        "README"
+      ],
+      "correct_index": 2,
+      "explanation": "Authorization must protect direct requests."
+    },
+    {
+      "question": "What should an agent report after implementation?",
+      "options": [
+        "Only confidence",
+        "Only screenshots",
+        "A promise",
+        "Actual test results and changes"
+      ],
+      "correct_index": 3,
+      "explanation": "Evidence supports verification."
+    },
+    {
+      "question": "What verifies isolation?",
+      "options": [
+        "Two synthetic accounts attempting cross-account access",
+        "A single login",
+        "A color audit",
+        "A public URL"
+      ],
+      "correct_index": 0,
+      "explanation": "Cross-account tests expose authorization failures."
+    },
+    {
+      "question": "What should happen when a save fails?",
+      "options": [
+        "Show success",
+        "Preserve input and report failure",
+        "Delete all records",
+        "Ignore the response"
+      ],
+      "correct_index": 1,
+      "explanation": "Users need accurate feedback and recovery."
+    },
+    {
+      "question": "What identifies the tested release?",
+      "options": [
+        "Logo",
+        "Domain alone",
+        "Commit identifier",
+        "Developer name"
+      ],
+      "correct_index": 2,
+      "explanation": "A commit identifies the source version."
+    },
+    {
+      "question": "When should launch be blocked?",
+      "options": [
+        "A minor typo",
+        "An optional feature missing",
+        "A new color scheme",
+        "Unresolved data exposure"
+      ],
+      "correct_index": 3,
+      "explanation": "Critical security defects override numerical scores."
+    },
+    {
+      "question": "What proves recovery capability?",
+      "options": [
+        "Successful isolated restore rehearsal",
+        "Backup filename",
+        "A green icon",
+        "A screenshot of a folder"
+      ],
+      "correct_index": 0,
+      "explanation": "Restoration demonstrates recoverability."
+    },
+    {
+      "question": "What is acceptable without hosting access?",
+      "options": [
+        "Invent a deployment URL",
+        "Clearly labeled local rehearsal",
+        "Claim production launch",
+        "Skip all tests"
+      ],
+      "correct_index": 1,
+      "explanation": "Honest local evidence is preferable to fabricated deployment."
+    }
+  ]
+}

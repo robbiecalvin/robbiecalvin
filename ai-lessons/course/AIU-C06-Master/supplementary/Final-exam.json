@@ -1,0 +1,556 @@
+{
+  "course_id": "C06",
+  "pass_percentage": 80,
+  "questions": [
+    {
+      "question": "Which technique safely renders plain untrusted text?",
+      "options": [
+        "A public admin key",
+        "eval",
+        "textContent",
+        "innerHTML with raw input"
+      ],
+      "correct_index": 2,
+      "explanation": "textContent treats input as text rather than markup."
+    },
+    {
+      "question": "What should logs avoid?",
+      "options": [
+        "Error categories",
+        "Request identifiers",
+        "Passwords and access tokens",
+        "Timestamps"
+      ],
+      "correct_index": 2,
+      "explanation": "Sensitive credentials must not appear in logs."
+    },
+    {
+      "question": "What helps keep styling consistent?",
+      "options": [
+        "Duplicated arbitrary colors",
+        "Shared CSS custom properties",
+        "Different fonts per page",
+        "Random inline styles"
+      ],
+      "correct_index": 1,
+      "explanation": "Shared tokens centralize design decisions."
+    },
+    {
+      "question": "What is a regression test?",
+      "options": [
+        "A billing report",
+        "A backup schedule",
+        "A domain renewal",
+        "A check for previously working behavior"
+      ],
+      "correct_index": 3,
+      "explanation": "Regression tests detect unintended breakage."
+    },
+    {
+      "question": "What should an agent report after implementation?",
+      "options": [
+        "Only confidence",
+        "A promise",
+        "Only screenshots",
+        "Actual test results and changes"
+      ],
+      "correct_index": 3,
+      "explanation": "Evidence supports verification."
+    },
+    {
+      "question": "What is an issue acceptance criterion?",
+      "options": [
+        "A password",
+        "A measurable expected outcome",
+        "A screenshot alone",
+        "A random branch name"
+      ],
+      "correct_index": 1,
+      "explanation": "Acceptance criteria define completion."
+    },
+    {
+      "question": "Which event supports keyboard form submission?",
+      "options": [
+        "resize",
+        "scroll",
+        "submit",
+        "mouseover"
+      ],
+      "correct_index": 2,
+      "explanation": "The submit event covers normal form submission methods."
+    },
+    {
+      "question": "What is required before claiming the prototype is production-ready?",
+      "options": [
+        "More AI prompts",
+        "A larger font",
+        "A polished logo",
+        "Appropriate security, reliability and deployment review"
+      ],
+      "correct_index": 3,
+      "explanation": "A local prototype does not establish production readiness."
+    },
+    {
+      "question": "Which language describes web content?",
+      "options": [
+        "CSS",
+        "Python",
+        "SQL",
+        "HTML"
+      ],
+      "correct_index": 3,
+      "explanation": "HTML provides document structure."
+    },
+    {
+      "question": "When should a responsive breakpoint be added?",
+      "options": [
+        "Only on desktop",
+        "Every 100 pixels",
+        "Never",
+        "When content needs a layout change"
+      ],
+      "correct_index": 3,
+      "explanation": "Content needs determine useful breakpoints."
+    },
+    {
+      "question": "What should happen after a failed save?",
+      "options": [
+        "Disable authentication",
+        "Clear all inputs",
+        "Report failure and retain input",
+        "Display success"
+      ],
+      "correct_index": 2,
+      "explanation": "Preserve input and accurately report the outcome."
+    },
+    {
+      "question": "What does CI do?",
+      "options": [
+        "Guarantees no bugs",
+        "Runs configured checks",
+        "Replaces review",
+        "Automatically fixes every defect"
+      ],
+      "correct_index": 1,
+      "explanation": "CI executes configured checks."
+    },
+    {
+      "question": "Which technology defines document structure?",
+      "options": [
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "DNS"
+      ],
+      "correct_index": 1,
+      "explanation": "HTML describes the content and its meaning."
+    },
+    {
+      "question": "Which command inspects staged changes?",
+      "options": [
+        "git clone",
+        "git init",
+        "git diff --cached",
+        "git push"
+      ],
+      "correct_index": 2,
+      "explanation": "The cached diff shows what is staged."
+    },
+    {
+      "question": "Which property safely displays plain user text?",
+      "options": [
+        "innerHTML",
+        "eval",
+        "textContent",
+        "outerHTML"
+      ],
+      "correct_index": 2,
+      "explanation": "textContent treats the value as text rather than markup."
+    },
+    {
+      "question": "What is useful review evidence?",
+      "options": [
+        "Agent confidence",
+        "A thumbs-up",
+        "Number of generated lines",
+        "File references and reproduction steps"
+      ],
+      "correct_index": 3,
+      "explanation": "Evidence allows independent verification."
+    },
+    {
+      "question": "What is acceptable without hosting access?",
+      "options": [
+        "Skip all tests",
+        "Clearly labeled local rehearsal",
+        "Invent a deployment URL",
+        "Claim production launch"
+      ],
+      "correct_index": 1,
+      "explanation": "Honest local evidence is preferable to fabricated deployment."
+    },
+    {
+      "question": "Where should trusted order prices be validated?",
+      "options": [
+        "In a screenshot",
+        "On the server",
+        "Only in browser storage",
+        "Only in CSS"
+      ],
+      "correct_index": 1,
+      "explanation": "Clients can be modified, so trusted logic belongs on the server."
+    },
+    {
+      "question": "Where should a privileged database key live?",
+      "options": [
+        "Browser local storage",
+        "README",
+        "Public JavaScript",
+        "Trusted server secret store"
+      ],
+      "correct_index": 3,
+      "explanation": "Browser-visible values cannot be kept secret."
+    },
+    {
+      "question": "What belongs in a handoff?",
+      "options": [
+        "Actual test results and unresolved risks",
+        "Only a success message",
+        "Only screenshots",
+        "Secret credentials"
+      ],
+      "correct_index": 0,
+      "explanation": "A handoff must distinguish verified work from outstanding issues."
+    },
+    {
+      "question": "What should a pull request contain?",
+      "options": [
+        "Production tokens",
+        "Scope and test evidence",
+        "Only a title",
+        "Unrelated edits"
+      ],
+      "correct_index": 1,
+      "explanation": "Reviewers need context and evidence."
+    },
+    {
+      "question": "What is a design token?",
+      "options": [
+        "A password",
+        "A reusable named design value",
+        "A database row",
+        "A browser cookie"
+      ],
+      "correct_index": 1,
+      "explanation": "Tokens centralize design decisions."
+    },
+    {
+      "question": "What belongs in AGENTS.md?",
+      "options": [
+        "Customer records",
+        "Private tokens",
+        "Passwords",
+        "Project conventions and test commands"
+      ],
+      "correct_index": 3,
+      "explanation": "Persistent instructions document engineering rules, not secrets."
+    },
+    {
+      "question": "How should overdue status be conveyed?",
+      "options": [
+        "Text plus visual styling",
+        "Hidden metadata",
+        "Animation alone",
+        "Red alone"
+      ],
+      "correct_index": 0,
+      "explanation": "Meaning must not depend on color alone."
+    },
+    {
+      "question": "What if a secret was committed?",
+      "options": [
+        "Rename it",
+        "Make the repo private only",
+        "Ignore it",
+        "Revoke or rotate it immediately"
+      ],
+      "correct_index": 3,
+      "explanation": "Exposed credentials may remain in history."
+    },
+    {
+      "question": "How can sorting avoid changing the original array?",
+      "options": [
+        "Sort a copy",
+        "Sort the DOM",
+        "Use eval",
+        "Remove IDs"
+      ],
+      "correct_index": 0,
+      "explanation": "Array sort mutates its receiver."
+    },
+    {
+      "question": "How should unverified persona details be treated?",
+      "options": [
+        "As labeled assumptions",
+        "As private credentials",
+        "As confirmed facts",
+        "As customer quotes"
+      ],
+      "correct_index": 0,
+      "explanation": "Research assumptions require validation."
+    },
+    {
+      "question": "Which image optimization reduces layout shift?",
+      "options": [
+        "Hide all images",
+        "Specify width and height",
+        "Use only GIFs",
+        "Remove alt text"
+      ],
+      "correct_index": 1,
+      "explanation": "Dimensions reserve space before loading."
+    },
+    {
+      "question": "What is sufficient for the local estimator?",
+      "options": [
+        "A mobile app store",
+        "A paid cloud account",
+        "A browser and editor",
+        "A database cluster"
+      ],
+      "correct_index": 2,
+      "explanation": "The exercise needs no backend or external service."
+    },
+    {
+      "question": "What should wireframes establish first?",
+      "options": [
+        "Hosting invoices",
+        "Search ranking",
+        "Final image compression",
+        "Content hierarchy and interactions"
+      ],
+      "correct_index": 3,
+      "explanation": "Wireframes clarify structure before visual polish."
+    },
+    {
+      "question": "What verifies isolation?",
+      "options": [
+        "A public URL",
+        "A color audit",
+        "Two synthetic accounts attempting cross-account access",
+        "A single login"
+      ],
+      "correct_index": 2,
+      "explanation": "Cross-account tests expose authorization failures."
+    },
+    {
+      "question": "Which element is appropriate for an action?",
+      "options": [
+        "span",
+        "button",
+        "div with no keyboard support",
+        "img"
+      ],
+      "correct_index": 1,
+      "explanation": "Native buttons support keyboard interaction and semantics."
+    },
+    {
+      "question": "What distinguishes a coding agent?",
+      "options": [
+        "It guarantees correctness",
+        "It replaces testing",
+        "It needs production credentials",
+        "It may execute tools and edit files"
+      ],
+      "correct_index": 3,
+      "explanation": "Agents can act within granted permissions."
+    },
+    {
+      "question": "What identifies a record uniquely?",
+      "options": [
+        "Category",
+        "Primary key",
+        "Date",
+        "Description"
+      ],
+      "correct_index": 1,
+      "explanation": "A primary key uniquely identifies a row."
+    },
+    {
+      "question": "What should identify a transaction?",
+      "options": [
+        "Its amount",
+        "Its visible row number",
+        "Its category",
+        "A stable unique ID"
+      ],
+      "correct_index": 3,
+      "explanation": "Stable IDs survive sorting and filtering."
+    },
+    {
+      "question": "How should generated code be treated?",
+      "options": [
+        "A proposed change requiring review",
+        "Always insecure",
+        "Automatically verified",
+        "A finished deployment"
+      ],
+      "correct_index": 0,
+      "explanation": "Generated code needs independent verification."
+    },
+    {
+      "question": "What makes usability testing useful?",
+      "options": [
+        "Telling users exactly where to click",
+        "Assuming AI approval is proof",
+        "Observing task completion and iterating",
+        "Counting decorative icons"
+      ],
+      "correct_index": 2,
+      "explanation": "Observed behavior identifies actionable defects."
+    },
+    {
+      "question": "What proves accessibility most reliably?",
+      "options": [
+        "Automated checks plus manual testing",
+        "A single screenshot",
+        "A perfect color palette",
+        "AI assurance alone"
+      ],
+      "correct_index": 0,
+      "explanation": "Manual checks complement automated detection."
+    },
+    {
+      "question": "Which AI workflow is easiest to review?",
+      "options": [
+        "Rewrite everything repeatedly",
+        "Ignore requirements",
+        "Publish immediately",
+        "Generate small changes and test them"
+      ],
+      "correct_index": 3,
+      "explanation": "Small changes reduce review complexity."
+    },
+    {
+      "question": "What does JSON parsing prove?",
+      "options": [
+        "Successful database write",
+        "Ownership",
+        "Syntactically valid JSON",
+        "Valid business rules"
+      ],
+      "correct_index": 2,
+      "explanation": "Schema and business validation are separate."
+    },
+    {
+      "question": "How should parallel agents avoid conflicting edits?",
+      "options": [
+        "Use separate branches or worktrees",
+        "Edit the same file simultaneously",
+        "Delete each other\u2019s changes",
+        "Disable version control"
+      ],
+      "correct_index": 0,
+      "explanation": "Isolated work reduces collisions."
+    },
+    {
+      "question": "Which SQL operation reads rows?",
+      "options": [
+        "UPDATE",
+        "DELETE",
+        "SELECT",
+        "INSERT"
+      ],
+      "correct_index": 2,
+      "explanation": "SELECT retrieves data."
+    },
+    {
+      "question": "What does border-box include in declared width?",
+      "options": [
+        "Margin only",
+        "Viewport width",
+        "Content, padding and border",
+        "Content only"
+      ],
+      "correct_index": 2,
+      "explanation": "Border-box includes padding and border but not margin."
+    },
+    {
+      "question": "What is localStorage designed to store?",
+      "options": [
+        "Executable functions",
+        "Strings scoped to an origin",
+        "Encrypted bank records",
+        "Shared server tables"
+      ],
+      "correct_index": 1,
+      "explanation": "Objects must be serialized to strings."
+    },
+    {
+      "question": "What defines an MVP?",
+      "options": [
+        "Every possible feature",
+        "Smallest useful validated feature set",
+        "A large codebase",
+        "A logo"
+      ],
+      "correct_index": 1,
+      "explanation": "An MVP solves a narrow problem with minimal scope."
+    },
+    {
+      "question": "Which policy condition checks new inserted ownership?",
+      "options": [
+        "LIMIT",
+        "WITH CHECK",
+        "GROUP BY",
+        "ORDER BY"
+      ],
+      "correct_index": 1,
+      "explanation": "WITH CHECK validates proposed rows."
+    },
+    {
+      "question": "Which test verifies account isolation?",
+      "options": [
+        "Attempt access to another synthetic account record",
+        "Count CSS files",
+        "Check domain spelling",
+        "Change font size"
+      ],
+      "correct_index": 0,
+      "explanation": "Authorization must be verified at the protected operation."
+    },
+    {
+      "question": "What should happen when saving fails?",
+      "options": [
+        "Delete all records",
+        "Show success",
+        "Keep prior state and report failure",
+        "Reload repeatedly"
+      ],
+      "correct_index": 2,
+      "explanation": "Do not claim persistence that did not occur."
+    },
+    {
+      "question": "What should precede implementation?",
+      "options": [
+        "Testable requirements",
+        "Production deployment",
+        "A paid framework",
+        "Deleting tests"
+      ],
+      "correct_index": 0,
+      "explanation": "Requirements establish observable success."
+    },
+    {
+      "question": "What identifies the tested release?",
+      "options": [
+        "Commit identifier",
+        "Domain alone",
+        "Developer name",
+        "Logo"
+      ],
+      "correct_index": 0,
+      "explanation": "A commit identifies the source version."
+    }
+  ]
+}

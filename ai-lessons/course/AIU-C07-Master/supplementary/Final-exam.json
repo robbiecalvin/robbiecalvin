@@ -1,0 +1,556 @@
+{
+  "course_id": "C07",
+  "pass_percentage": 80,
+  "questions": [
+    {
+      "question": "What is the success rate for 96 successful jobs out of 100?",
+      "options": [
+        "96%",
+        "100%",
+        "90%",
+        "4%"
+      ],
+      "correct_index": 0,
+      "explanation": "96 divided by 100 equals 96%."
+    },
+    {
+      "question": "What is 10% of C$5,000 eligible revenue?",
+      "options": [
+        "C$1,000",
+        "C$300",
+        "C$500",
+        "C$50"
+      ],
+      "correct_index": 2,
+      "explanation": "Multiply eligible revenue by 0.10."
+    },
+    {
+      "question": "What remains of a 90% stake after a new 20% equity round?",
+      "options": [
+        "72%",
+        "20%",
+        "90%",
+        "70%"
+      ],
+      "correct_index": 0,
+      "explanation": "Multiply 90% by 80%."
+    },
+    {
+      "question": "When should a marketing experiment be scaled?",
+      "options": [
+        "After one click",
+        "When evidence supports sustainable acquisition and retention",
+        "When followers increase regardless of sales",
+        "Before tracking is installed"
+      ],
+      "correct_index": 1,
+      "explanation": "Scaling requires evidence of customer quality and sustainable economics."
+    },
+    {
+      "question": "What is the best starting point for opportunity discovery?",
+      "options": [
+        "A recurring customer problem",
+        "A logo",
+        "A fashionable model",
+        "An expensive subscription"
+      ],
+      "correct_index": 0,
+      "explanation": "Recurring problems provide a basis for investigating value."
+    },
+    {
+      "question": "What is contribution at C$50 price and C$15 variable cost?",
+      "options": [
+        "C$65",
+        "C$35",
+        "C$50",
+        "C$15"
+      ],
+      "correct_index": 1,
+      "explanation": "Subtract variable cost from price."
+    },
+    {
+      "question": "What is visitor-to-lead conversion for 50 leads from 1,000 visits?",
+      "options": [
+        "50%",
+        "0.5%",
+        "5%",
+        "20%"
+      ],
+      "correct_index": 2,
+      "explanation": "50 divided by 1,000 equals 5%."
+    },
+    {
+      "question": "Which is a useful segmentation variable?",
+      "options": [
+        "AI model name",
+        "Logo color",
+        "Buyer workflow and purchasing needs",
+        "Founder preference"
+      ],
+      "correct_index": 2,
+      "explanation": "Segments should reflect relevant buyer differences."
+    },
+    {
+      "question": "What should a one-time software license specify?",
+      "options": [
+        "Only the payment date",
+        "Nothing after payment",
+        "Usage rights and support terms",
+        "Only the brand"
+      ],
+      "correct_index": 2,
+      "explanation": "Licensing terms define permitted use and obligations."
+    },
+    {
+      "question": "What should AI-generated market statistics be treated as?",
+      "options": [
+        "Customer interviews",
+        "Verified facts",
+        "Revenue",
+        "Unverified claims until checked"
+      ],
+      "correct_index": 3,
+      "explanation": "AI output is not independent evidence."
+    },
+    {
+      "question": "What is contribution per customer at C$50 price and C$15 variable cost?",
+      "options": [
+        "C$50",
+        "C$35",
+        "C$15",
+        "C$65"
+      ],
+      "correct_index": 1,
+      "explanation": "Subtract variable cost from revenue."
+    },
+    {
+      "question": "What is gross commission revenue on C$10,000 GMV at 10%?",
+      "options": [
+        "C$10,000",
+        "C$1,000",
+        "C$9,000",
+        "C$100"
+      ],
+      "correct_index": 1,
+      "explanation": "GMV multiplied by the commission rate gives gross commission revenue."
+    },
+    {
+      "question": "What should a failed critical release test trigger?",
+      "options": [
+        "A testimonial",
+        "More advertising",
+        "A launch block until resolved",
+        "A price increase"
+      ],
+      "correct_index": 2,
+      "explanation": "Critical failures must prevent release."
+    },
+    {
+      "question": "What is operating surplus at 40 customers under these assumptions?",
+      "options": [
+        "C$0",
+        "C$700",
+        "C$2,000",
+        "C$1,400"
+      ],
+      "correct_index": 1,
+      "explanation": "40 times 35 minus 700 equals 700."
+    },
+    {
+      "question": "What overrides a high opportunity score?",
+      "options": [
+        "A new logo",
+        "An unresolved legal or safety blocker",
+        "AI enthusiasm",
+        "A competitor slogan"
+      ],
+      "correct_index": 1,
+      "explanation": "A weighted score cannot justify unsafe or unlawful operations."
+    },
+    {
+      "question": "Which SWOT item is internal?",
+      "options": [
+        "Changing regulation",
+        "Market growth",
+        "Limited integration capability",
+        "A new rival"
+      ],
+      "correct_index": 2,
+      "explanation": "Internal capabilities are strengths or weaknesses."
+    },
+    {
+      "question": "How should an AI-generated citation be handled?",
+      "options": [
+        "Verify the original source",
+        "Treat it as an interview",
+        "Accept it",
+        "Delete all citations"
+      ],
+      "correct_index": 0,
+      "explanation": "Generated citations may be inaccurate or fabricated."
+    },
+    {
+      "question": "What prevents duplicate event processing?",
+      "options": [
+        "Unique event IDs and idempotency",
+        "Removing logs",
+        "Longer messages",
+        "More credentials"
+      ],
+      "correct_index": 0,
+      "explanation": "Idempotent processing avoids repeated side effects."
+    },
+    {
+      "question": "What should positioning explain?",
+      "options": [
+        "The founder\u2019s favorite colors",
+        "Every possible market",
+        "Why a defined buyer should choose the offer",
+        "Only the company name"
+      ],
+      "correct_index": 2,
+      "explanation": "Positioning connects a specific buyer, benefit and differentiation."
+    },
+    {
+      "question": "What is operating profit at 30 customers under base assumptions?",
+      "options": [
+        "C$1,500",
+        "C$700",
+        "C$350",
+        "C$1,050"
+      ],
+      "correct_index": 2,
+      "explanation": "30 times C$35 contribution minus C$700 fixed costs equals C$350."
+    },
+    {
+      "question": "Opening cash C$1,800 plus C$500 receipts minus C$1,000 payments equals?",
+      "options": [
+        "C$3,300",
+        "C$2,300",
+        "C$1,300",
+        "C$800"
+      ],
+      "correct_index": 2,
+      "explanation": "Cash balances reconcile receipts and payments."
+    },
+    {
+      "question": "Which belongs in a proposal?",
+      "options": [
+        "Hidden fees",
+        "Fabricated testimonials",
+        "Deliverables, exclusions and acceptance criteria",
+        "Unverified guarantees"
+      ],
+      "correct_index": 2,
+      "explanation": "Clear scope and acceptance reduce disputes."
+    },
+    {
+      "question": "What is TAM for 10,000 buyers at $600 annually?",
+      "options": [
+        "$60,000",
+        "$6 million",
+        "$600,000",
+        "$24,000"
+      ],
+      "correct_index": 1,
+      "explanation": "10,000 multiplied by 600 equals six million."
+    },
+    {
+      "question": "How should AI-generated forecasts be checked?",
+      "options": [
+        "Assume all estimates are facts",
+        "Recompute formulas and verify assumptions",
+        "Trust confident prose",
+        "Remove downside cases"
+      ],
+      "correct_index": 1,
+      "explanation": "Independent arithmetic and evidence checks are essential."
+    },
+    {
+      "question": "Which interview question is strongest?",
+      "options": [
+        "Would AI be fun?",
+        "Can you praise my prototype?",
+        "What happened last time?",
+        "Do you love my idea?"
+      ],
+      "correct_index": 2,
+      "explanation": "Past behavior is more informative than hypothetical approval."
+    },
+    {
+      "question": "What is the purpose of an MVP?",
+      "options": [
+        "Avoid customer feedback",
+        "Guarantee profitability",
+        "Include every possible feature",
+        "Test a meaningful customer hypothesis"
+      ],
+      "correct_index": 3,
+      "explanation": "An MVP validates demand and delivery with minimal scope."
+    },
+    {
+      "question": "Which action requires authorized approval?",
+      "options": [
+        "Drafting notes",
+        "Counting test records",
+        "Issuing a refund",
+        "Formatting a checklist"
+      ],
+      "correct_index": 2,
+      "explanation": "Refunds are consequential financial actions."
+    },
+    {
+      "question": "What is full CAC for C$300 acquisition expense and four customers?",
+      "options": [
+        "C$50",
+        "C$75",
+        "C$1,200",
+        "C$35"
+      ],
+      "correct_index": 1,
+      "explanation": "Divide total acquisition expense by new paying customers."
+    },
+    {
+      "question": "What do customers primarily buy?",
+      "options": [
+        "A model name",
+        "A prompt count",
+        "An outcome",
+        "A subscription to your tools"
+      ],
+      "correct_index": 2,
+      "explanation": "Customer value is the outcome delivered."
+    },
+    {
+      "question": "How should missing competitor data be recorded?",
+      "options": [
+        "As a weakness",
+        "As unknown",
+        "As zero",
+        "As a guessed price"
+      ],
+      "correct_index": 1,
+      "explanation": "Unknown data must not be represented as fact."
+    },
+    {
+      "question": "Why can profit differ from cash?",
+      "options": [
+        "Cash ignores payments",
+        "Collection and payment timing can differ from recognition",
+        "Profit ignores all revenue",
+        "They are always identical"
+      ],
+      "correct_index": 1,
+      "explanation": "Accrual recognition and cash timing are distinct."
+    },
+    {
+      "question": "Which canvas block describes how buyers are reached?",
+      "options": [
+        "Cost structure",
+        "Key partners",
+        "Key resources",
+        "Channels"
+      ],
+      "correct_index": 3,
+      "explanation": "Channels connect the business with customers."
+    },
+    {
+      "question": "When does subscription pricing fit?",
+      "options": [
+        "Every product",
+        "When customers receive recurring value",
+        "Whenever competitors use it",
+        "Only expensive products"
+      ],
+      "correct_index": 1,
+      "explanation": "Recurring charges need recurring benefits."
+    },
+    {
+      "question": "What is a minimum viable business test?",
+      "options": [
+        "A logo alone",
+        "A large advertising budget",
+        "A full platform before interviews",
+        "A narrow paid pilot"
+      ],
+      "correct_index": 3,
+      "explanation": "A pilot tests demand with limited investment."
+    },
+    {
+      "question": "When should a grant enter the committed cash forecast?",
+      "options": [
+        "When advertised",
+        "When discovered",
+        "When drafted",
+        "When award and payment conditions are confirmed"
+      ],
+      "correct_index": 3,
+      "explanation": "Applications are uncertain and payment timing matters."
+    },
+    {
+      "question": "What overrides a high qualification score?",
+      "options": [
+        "An unresolved critical privacy or integration blocker",
+        "A friendly reply",
+        "A large company name",
+        "A colorful proposal"
+      ],
+      "correct_index": 0,
+      "explanation": "Critical blockers must be resolved before proceeding."
+    },
+    {
+      "question": "Which is stronger evidence of willingness to pay?",
+      "options": [
+        "An AI prediction",
+        "A genuine paid pilot",
+        "A hypothetical compliment",
+        "A social media like"
+      ],
+      "correct_index": 1,
+      "explanation": "Actual purchasing behavior is stronger than stated interest."
+    },
+    {
+      "question": "Which metric best compares pricing tests with different margins?",
+      "options": [
+        "Page views alone",
+        "Contribution per prospect with retention checks",
+        "Number of AI prompts",
+        "Logo preference"
+      ],
+      "correct_index": 1,
+      "explanation": "Contribution per prospect combines conversion and economics; retention tests durability."
+    },
+    {
+      "question": "What is simple payback for C$360 setup and C$180 monthly benefit?",
+      "options": [
+        "Six months",
+        "Two months",
+        "Four months",
+        "One month"
+      ],
+      "correct_index": 1,
+      "explanation": "360 divided by 180 equals two."
+    },
+    {
+      "question": "What should happen before AI sends a negotiated agreement?",
+      "options": [
+        "Human review and approval",
+        "Send automatically",
+        "Delete the scope",
+        "Invent signatures"
+      ],
+      "correct_index": 0,
+      "explanation": "External commitments require authorized review."
+    },
+    {
+      "question": "What justifies expansion?",
+      "options": [
+        "Repeatable economics, quality and capacity",
+        "Founder enthusiasm alone",
+        "Unverified forecasts",
+        "A larger logo"
+      ],
+      "correct_index": 0,
+      "explanation": "Expansion requires evidence and operational readiness."
+    },
+    {
+      "question": "Which interview question is strongest?",
+      "options": [
+        "What happened the last time this problem occurred?",
+        "Is AI exciting?",
+        "Would you recommend an imaginary product?",
+        "Would you love my app?"
+      ],
+      "correct_index": 0,
+      "explanation": "Past behavior provides stronger evidence than hypothetical enthusiasm."
+    },
+    {
+      "question": "What ownership does that investor receive?",
+      "options": [
+        "10%",
+        "20%",
+        "11.1%",
+        "90%"
+      ],
+      "correct_index": 0,
+      "explanation": "6000 divided by 60000 equals 10%."
+    },
+    {
+      "question": "How should AI-generated testimonials be handled?",
+      "options": [
+        "Add a fake customer name",
+        "Publish them as real",
+        "Use them without review",
+        "Never present invented testimonials as genuine"
+      ],
+      "correct_index": 3,
+      "explanation": "Testimonials must accurately represent real customer experiences."
+    },
+    {
+      "question": "What is a pipeline exit criterion?",
+      "options": [
+        "A guaranteed purchase",
+        "A logo",
+        "A random sales target",
+        "An observable condition for advancing a deal"
+      ],
+      "correct_index": 3,
+      "explanation": "Stages should advance only when defined evidence exists."
+    },
+    {
+      "question": "What is contribution on C$300 revenue and C$180 direct cost?",
+      "options": [
+        "C$300",
+        "C$120",
+        "C$180",
+        "C$480"
+      ],
+      "correct_index": 1,
+      "explanation": "Revenue minus direct cost is C$120."
+    },
+    {
+      "question": "Ten customers plus five additions minus one cancellation equals?",
+      "options": [
+        "10",
+        "16",
+        "14",
+        "15"
+      ],
+      "correct_index": 2,
+      "explanation": "Customer movement reconciles opening and closing counts."
+    },
+    {
+      "question": "What belongs in an investor pitch?",
+      "options": [
+        "Invented traction",
+        "Evidence, assumptions and use of funds",
+        "Hidden risks",
+        "Guaranteed returns"
+      ],
+      "correct_index": 1,
+      "explanation": "Investors need transparent evidence and risks."
+    },
+    {
+      "question": "What belongs in an SOP?",
+      "options": [
+        "Only a title",
+        "Private passwords",
+        "Owner, steps and quality checks",
+        "Unverified promises"
+      ],
+      "correct_index": 2,
+      "explanation": "An SOP must support repeatable execution."
+    },
+    {
+      "question": "How should AI time savings be validated?",
+      "options": [
+        "Assume all drafting time disappears",
+        "Count generated words",
+        "Measure total delivery and review time",
+        "Ignore corrections"
+      ],
+      "correct_index": 2,
+      "explanation": "Review and correction costs affect real savings."
+    }
+  ]
+}

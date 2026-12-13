@@ -1,0 +1,76 @@
+AI Unlocked — Lesson 4: What AI Can Do (Jupiter/Robbie re-edit)
+===============================================================
+
+Hosts: Jupiter and Robbie
+Date: 29 Nov 2026
+Audio: ~/workspace/podcasts/what-ai-can-do-2026-11-29/what-ai-can-do-2026-11-29.mp3
+
+Full transcript — this is the episode script the audio was generated from, verbatim.
+
+Jupiter: Can one assistant really help me build an entire project?
+
+Robbie: Today we are exploring what ai can do. We will work through the concepts, test them with examples, and finish with a challenge you can try yourself.
+
+Jupiter: Welcome to AI Unlocked: From Beginner to Builder, a Robbie Calvin Digital podcast. No technical background required.
+
+Jupiter: I'm Jupiter.
+
+Robbie: And I'm Robbie.
+
+Jupiter: Where does writing assistance shine?
+
+Robbie: Drafting, summarizing, translating and revising can be useful. Supply audience and purpose, and review facts, tone and meaning. Translation may need a fluent reviewer for important material.
+
+Jupiter: The draft is a starting point, not a signed declaration.
+
+Jupiter: Can it create visual and audio material?
+
+Robbie: Some systems generate images, voice and video. Specify composition, audience and constraints; inspect details, rights and consent. A generated mockup is not necessarily an editable design file.
+
+Jupiter: A picture of a website is not a functioning website.
+
+Jupiter: What about research?
+
+Robbie: AI can organize questions and summarize supplied sources. Search-enabled products can retrieve current material, but citations and dates need checking. Separate what a source says from what the model infers.
+
+Jupiter: A bibliography with imaginary books is not research.
+
+Jupiter: Can it analyze numbers?
+
+Robbie: It can help design formulas and interpret tables. Verify totals and formulas using a calculator or spreadsheet, and check missing values. Do not upload confidential customer records without authorization.
+
+Jupiter: Numbers need evidence even when the chart looks magnificent.
+
+Jupiter: Can it write software?
+
+Robbie: It can draft code, explain errors and propose tests. Run the code in a safe environment, inspect dependencies and test expected and unexpected inputs. Generated code is not automatically secure.
+
+Jupiter: The compiler has no interest in how persuasive the explanation was.
+
+Jupiter: Can it help with business and documents?
+
+Robbie: It can structure proposals, presentations and scenarios. Provide real constraints, distinguish estimates from facts and verify that the file actually exists and opens.
+
+Jupiter: A business plan is not proof of demand.
+
+Jupiter: Can it execute tasks?
+
+Robbie: Only if the product has the necessary tools and permissions. Drafting an email is different from sending it. Require approval for consequential actions and verify the resulting state.
+
+Jupiter: Never confuse a promise with a completed action.
+
+Jupiter: How do capabilities combine?
+
+Robbie: For a workshop, research the audience, draft a flyer, model costs, build a registration prototype and test it. Each stage has its own acceptance criteria.
+
+Jupiter: The value is in the workflow, not the number of AI features used.
+
+Robbie: Here is your builder’s challenge. Create a fictional community workshop announcement, a simple budget and a launch checklist. Verify each deliverable separately.
+
+Jupiter: Pause the episode while you try it. Keep a record of what you asked, what happened, and what you verified independently.
+
+Robbie: The aim is not to produce a perfect answer on the first attempt. It is to develop a repeatable way to evaluate and improve the result.
+
+Jupiter: Next time, we will explore Where AI Goes Wrong.
+
+Robbie: This has been AI Unlocked. Keep experimenting, keep checking, and keep building.

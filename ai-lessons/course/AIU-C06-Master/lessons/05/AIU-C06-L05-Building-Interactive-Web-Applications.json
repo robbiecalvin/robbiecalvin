@@ -1,0 +1,117 @@
+{
+  "course_id": "C06",
+  "lesson_id": "L05",
+  "pass_percentage": 80,
+  "questions": [
+    {
+      "question": "What should be the authoritative source of transaction data?",
+      "options": [
+        "The visible table",
+        "The application state",
+        "The CSS file",
+        "The browser title"
+      ],
+      "correct_index": 1,
+      "explanation": "Render the interface from authoritative state."
+    },
+    {
+      "question": "Why store currency in integer cents?",
+      "options": [
+        "To reduce floating-point rounding problems",
+        "To encrypt it",
+        "To avoid validation",
+        "To increase storage"
+      ],
+      "correct_index": 0,
+      "explanation": "Integer arithmetic avoids many decimal representation errors."
+    },
+    {
+      "question": "Which method safely displays an untrusted description as text?",
+      "options": [
+        "innerHTML",
+        "eval",
+        "document.write",
+        "textContent"
+      ],
+      "correct_index": 3,
+      "explanation": "textContent does not interpret the string as HTML."
+    },
+    {
+      "question": "What does CRUD stand for?",
+      "options": [
+        "Copy read undo deploy",
+        "Create render upload download",
+        "Create read update delete",
+        "Cache reset update debug"
+      ],
+      "correct_index": 2,
+      "explanation": "CRUD describes basic record operations."
+    },
+    {
+      "question": "What should identify a transaction?",
+      "options": [
+        "A stable unique ID",
+        "Its visible row number",
+        "Its category",
+        "Its amount"
+      ],
+      "correct_index": 0,
+      "explanation": "Stable IDs survive sorting and filtering."
+    },
+    {
+      "question": "What is localStorage designed to store?",
+      "options": [
+        "Encrypted bank records",
+        "Strings scoped to an origin",
+        "Shared server tables",
+        "Executable functions"
+      ],
+      "correct_index": 1,
+      "explanation": "Objects must be serialized to strings."
+    },
+    {
+      "question": "What should happen when saving fails?",
+      "options": [
+        "Show success",
+        "Delete all records",
+        "Keep prior state and report failure",
+        "Reload repeatedly"
+      ],
+      "correct_index": 2,
+      "explanation": "Do not claim persistence that did not occur."
+    },
+    {
+      "question": "How can sorting avoid changing the original array?",
+      "options": [
+        "Sort the DOM",
+        "Use eval",
+        "Remove IDs",
+        "Sort a copy"
+      ],
+      "correct_index": 3,
+      "explanation": "Array sort mutates its receiver."
+    },
+    {
+      "question": "Which test verifies persistence?",
+      "options": [
+        "Change the font",
+        "Refresh after saving and compare records",
+        "Open a new unrelated site",
+        "Count CSS rules"
+      ],
+      "correct_index": 1,
+      "explanation": "Reloading checks whether stored records are restored."
+    },
+    {
+      "question": "What is required before claiming the prototype is production-ready?",
+      "options": [
+        "A polished logo",
+        "More AI prompts",
+        "Appropriate security, reliability and deployment review",
+        "A larger font"
+      ],
+      "correct_index": 2,
+      "explanation": "A local prototype does not establish production readiness."
+    }
+  ]
+}

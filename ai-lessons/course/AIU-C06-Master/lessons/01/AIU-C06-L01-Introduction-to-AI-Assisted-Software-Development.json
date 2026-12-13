@@ -1,0 +1,117 @@
+{
+  "course_id": "C06",
+  "lesson_id": "L01",
+  "pass_percentage": 80,
+  "questions": [
+    {
+      "question": "What should precede implementation?",
+      "options": [
+        "Testable requirements",
+        "Production deployment",
+        "A paid framework",
+        "Deleting tests"
+      ],
+      "correct_index": 0,
+      "explanation": "Requirements establish observable success."
+    },
+    {
+      "question": "How should generated code be treated?",
+      "options": [
+        "Automatically verified",
+        "A proposed change requiring review",
+        "Always insecure",
+        "A finished deployment"
+      ],
+      "correct_index": 1,
+      "explanation": "Generated code needs independent verification."
+    },
+    {
+      "question": "Which language describes web content?",
+      "options": [
+        "SQL",
+        "CSS",
+        "HTML",
+        "Python"
+      ],
+      "correct_index": 2,
+      "explanation": "HTML provides document structure."
+    },
+    {
+      "question": "Where should trusted order prices be validated?",
+      "options": [
+        "Only in CSS",
+        "Only in browser storage",
+        "In a screenshot",
+        "On the server"
+      ],
+      "correct_index": 3,
+      "explanation": "Clients can be modified, so trusted logic belongs on the server."
+    },
+    {
+      "question": "What is sufficient for the local estimator?",
+      "options": [
+        "A browser and editor",
+        "A database cluster",
+        "A paid cloud account",
+        "A mobile app store"
+      ],
+      "correct_index": 0,
+      "explanation": "The exercise needs no backend or external service."
+    },
+    {
+      "question": "Which is a testable requirement?",
+      "options": [
+        "Make it amazing",
+        "Quantity 3 returns CAD $90",
+        "Use modern vibes",
+        "Make it viral"
+      ],
+      "correct_index": 1,
+      "explanation": "A concrete input and output can be verified."
+    },
+    {
+      "question": "What belongs in a coding prompt?",
+      "options": [
+        "Only a project name",
+        "Passwords",
+        "Constraints and verification steps",
+        "Unverified claims of success"
+      ],
+      "correct_index": 2,
+      "explanation": "Constraints and tests guide implementation."
+    },
+    {
+      "question": "Which file commonly documents setup?",
+      "options": [
+        "logo.png",
+        "styles.css",
+        "app.js",
+        "README.md"
+      ],
+      "correct_index": 3,
+      "explanation": "A README records setup and usage."
+    },
+    {
+      "question": "What is the first debugging step?",
+      "options": [
+        "Reproduce the failure",
+        "Rewrite everything",
+        "Delete logs",
+        "Deploy immediately"
+      ],
+      "correct_index": 0,
+      "explanation": "Reproduction establishes a reliable test case."
+    },
+    {
+      "question": "What should happen to API keys?",
+      "options": [
+        "Commit them publicly",
+        "Keep them out of prompts and source control",
+        "Put them in HTML",
+        "Share them with every tool"
+      ],
+      "correct_index": 1,
+      "explanation": "Secrets require restricted storage and access."
+    }
+  ]
+}

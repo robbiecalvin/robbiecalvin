@@ -1,0 +1,50 @@
+How to Use AI Properly — Episode 1: Pilot (Cosmos remake)
+=========================================================
+
+Hosts: Cosmos and Mercury
+Date: 6 Dec 2026
+Audio: ~/workspace/podcasts/how-to-use-ai-properly-cosmos-and-mercury-version-2026-12-06/how-to-use-ai-properly-cosmos-and-mercury-version-2026-12-06.mp3
+
+Full transcript — this is the episode script the audio was generated from, verbatim.
+
+Cosmos: Welcome to How to Use A I Properly. I am Cosmos, and this is the pilot episode, a short introduction to a simple idea. A I is already part of most of our days, so the question is no longer whether to use it. The question is how to use it well, without losing your judgment, your privacy, or your own thinking.
+
+Mercury: That sounds like a big question for a short episode. Where do we start?
+
+Cosmos: We start with what A I actually is. A language model predicts likely words, one after another, based on patterns in text. It does not look things up in a database, and it does not know when it is unsure. Fluency and accuracy are two different things, and the model is built for fluency.
+
+Mercury: So a confident answer is not the same as a correct answer?
+
+Cosmos: Exactly. That is the first habit to build. Treat A I as a first draft machine, not a final draft machine. It is excellent at turning a blank page into a starting point, summarising something you already have, restructuring notes, explaining an idea in simpler words, and giving you options to choose from. It is unreliable at recalling precise facts, dates, numbers, and citations from memory.
+
+Mercury: What does that mean in practice? If I ask it for a statistic, should I just not trust it?
+
+Cosmos: You should check it. That is the second habit. Verify before you trust, especially when the answer matters. Ask for the source, ask how confident it is, and ask it to play devil's advocate with its own answer. Then check the important claims against a reliable source yourself. Numbers, quotes, prices, and legal or medical details are the places where confident sounding errors show up most often.
+
+Mercury: That sounds like a lot of extra work. Does it slow everything down?
+
+Cosmos: It does at first, but it is faster than fixing a mistake after you have sent it, published it, or acted on it. And there is a shortcut. Give the model the facts instead of asking it to remember them. Paste in the document, the notes, or the data, and ask it to work only from that material. When you supply the source, you move the job from recall, where it is weak, to transformation, where it is strong.
+
+Mercury: So instead of asking, tell me about this topic, I should say, here is the source, summarise this for a beginner?
+
+Cosmos: Yes, and be specific about the audience, the purpose, and the format. Say who it is for, how long it should be, what to include, and what to leave out. Then iterate on the draft. Criticising a concrete draft steers the model far better than writing a longer first prompt and starting over.
+
+Mercury: What about privacy? I hear people paste all sorts of things into chatbots.
+
+Cosmos: That is the third habit, and it is simple. Keep private things private. Do not paste passwords, personal identification, health details, confidential work material, or anything you would not want stored or used for training, unless you are certain about the platform's data rules. Assume that what you type could be kept. If a task needs sensitive material, remove the identifying details first, or use a tool you control.
+
+Mercury: And what about the bigger decisions? Can A I help me decide something important?
+
+Cosmos: It can help you prepare, not decide. Sort the task by consequence before you start. A low consequence task is easy to undo, like brainstorming headings or outlining a document you already understand. A high consequence task affects money, health, safety, legal rights, or other people. For those, use A I to organise material, spot things to review, and prepare questions for an expert. The decision, and the responsibility for it, stays with you.
+
+Mercury: So the rule is, if I send it, publish it, or ship it, it is mine?
+
+Cosmos: That is exactly it. The A I wrote it is not a defence. You own the outcome. That is also why it pays to stay in the loop. Review the output the way you would review work from a capable junior colleague. Check it, edit it, and make it sound like you.
+
+Mercury: Can you give me one prompt I can reuse tomorrow?
+
+Cosmos: Here is a simple one. Paste your source, then say, answer using only the text above. If the answer is not in the text, say so. For each claim, give the short passage it comes from and say how confident you are. That one habit, source first, then check, will catch most of the problems we talked about.
+
+Mercury: That feels doable. What is the takeaway for today?
+
+Cosmos: Use A I as a draft partner, not an oracle. Give it clear context and real source material, verify what matters, keep private things out, and own the final result. Do that, and it will amplify your thinking instead of quietly replacing it. In the next episode, we will go deeper on prompting, with real examples you can copy. Thanks for listening.

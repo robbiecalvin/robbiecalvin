@@ -1,0 +1,76 @@
+AI Unlocked — Lesson 8: Privacy, Security and Responsible AI (Jupiter/Robbie re-edit)
+=====================================================================================
+
+Hosts: Jupiter and Robbie
+Date: 29 Nov 2026
+Audio: ~/workspace/podcasts/privacy-security-responsible-ai-2026-11-29/privacy-security-responsible-ai-2026-11-29.mp3
+
+Full transcript — this is the episode script the audio was generated from, verbatim.
+
+Jupiter: Would I paste my entire inbox into a chatbot?
+
+Robbie: Today we are exploring privacy, security & responsible ai. We will work through the concepts, test them with examples, and finish with a challenge you can try yourself.
+
+Jupiter: Welcome to AI Unlocked: From Beginner to Builder, a Robbie Calvin Digital podcast. No technical background required.
+
+Jupiter: I'm Jupiter.
+
+Robbie: And I'm Robbie.
+
+Jupiter: What information should stay out?
+
+Robbie: Passwords, authentication codes, private identifiers and confidential third-party records should not be casually shared. Use synthetic or minimized data and obtain authorization where required.
+
+Jupiter: The easiest secret to protect is the one never uploaded.
+
+Jupiter: Does every service retain data the same way?
+
+Robbie: No. Retention, training use and deletion controls differ by product and account type. Review current policies and settings before sharing sensitive material.
+
+Jupiter: Private-looking interfaces do not establish private processing.
+
+Jupiter: How do I protect my account?
+
+Robbie: Use unique passwords, supported multifactor authentication and secure recovery methods. Review connected sessions and revoke access you no longer need.
+
+Jupiter: A powerful assistant attached to a compromised account is a problem.
+
+Jupiter: What about connected apps?
+
+Robbie: Grant only permissions required for the task. Read access differs from permission to send, delete or spend. Require confirmation for consequential actions and inspect results.
+
+Jupiter: Convenience should not mean unlimited access.
+
+Jupiter: What is prompt injection?
+
+Robbie: Untrusted content may contain instructions trying to redirect an assistant. A document or email is data, not authority to disclose secrets or execute actions. Keep permissions narrow and review suspicious requests.
+
+Jupiter: The document does not get to become the boss.
+
+Jupiter: How do I recognize AI scams?
+
+Robbie: Treat unexpected urgent requests, synthetic voices and suspicious links cautiously. Verify through a known independent contact channel before transferring money or sharing credentials.
+
+Jupiter: A familiar voice is not sufficient authentication.
+
+Jupiter: What about copyright and synthetic media?
+
+Robbie: Check rights, licenses, consent and applicable law before publishing. Label synthetic content where appropriate and avoid misleading impersonation. AI generation does not automatically clear intellectual property rights.
+
+Jupiter: Creation and permission are different questions.
+
+Jupiter: Who is responsible for the result?
+
+Robbie: The person or organization using the system remains responsible for decisions and oversight. Check evidence, consider affected people and consult qualified professionals for consequential issues.
+
+Jupiter: Delegating work does not delegate accountability.
+
+Robbie: Here is your builder’s challenge. Anonymize a fictional customer record, create a permission inventory and write a five-rule personal AI security policy.
+
+Jupiter: Pause the episode while you try it. Keep a record of what you asked, what happened, and what you verified independently.
+
+Robbie: The aim is not to produce a perfect answer on the first attempt. It is to develop a repeatable way to evaluate and improve the result.
+
+Jupiter: Next time, we will explore Thinking with AI.
+
+Robbie: This has been AI Unlocked. Keep experimenting, keep checking, and keep building.

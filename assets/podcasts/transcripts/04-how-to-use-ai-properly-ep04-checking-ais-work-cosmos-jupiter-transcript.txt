@@ -1,0 +1,266 @@
+How to Use AI Properly — Episode 4: Checking AI's Work (Cosmos remake)
+======================================================================
+
+Hosts: Cosmos and Jupiter
+Date: 6 Dec 2026
+Audio: ~/workspace/podcasts/checking-ais-work-cosmos-and-jupiter-version-2026-12-06/checking-ais-work-cosmos-and-jupiter-version-2026-12-06.mp3
+
+Full transcript — this is the episode script the audio was generated from, verbatim.
+
+Cosmos: Welcome back to How to Use AI Properly. I am Cosmos, and with me as always is Jupiter.
+
+Jupiter: And today we are going deep on the one skill that makes everything else in this series work. In our very first episode we said, verify before you trust it. That was one sentence. Today we are going to spend the whole episode on what verifying actually looks like, step by step, in real life.
+
+Cosmos: Because here is the problem. AI answers sound true. They are fluent, they are confident, they are beautifully formatted, and they come with citations that look like real sources. And sometimes they are completely wrong, in ways that are very hard to spot.
+
+Jupiter: Right, and this is not a rare edge case. In twenty twenty-five, the B B C worked with the European Broadcasting Union and had professional journalists evaluate more than three thousand AI answers about the news, from Chat G P T, Copilot, Gemini and Perplexity. Thirty one percent of them had sourcing problems. Missing sources, misleading sources, or sources that were just wrong.
+
+Cosmos: Nearly one in three. And these were answers about the news, the kind of thing you would expect an AI with web access to get right. So if you take one idea away from this episode, let it be this. Confidence is not evidence. Formatting is not evidence. A citation is not evidence, until you open it and check it yourself.
+
+Jupiter: So what are we actually going to do today?
+
+Cosmos: We are going to build one clear habit, a verification loop you can run on any AI answer that matters. Five steps. First, work out what is actually at stake, so you know how much checking is worth doing. Second, pull out the load bearing claims, the few sentences the whole answer stands on. Third, chase every citation to its real source. Fourth, read the context around the claim, not just the line the AI quoted. And fifth, check the numbers yourself, outside the chat.
+
+Jupiter: And we are going to show you all of it on a real example, so it is not just theory. We are going to take a claim about that very B B C study, the thirty one percent figure I just gave you, and check it live, the way you would check a claim in your own work.
+
+Cosmos: Plus a few traps to watch for along the way. The AI that grades its own homework. The two chatbots that agree with each other because they were trained on the same internet. And the screenshot that looks like proof but is not.
+
+Jupiter: Before we get into the steps, let us talk about why this is so hard in the first place. Why do smart people, people who would never trust a stranger on the street, paste an AI answer straight into a work email?
+
+Cosmos: There are a few reasons, and the first one is just how these models work. A language model predicts the next most likely word, over and over. It is not looking up facts in a database. It is producing text that sounds like the kind of text that would follow. When it does not know something, it does not stop and say, I do not know. It produces a plausible version.
+
+Jupiter: So a made up study can sound exactly as confident as a real one.
+
+Cosmos: Exactly as confident. Same tone, same structure, same tidy bullet points. And that is the second reason it is hard. We are wired to trust fluent, confident, well structured answers. Psychologists call it the fluency effect. If something is easy to read, our brains treat it as more likely to be true. AI is extremely fluent. That is its whole job.
+
+Jupiter: And the third reason?
+
+Cosmos: Effort. Checking takes work, and the AI just saved you work. The whole point of asking it was to skip the hard part. So there is a real temptation to accept the answer and move on, especially when you are tired or in a rush. That is when mistakes slip through.
+
+Jupiter: I think most listeners will recognize that feeling. You ask the AI to draft a report, it comes back looking polished, and the last thing you want to do is go and check every number in it.
+
+Cosmos: Right, and that is why the first step of the loop is triage. You do not check everything. You check in proportion to the cost of being wrong. Let us sort claims into three buckets. Low stakes, medium stakes, and high stakes.
+
+Jupiter: Give me examples.
+
+Cosmos: Low stakes is a movie recommendation, a brainstorm for birthday party themes, a first draft of a birthday message. If the AI gets a detail wrong, nobody is harmed and it is easy to fix. A quick skim is enough. You do not need to open a source for a party theme.
+
+Jupiter: Medium stakes is work that other people will see. An email to a client, a summary of a meeting, a social media post, a school assignment. A wrong fact here is embarrassing, it costs you credibility, and it might take real time to clean up. That is worth a proper check of the key claims.
+
+Cosmos: High stakes is anything that changes a decision, spends money, affects health or safety, or goes into a legal or official document. A medication question, a tax deadline, a contract clause, a figure in a budget, a claim in a report your boss will sign. For high stakes, you check everything that matters, and you check it against a primary source, not against another chatbot.
+
+Jupiter: So the question to ask yourself before you start checking is, what happens if this is wrong?
+
+Cosmos: That is the whole question. A wrong movie date is inconvenient. A wrong medication interaction, a wrong tax deadline, a wrong security command, or a wrong investment figure can cause real harm. So you spend your checking energy where the harm would be.
+
+Jupiter: Okay, so we have triaged. We know this answer matters. What is step two?
+
+Cosmos: Step two is to pull out the load bearing claims. An AI answer can run ten paragraphs, and checking every sentence is a slow way to read. So you ask, which claims is this answer actually standing on? Which sentences would I repeat, publish, or act on?
+
+Jupiter: What does a load bearing claim look like?
+
+Cosmos: It is usually a statistic, a proper noun, a date, a quotation, a legal citation, a dosage, or a version number. Those are the failure points. Everything else is prose. Let me give you an example. Imagine the AI writes, Company X launched Product Y in March, and adoption doubled. That one sentence contains at least three claims. The launch happened. The date was March. And a measured adoption figure doubled.
+
+Jupiter: And each of those could be wrong independently.
+
+Cosmos: Exactly. The launch might have been in May. Adoption might have grown by twenty percent, not doubled. Or the doubling might be from a survey of one country, presented as if it were worldwide. So you write the claims out as a short checklist. Not the whole answer, just the claims you plan to use.
+
+Jupiter: I like that, because it also shrinks the job. Instead of checking ten paragraphs, you are checking maybe four or five sentences.
+
+Cosmos: That is the point. Verification feels impossible when you think of it as checking everything. It becomes doable when you realize you only need to check the sentences that carry weight. And here is a useful trick. Ask the AI itself to help you make the list. Say, list the factual claims in your answer that I should verify before using it, with the source for each one. It will not always get that right either, but it gives you a starting checklist, and it forces the answer into checkable pieces.
+
+Jupiter: Alright, we have our checklist of claims. Step three is chasing the citation. What does that mean in practice?
+
+Cosmos: It means the source is a claim too. When the AI gives you a citation, a paper, a case, a report, an article, you do not trust the citation. You open it. And you confirm three things. First, the source exists. Second, it is the publication the AI named. And third, the document actually says what the AI said it says.
+
+Jupiter: How often does the first one fail? Does the source just not exist?
+
+Cosmos: More often than you would think. AI models invent citations. They invent paper titles, author names, journal names, even web addresses that look real. The title sounds plausible, the journal sounds real, the year fits, and none of it exists. The fix is a thirty second existence check. Copy the exact paper title, or the exact case name, or the exact report title, into a search engine, an academic database, or a library catalogue, and see if it comes up.
+
+Jupiter: And if it does not come up?
+
+Cosmos: Then the claim does not go in your report, your email, or your brief. A useful sounding claim is still unconfirmed. Drop it. That is a hard rule, and it is the one that saves people the most embarrassment. If you cannot find the source, you do not use the claim.
+
+Jupiter: What about links? The AI gives you a clickable link, and the link works. Does that mean the source is good?
+
+Cosmos: No, and this is a subtle trap. A working link is not the same as a supporting source. The link might go to a real page that says something completely different from what the AI claimed. Or it might go to a page that mentions the topic but never makes the claim. OpenAI's own help pages give the same advice we are giving you here. Open the citation, check whether it supports the answer, review when the source was published or updated, and prefer authoritative sources when accuracy matters.
+
+Jupiter: So clicking is step one, reading is step two.
+
+Cosmos: And reading the right part is step three. That brings us to step four, which is context. Once you have the real document open in front of you, do not just find the sentence the AI quoted and stop. Read the paragraph above it and the paragraph below it. Check the table headings and the footnotes. Because context stripping is where smart people get burned.
+
+Jupiter: What do you mean by context stripping?
+
+Cosmos: The AI takes a sentence out of a document, and the sentence is technically real, but it meant something different where it lived. A classic example is a forecast presented as a reported result. The original paper says, we predict adoption could double by twenty twenty-eight. The AI writes, adoption doubled. Same words, almost, completely different meaning.
+
+Jupiter: Or a number from one group presented as if it applies to everyone.
+
+Cosmos: Exactly. A survey of drivers in one country is not a worldwide number. A result from a small pilot study is not proof that something works for everyone. A figure from twenty twenty-three presented as current is still a wrong claim, even if the number was right three years ago. So when you open the source, check three things. The date, because old facts can be wrong facts. The population studied, because who was studied decides who the claim applies to. And the surrounding paragraph, because a quote without context is just a sentence someone cut out.
+
+Jupiter: I want to pause on dates, because I think that is the one people miss most. An AI will give you a number and no date, and you assume it is current.
+
+Cosmos: It happens constantly. Prices, laws, statistics, software versions, all of them change, and the AI does not always tell you when its information is from. So part of step four is always asking, when was this source published or updated, and does that date support a claim about today? If the claim is about today and the source is three years old, that is not verification. That is a history lesson.
+
+Jupiter: Okay, step five. Checking the numbers yourself.
+
+Cosmos: Yes. Whenever an output states a calculated comparison, a total, a percentage, a growth rate, you audit it outside the chat box. You pull the raw numbers from the primary source, you type the sum into a calculator or a spreadsheet yourself, and you check the units carefully.
+
+Jupiter: Units. That sounds small, but I bet it is where a lot of errors hide.
+
+Cosmos: Millions versus billions. Megawatt hours versus gigawatts. U S dollars versus pounds. Calendar year versus fiscal year. A number can be exactly right and completely wrong at the same time, because the unit is wrong, or the year is wrong, or the AI added two numbers that should never have been added together.
+
+Jupiter: And AI is famously bad at arithmetic, right?
+
+Cosmos: It can be. It is a language model, not a calculator. It will sometimes do a sum in its head, so to speak, and get it wrong, while presenting the wrong total with total confidence. So the rule is simple. If a number matters, you redo the arithmetic yourself. It takes thirty seconds, and it catches a surprising number of errors.
+
+Jupiter: Alright, we have the five steps. Triage by stakes. Pull out the load bearing claims. Chase the citation. Read the context. Check the numbers yourself. Now you promised a worked example. Let us actually do one, live.
+
+Cosmos: Let us do the one from the start of the episode. The claim I made at the top of the show. Thirty one percent of AI answers about the news had sourcing problems, according to a study by the B B C and the European Broadcasting Union.
+
+Jupiter: So if a listener heard that and thought, that sounds like a big number, I should check it, what would they do?
+
+Cosmos: First, triage. Is it high stakes? If you are about to put that number in a presentation at work, yes, it is medium to high stakes, because your colleagues will repeat it, and if it is wrong, your credibility takes the hit. So it is worth a few minutes.
+
+Jupiter: Step two, the load bearing claim. What exactly are we checking?
+
+Cosmos: The number, thirty one percent. The thing being measured, sourcing problems in AI answers about the news. And the source, a study by the B B C and the European Broadcasting Union, evaluated by professional journalists, covering Chat G P T, Copilot, Gemini and Perplexity.
+
+Jupiter: Step three, chase the citation.
+
+Cosmos: You search for the study itself. Not the AI answer, the study. You search for the B B C announcement from October twenty twenty-five, and you find it. The B B C published the findings, and the study evaluated more than three thousand AI responses. The thirty one percent figure is there, in the B B C's own announcement. The source exists, it is the publication named, and it says what was claimed.
+
+Jupiter: Step four, context.
+
+Cosmos: You read around the figure. What counted as a sourcing problem? Missing attributions, misleading attributions, and incorrect attributions. Which tools were tested? Four of them, the big ones. Who evaluated the answers? Professional journalists, not an automated checker. And when was it published? October twenty twenty-five. So if you repeat the figure today, in December twenty twenty-six, you should say it was a twenty twenty-five study, because the models have changed since then.
+
+Jupiter: And step five, the numbers.
+
+Cosmos: Thirty one percent of more than three thousand responses. That means roughly nine hundred or more answers had sourcing problems. The arithmetic checks out, and the figure is a proportion of the answers tested, not a claim about all AI answers everywhere. That distinction matters. It is a big, real finding about news answers from four named tools in one study. It is not a universal law about everything AI ever says.
+
+Jupiter: So the claim survives. That is a satisfying result, because it means the loop works, and it also shows that verification does not always end in debunking. Sometimes the claim is real, and then you can use it with confidence.
+
+Cosmos: Exactly. Verification is not about being cynical. It is about knowing which claims you can stand behind. The claim we just checked, you can now repeat it, because you know where it came from, what it measured, and what its limits are.
+
+Jupiter: Let us talk about the traps now, because there are a few ways this loop can go wrong even when you are trying to do it right. The first one you mentioned earlier, the AI grading its own homework.
+
+Cosmos: Yes. This is the biggest trap. You get an answer, you are not sure about it, so you ask the same AI, are you sure, or, can you double check that? And the AI says, yes, I am confident, here is why. That feels like verification, but it is not. You have not left the chat window. You are asking the same system that produced the answer to certify its own work.
+
+Jupiter: And it will usually agree with itself.
+
+Cosmos: Of course it will. It is the same model, with the same training, and the same blind spots. Even worse, if you ask it in a leading way, like, this is right, is it not, it will often agree with you. These models are tuned to be helpful and agreeable. That agreeableness is called sycophancy, and it means the AI will sometimes confirm a wrong claim just because you suggested it.
+
+Jupiter: So what do you do instead?
+
+Cosmos: Two things. First, verification always moves outward, from the generated text to the original source, never round in circles inside the same conversation. You leave the chat window. You open the source. Second, if you do want a second opinion from an AI, ask a different model, separately, without showing it the first answer. Put the identical question to several leading models, and see where they disagree. Disagreement is a map. It shows you exactly which claims need checking.
+
+Jupiter: But even then, two models agreeing does not prove the claim is true.
+
+Cosmos: Right, and this is important. Agreement is not evidence. Two different models often converge on the same answer because they were trained on similar data, and they were tuned with similar feedback. They can both be confidently wrong in exactly the same way. So a second model is useful for finding the contested claims, but the final check is always a source you can open and inspect. A dataset, a paper, an official report, or at least a well sourced article that cites those.
+
+Jupiter: What about re-asking cold, and inverting the question? I have heard that suggested.
+
+Cosmos: Both are good techniques. Re-asking cold means starting a fresh conversation and asking the same question from scratch, without the earlier answer in the context. If the model gives you a different number in a fresh chat, that tells you the first number was not stable. Inverting means asking the opposite question. If the AI said a policy helps small businesses, ask it for the strongest argument that the policy hurts small businesses. If it can only argue one side, that tells you something about how it is reasoning.
+
+Jupiter: Okay, second trap. Images and screenshots. Because fact checking is not only about text any more.
+
+Cosmos: No, and this matters more every year. Synthetic voice notes, edited screenshots, and deepfake clips travel fast, especially during breaking stories or payment scams. And the old folk wisdom does not work any more. Do not rely on counting fingers or squinting at shadows. Synthesis models close those visual tells very quickly.
+
+Jupiter: So what do you do instead?
+
+Cosmos: Procedural checks. For an image, run a reverse image search, or check archive snapshots, to see whether a dramatic photo actually comes from a different country, or three years ago. For a screenshot, verify it against a live web address. Anyone can edit text on a web page in their browser in ten seconds and take a clean screenshot. A screenshot of a page is not the page. Go to the page yourself.
+
+Jupiter: And for a quote?
+
+Cosmos: Search the exact wording in quotation marks. If a person supposedly said it, look for it in a transcript, on the organisation's own website, or in news coverage that recorded it. If the only place the quote exists is in AI answers and social media posts, that is a warning sign.
+
+Jupiter: What about a citation for a paper or a legal case?
+
+Cosmos: Search the title in a scholarly database or the publisher's own site. If it does not appear anywhere, it probably does not exist. For an event or a date, find the primary announcement. The company press release, the government page, the court filing. Secondhand retellings drift. Primary sources do not.
+
+Jupiter: Let us talk about time, because I know what listeners are thinking right now. This all sounds great, Cosmos, but I do not have time to run a five step loop on every AI answer. Nobody does.
+
+Cosmos: Nobody does, and nobody should. That is why we started with triage. The full loop is for the claims that matter. For everyday claims, there is a faster version. The five minute fact check. Three steps, five minutes, and it catches most errors.
+
+Jupiter: Walk me through it.
+
+Cosmos: Step one, source it. Ask the AI, give me primary sources for that claim, including authors or institutions and years. List two or three, not summaries. Your goal is names and years you can search, not more explanation.
+
+Jupiter: Step two?
+
+Cosmos: Verify the source exists and matches. Use a web search to find one of the named sources. Open it. Check that the key number or quote appears, and that you are reading the same thing the AI described, not a vague cousin of it.
+
+Jupiter: And step three?
+
+Cosmos: Find one independent corroboration. Look for a separate source that confirms the same claim, ideally a primary source or a reputable institution doing its own reporting. If you find it, you can use the claim. If you cannot find it, you drop the claim. That is the whole check. Source it, verify it, corroborate it. Five minutes, for most everyday claims.
+
+Jupiter: And the timer matters, right? Because without a timer, a five minute check becomes a forty minute rabbit hole.
+
+Cosmos: Exactly. Set a timer. Narrow the claim. If you cannot verify it in five minutes, that is information too. It tells you the claim is not solid enough to repeat. And for high stakes topics, treat the five minute check as a floor, not a ceiling. Spend longer, because the cost of being wrong is higher.
+
+Jupiter: I want to come back to something you said at the start, about confidence and accuracy not being linked. Because I think that is the mindset shift underneath all of this.
+
+Cosmos: It is. We are used to a world where confident experts are usually right, and hesitant people are usually unsure. With AI, that link is broken. A language model can be completely confident about something it invented, and it can be hesitant about something it actually knows. So you have to stop reading tone as evidence, and start reading sources as evidence.
+
+Jupiter: Style is not evidence.
+
+Cosmos: Style is not evidence. A careful tone, bullet points, a step by step explanation, all of that can describe a fabricated study as if it were real. The only thing that counts as evidence is something you can open and inspect.
+
+Jupiter: Let us make this concrete for work, because that is where most listeners will use it. Say you asked the AI to draft a report, and it came back with statistics, a quote from an expert, and a recommendation. What does the loop look like in that situation?
+
+Cosmos: You start by asking, what happens if this is wrong? The report goes to your manager, maybe to a client. That is medium to high stakes. So you run the loop on the load bearing claims. The statistics, the quote, and any factual claim the recommendation rests on.
+
+Jupiter: The prose you leave alone.
+
+Cosmos: The prose you leave alone. You are not checking the AI's sentence structure. You are checking the numbers, the quote, and the recommendation's factual foundation. You search the exact quote in quotation marks. You find the original study behind the statistics, and you check the date and who was studied. You redo any arithmetic in a spreadsheet. And anything you cannot confirm, you cut, or you flag as unverified.
+
+Jupiter: Flagging is underrated. You do not always have to delete an unconfirmed claim. Sometimes you can write, this figure needs confirmation, and that is honest.
+
+Cosmos: That is honest, and it protects you. A report that says, source to be confirmed, is much stronger than a report that presents an unconfirmed number as fact. Your manager would much rather see a flag than discover the error later.
+
+Jupiter: What about using AI for a decision at work? Hiring, pricing, a vendor choice. That was one of the examples we thought about for this episode.
+
+Cosmos: The same loop applies, with one addition. Separate facts, estimates, and unknowns before you decide. Ask the AI to label which parts of its answer are verified facts with sources, which parts are estimates or assumptions, and which parts are simply unknown. Then verify the facts, sanity check the estimates, and treat the unknowns as unknowns. A decision made on a clear map of what you know and what you do not know is a better decision, even if the AI's recommendation turns out to be wrong.
+
+Jupiter: I think that is a really useful frame. The AI is not there to make the decision for you. It is there to help you see the decision clearly.
+
+Cosmos: And that brings us back to the idea from our first episode. AI is a first draft partner, not an oracle. Verification is how you stay the partner, instead of becoming the person who just forwards whatever the machine said.
+
+Jupiter: Let us talk about building the habit, because a method you use once is not a habit. How do you make this stick?
+
+Cosmos: Start small, and attach it to a trigger you already have. The trigger is, I am about to share this, or I am about to act on this. Every time you are about to paste an AI answer into an email, a document, a post, or a message, that is the moment to run the quick check. Source it, verify it, corroborate it. Three steps, five minutes.
+
+Jupiter: And what about the longer loop? When do you run all five steps?
+
+Cosmos: When the stakes are high. When money, health, safety, or your reputation are on the line. You will know, because you will feel the triage question kick in. What happens if this is wrong? If the answer makes you uneasy, that unease is the signal to slow down and run the full loop.
+
+Jupiter: What about teaching this to other people? A colleague, a friend, a family member who forwards AI answers without checking them.
+
+Cosmos: Do not lecture them. Show them one check. Pick a claim they care about, run the five minute check together, and let them see the source either confirm it or fail. One live demonstration is worth more than a whole speech about media literacy. And if the claim turns out to be wrong, do not make them feel foolish. Everyone forwards things. The point is that checking is a skill, not a talent, and anyone can learn it.
+
+Jupiter: That is a good note, because there is a lot of shame around being fooled by AI. People do not want to admit they pasted something wrong into a work chat.
+
+Cosmos: There should not be. These systems are designed to sound convincing. Being fooled by one is not a sign that you are careless. It is a sign that you are human, and the system is doing exactly what it was built to do. The skill is not never being fooled. The skill is having a routine that catches it before it matters.
+
+Jupiter: Let us do a quick recap, and then a challenge for the week.
+
+Cosmos: The recap first. Confidence is not evidence. Formatting is not evidence. A citation is not evidence until you open it. Triage by stakes, so you spend your energy where being wrong would hurt. Pull out the load bearing claims, the statistics, dates, quotes, and numbers the answer stands on. Chase every citation to a real source that exists and says what the AI said it says. Read the context around the claim, the paragraph above and below, the date, and who was studied. Check the numbers yourself, outside the chat, and watch the units. And never let the AI certify its own work. Verification moves outward, to sources you can open, not round in circles inside the same conversation.
+
+Jupiter: And the five minute version for everyday claims.
+
+Cosmos: Source it, verify it, corroborate it. Ask for primary sources with authors and years. Open one and check that the key number or quote is really there. Find one independent source that confirms it. If you cannot, drop the claim.
+
+Jupiter: And the challenge?
+
+Cosmos: Here is the challenge for this week. In the last week, did you paste something an AI said into a chat, an email, or a document without checking a source? Most of us have. This week, pick one AI answer you were about to share, and run the five minute check on it before you send it. Just one. Source it, verify it, corroborate it. And notice what happens. Sometimes the claim will hold up, and you will share it with more confidence. Sometimes it will not, and you will be glad you checked.
+
+Jupiter: And if you find a claim that fails, tell us about it? No, we do not have a call in line. But tell someone. Tell a colleague. Because the more people who check, the less wrong information travels.
+
+Cosmos: That is the real takeaway. Verification is not just a personal habit. It is how good information survives. Every time you check a claim before you share it, you stop a wrong number from travelling further. In a world where AI can generate fluent, confident, wrong answers at enormous scale, the person who checks is doing genuinely important work.
+
+Jupiter: Next time on How to Use AI Properly, we will take another step. We have covered prompting, and learning, and now verification. Next time we will look at using AI for work decisions, how to keep the human in charge when the stakes are real and the answer looks convincing.
+
+Cosmos: Until then, remember the loop. Triage, claims, citations, context, numbers. And when in doubt, open the source.
+
+Jupiter: I am Jupiter.
+
+Cosmos: And I am Cosmos. Thanks for listening, and go check something.

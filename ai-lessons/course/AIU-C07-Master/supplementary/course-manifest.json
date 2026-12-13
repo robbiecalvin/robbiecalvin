@@ -1,0 +1,97 @@
+{
+  "id": "C07",
+  "title": "Building a Business with AI",
+  "currency": "CAD",
+  "price_cents": 3900,
+  "publication_status": "draft",
+  "lessons": [
+    {
+      "id": "07.01",
+      "title": "Introduction to AI-Powered Entrepreneurship",
+      "content": "lessons/01/AIU-C07-L01-AI-Powered-Entrepreneurship.md",
+      "assessment": "lessons/01/AIU-C07-L01-AI-Powered-Entrepreneurship.json",
+      "pass_percentage": 80,
+      "preview": true
+    },
+    {
+      "id": "07.02",
+      "title": "Business Ideation & Opportunity Discovery",
+      "content": "lessons/02/AIU-C07-L02-Business-Ideation-Opportunity-Discovery.md",
+      "assessment": "lessons/02/AIU-C07-L02-Business-Ideation-Opportunity-Discovery.json",
+      "pass_percentage": 80,
+      "preview": false
+    },
+    {
+      "id": "07.03",
+      "title": "Market Research & Competitive Intelligence",
+      "content": "lessons/03/AIU-C07-L03-Market-Research-Competitive-Intelligence.md",
+      "assessment": "lessons/03/AIU-C07-L03-Market-Research-Competitive-Intelligence.json",
+      "pass_percentage": 80,
+      "preview": false
+    },
+    {
+      "id": "07.04",
+      "title": "Business Models, Pricing & Monetization",
+      "content": "lessons/04/AIU-C07-L04-Business-Models-Pricing-Monetization.md",
+      "assessment": "lessons/04/AIU-C07-L04-Business-Models-Pricing-Monetization.json",
+      "pass_percentage": 80,
+      "preview": false
+    },
+    {
+      "id": "07.05",
+      "title": "Business Planning & Financial Forecasting",
+      "content": "lessons/05/AIU-C07-L05-Business-Planning-Financial-Forecasting.md",
+      "assessment": "lessons/05/AIU-C07-L05-Business-Planning-Financial-Forecasting.json",
+      "pass_percentage": 80,
+      "preview": false
+    },
+    {
+      "id": "07.06",
+      "title": "Branding, Marketing & Customer Acquisition",
+      "content": "lessons/06/AIU-C07-L06-Branding-Marketing-Customer-Acquisition.md",
+      "assessment": "lessons/06/AIU-C07-L06-Branding-Marketing-Customer-Acquisition.json",
+      "pass_percentage": 80,
+      "preview": false
+    },
+    {
+      "id": "07.07",
+      "title": "Sales, Proposals & Client Management",
+      "content": "lessons/07/AIU-C07-L07-Sales-Proposals-Client-Management.md",
+      "assessment": "lessons/07/AIU-C07-L07-Sales-Proposals-Client-Management.json",
+      "pass_percentage": 80,
+      "preview": false
+    },
+    {
+      "id": "07.08",
+      "title": "Business Operations & AI Automation",
+      "content": "lessons/08/AIU-C07-L08-Business-Operations-AI-Automation.md",
+      "assessment": "lessons/08/AIU-C07-L08-Business-Operations-AI-Automation.json",
+      "pass_percentage": 80,
+      "preview": false
+    },
+    {
+      "id": "07.09",
+      "title": "Funding, Investment & Business Growth",
+      "content": "lessons/09/AIU-C07-L09-Funding-Investment-Business-Growth.md",
+      "assessment": "lessons/09/AIU-C07-L09-Funding-Investment-Business-Growth.json",
+      "pass_percentage": 80,
+      "preview": false
+    },
+    {
+      "id": "07.10",
+      "title": "Building & Launching Your AI-Powered Business",
+      "content": "lessons/10/AIU-C07-L10-Building-Launching-AI-Business.md",
+      "assessment": "lessons/10/AIU-C07-L10-Building-Launching-AI-Business.json",
+      "pass_percentage": 80,
+      "preview": false
+    }
+  ],
+  "final_exam": "supplementary/Final-exam.json",
+  "capstone": {
+    "pass_percentage": 80,
+    "manual_review": true,
+    "integrity_gate": true
+  },
+  "credential_pathway": "AI Unlocked Creator",
+  "credential_policy": "supplementary/Creator-policy.json"
+}

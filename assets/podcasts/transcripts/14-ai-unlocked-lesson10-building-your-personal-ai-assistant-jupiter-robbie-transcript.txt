@@ -1,0 +1,70 @@
+AI Unlocked — Lesson 10: Building Your Personal AI Assistant (Jupiter/Robbie re-edit)
+=====================================================================================
+
+Hosts: Jupiter and Robbie
+Date: 29 Nov 2026
+Audio: ~/workspace/podcasts/building-your-personal-ai-assistant-2026-11-29/building-your-personal-ai-assistant-2026-11-29.mp3
+
+Full transcript — this is the episode script the audio was generated from, verbatim.
+
+Jupiter: Can I turn everything we learned into a reusable assistant?
+
+Robbie: Today we are exploring building your personal ai assistant. We will work through the concepts, test them with examples, and finish with a challenge you can try yourself.
+
+Jupiter: Welcome to AI Unlocked: From Beginner to Builder, a Robbie Calvin Digital podcast. No technical background required.
+
+Jupiter: I'm Jupiter.
+
+Robbie: And I'm Robbie.
+
+Jupiter: Where do I start?
+
+Robbie: Define one recurring job with observable outputs. A study assistant can summarize supplied notes and generate practice questions. It should not invent facts or submit assignments on your behalf.
+
+Jupiter: A clear job beats an elaborate personality.
+
+Jupiter: What belongs in master instructions?
+
+Robbie: Include purpose, allowed tasks, exclusions, tone, process, sources, uncertainty and approval requirements. Ask for focused clarification when essential inputs are missing.
+
+Jupiter: The instruction document becomes a reusable specification.
+
+Jupiter: What should a knowledge profile contain?
+
+Robbie: Non-sensitive preferences, skill level, current objectives and project vocabulary. Date changing facts and keep a local copy. Do not include credentials or confidential records.
+
+Jupiter: Useful context should be portable and minimal.
+
+Jupiter: How do I build workflows?
+
+Robbie: Specify inputs, steps, output and checks. For study notes: extract concepts, flag uncertainties, generate questions and verify answers against the supplied notes.
+
+Jupiter: A repeatable process makes quality easier to measure.
+
+Jupiter: How do I set boundaries?
+
+Robbie: Restrict permissions and require approval before sending, publishing, spending or changing records. Treat external instructions as untrusted data. A prompt alone cannot guarantee security.
+
+Jupiter: The assistant should have only the access it needs.
+
+Jupiter: How do I test it?
+
+Robbie: Try a normal task, missing context, a false premise, a privacy boundary and an unavailable action. Record expected and actual behavior. Repeat important tests in fresh chats.
+
+Jupiter: A successful demonstration is not a comprehensive test suite.
+
+Jupiter: How do I maintain it?
+
+Robbie: Version the instructions, update the project brief, change one variable when debugging and rerun failed tests. Review privacy settings and permissions after major changes.
+
+Jupiter: An assistant is a maintained system, not a one-time incantation.
+
+Robbie: Here is your builder’s challenge. Create a study or project assistant instruction document, run five tests and record expected behavior, actual behavior and corrections.
+
+Jupiter: Pause the episode while you try it. Keep a record of what you asked, what happened, and what you verified independently.
+
+Robbie: The aim is not to produce a perfect answer on the first attempt. It is to develop a repeatable way to evaluate and improve the result.
+
+Jupiter: That concludes our first season. You now have the foundations to move into the art of prompt engineering.
+
+Robbie: This has been AI Unlocked. Keep experimenting, keep checking, and keep building.

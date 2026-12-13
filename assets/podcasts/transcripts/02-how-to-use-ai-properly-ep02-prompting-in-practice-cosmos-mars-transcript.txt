@@ -1,0 +1,284 @@
+How to Use AI Properly — Episode 2: Prompting in Practice (Cosmos remake)
+=========================================================================
+
+Hosts: Cosmos and Mars
+Date: 6 Dec 2026
+Audio: ~/workspace/podcasts/prompting-in-practice-cosmos-and-mars-version-2026-12-06/prompting-in-practice-cosmos-and-mars-version-2026-12-06.mp3
+
+Full transcript — this is the episode script the audio was generated from, verbatim.
+
+Cosmos: Welcome back to How to Use AI Properly. I am Cosmos, and with me as always is Mars.
+
+Mars: And today we are getting practical. Last time we talked about the big idea, that AI is a first draft partner, not an oracle, and that you should verify before you trust it. Today we are going to build on that, and talk about the actual words you type.
+
+Cosmos: Exactly. This episode is about prompting in practice. Not magic phrases, not secret tricks. Just how to give an AI clear context, a role, an audience, a purpose and a format, how to ground it in your own material, and how to iterate on a draft instead of throwing it away and starting over.
+
+Mars: And everything we show you today is something you can copy. We will give you real prompts, word for word, that you can paste into your own AI chat and try tonight.
+
+Cosmos: Let us start with why most prompts fail. Most people type something like this. Write me an email to my landlord. That is the whole prompt. And then they are disappointed when the email sounds wrong.
+
+Mars: Because the AI has no idea what is going on. It does not know who you are, what the problem is, what tone you want, or what you actually need the landlord to do.
+
+Cosmos: Right. A good prompt is really just a good brief. Think of it the way you would brief a helpful colleague. You would not walk up to a colleague and say, write me an email, and walk away. You would tell them the situation, who it is for, what you need, and how you want it to sound.
+
+Mars: So what does a good brief actually contain?
+
+Cosmos: Five parts. Context, role, audience, purpose, and format. You do not always need all five, but when an answer comes back wrong, it is almost always because one of them is missing. Let us take them one at a time, with a real example we will build up through the episode.
+
+Mars: What is the example?
+
+Cosmos: An email to a landlord about a broken heater. It is November, it is cold, and the heater in your apartment stopped working three days ago. That is the kind of everyday task where a good prompt saves you real time and real frustration.
+
+Mars: Okay, so part one is context. What does that mean here?
+
+Cosmos: Context is the background the AI needs to do the job properly. Who you are, what happened, and what matters. For our email, the context is this. I rent a one bedroom apartment. My heater stopped working on Wednesday. It is now Saturday. I have already reported it once by phone, and nothing has happened. The temperature inside is dropping, and I have a small child at home.
+
+Mars: That is a lot more useful than, write me an email to my landlord. The AI now knows the urgency, the history, and the stakes.
+
+Cosmos: And notice what I did not include. I did not paste my whole lease, or my entire message history with the landlord. Current guidance from the model makers is clear on this. Paste what matters, not everything. The model's attention is limited, and burying the important facts under a pile of irrelevant detail makes the answer worse, not better.
+
+Mars: So context is about choosing the right facts, not all the facts.
+
+Cosmos: Exactly. Ask yourself, if a smart colleague had to write this, what would they need to know? Give them that, and nothing else.
+
+Mars: Part two is role. What does that do?
+
+Cosmos: A role sets the perspective and the standards the AI should work to. For our email, you might say, write this as a calm, polite tenant who wants the problem fixed quickly, not as an angry complaint. That one line changes the whole tone of the draft.
+
+Mars: I have seen people write things like, act as a world class expert with twenty years of experience. Does that help?
+
+Cosmos: Honestly, not much. Two recent studies, one from Wharton in twenty twenty five and another from Zheng and colleagues in twenty twenty four, found no reliable accuracy gain from telling the model it is a world class expert. A role is useful for setting tone and perspective, not for making the answer more accurate. So use a role to say how it should sound, or whose point of view to take, and do not expect it to turn the AI into a real professional.
+
+Mars: That is a useful correction, because that expert trick is everywhere online.
+
+Cosmos: It is, and it is one of the myths worth dropping. The same goes for begging the model, or threatening it, or telling it it will be rewarded. None of that makes the output better. Clear instructions do.
+
+Mars: Part three is audience. Who is reading this?
+
+Cosmos: In our example, the audience is your landlord, or more precisely, the property manager who reads dozens of emails a day and needs to act fast. So the email should be short, clear about what is broken, clear about what you need, and easy to forward to a repair person. If the audience were different, say a friend you were asking for advice, the same facts would come out completely differently.
+
+Mars: And the audience shapes the language too. If I am writing for a landlord, I want plain, professional language. If I am writing a social media post for my small business, I want something warm and punchy.
+
+Cosmos: Exactly. And here is a trick. When you name the audience, also name what they already know and what they do not know. Your landlord knows your building. They do not know how cold your apartment is, or that you have a child at home. Naming that gap is what makes the prompt work.
+
+Mars: Part four is purpose. Why do you need this?
+
+Cosmos: Purpose is the reason behind the request, and it matters more than people think. If the purpose is to get a repair scheduled this week, the email should ask for a specific date. If the purpose is to create a written record because you may need it later, the email should include dates and facts, like when you first reported the problem. Same email, different purpose, different draft.
+
+Mars: So purpose is the outcome you actually want, not just the document.
+
+Cosmos: Yes. And stating the purpose helps the AI make judgment calls you did not spell out. If it knows you need a repair date, it will ask for one. If it knows you need a paper trail, it will include the timeline. Without the purpose, it guesses, and its guess is usually the most generic version of the thing.
+
+Mars: And part five is format. How should the answer look?
+
+Cosmos: Format is where you tell the AI the shape of the output. For our email, you might say, write a short email, no more than one hundred and fifty words, with a clear subject line, three short paragraphs, and a polite closing that asks for a reply by Monday. That is specific, and it is checkable. You can look at the result and immediately see whether it followed the format.
+
+Mars: Why does format matter so much? Can the AI not just figure out what an email looks like?
+
+Cosmos: It can, but its default is often not your default. Its default email might be four hundred words long, with a formal opening and three bullet points you did not ask for. If you care about length, structure, or tone, say so. The model makers agree on this one. Anthropic, Google and OpenAI all say the same thing in their current documentation. State the task, the format, and the constraints directly. Say what to do, not only what to avoid.
+
+Mars: Let us put all five parts together now, so listeners can hear the full prompt.
+
+Cosmos: Here it is, word for word. You can copy this and adapt it to your own situation. Write a short, polite email to my landlord about a broken heater. I rent a one bedroom apartment. The heater stopped working on Wednesday, three days ago. I reported it once by phone and nothing has happened. It is cold inside, and I have a small child at home. I need a repair scheduled as soon as possible, and I want a written record of when I first reported it. Write in a calm, professional tone. Keep it under one hundred and fifty words, with a clear subject line, three short paragraphs, and a closing that asks for a reply by Monday.
+
+Mars: That is a completely different prompt from, write me an email to my landlord. And the difference is not cleverness. It is just completeness.
+
+Cosmos: Right. And here is the test Anthropic suggests. Show your prompt to a colleague with no other context. If they would be confused about what you want, the model will be too. If a colleague could write a good email from your prompt alone, the model probably can as well.
+
+Mars: That is a great test, because it turns prompting into something familiar. You are not learning a secret language. You are learning to brief someone clearly.
+
+Cosmos: Which brings us to the second big idea in this episode, grounding. The pilot touched on this, so let us go deeper, because it is the single most powerful habit you can build.
+
+Mars: Grounding means giving the AI your own source material and asking it to work only from that, right?
+
+Cosmos: Yes. Instead of asking the AI to write from its general knowledge, you paste in the actual material, your notes, your price list, your meeting notes, the product description, and you say, use only this. That one instruction cuts down invented details dramatically.
+
+Mars: Can you show us what that looks like in practice?
+
+Cosmos: Sure. Imagine you run a small business, and you want a product description for a ceramic mug you sell. A weak prompt would be, write a product description for a ceramic cat mug. The AI will invent things. It will say the mug is dishwasher safe, or microwave safe, or holds a certain amount, and it has no idea whether any of that is true.
+
+Mars: Because it is filling in the blanks with its best guess.
+
+Cosmos: Exactly. Now here is the grounded version. Draft a one hundred and twenty word product description for a ceramic cat mug, using only these specifications. Three hundred and fifty millilitres, white ceramic, printed black cat design. Write for people buying a small birthday gift. Use a warm, playful tone. Include the capacity. Do not invent dishwasher or microwave compatibility, because those details have not been supplied.
+
+Mars: I love that last line. Do not invent what I did not give you.
+
+Cosmos: It is the most important line in the prompt. You are drawing a boundary around the facts. The AI can be creative with the words, but it may not invent the facts. And that boundary is what makes the result trustworthy enough to actually publish.
+
+Mars: What if you have a lot of source material, like a long document? Do you paste the whole thing?
+
+Cosmos: Paste the part that matters for this task, and tell the AI what it is. For example, here are the meeting notes from Tuesday. Summarize the action items only, with the owner and the due date for each. Or, here is the product page for our three best selling items. Write a short comparison using only the features listed here. Naming the material and limiting the job is what makes grounding work.
+
+Mars: And what about asking the AI to quote its sources? I have heard that helps.
+
+Cosmos: It does. If you ask the AI to quote the exact lines it used, or to say which part of your material each claim comes from, you can check its work in seconds. That is the verification habit from the pilot episode, applied inside the prompt itself.
+
+Mars: So grounding and verification work together. You ground it in your material, and then you ask it to show its work.
+
+Cosmos: Exactly. Now let us talk about the third ingredient, examples. Sometimes describing what you want is hard, but showing it is easy.
+
+Mars: Like, if I want captions for photos, and I know the style I like, but I cannot describe it?
+
+Cosmos: Perfect example. Say you want short, funny captions for photos of cats. You could spend a paragraph describing the tone. Or you could give one example. Photo, a cat sitting inside an empty suitcase. Caption, management has cancelled your holiday. Then you say, write three captions in the same style for a cat asleep on a keyboard, a cat staring at a closed door, and a cat in a cardboard box. Avoid repeating the holiday joke.
+
+Mars: That is so much more efficient. The example does the work of a whole paragraph of description.
+
+Cosmos: And the research backs it up. Anthropic and Google both recommend three to five relevant, varied examples, kept in an identical format. The examples teach the model the pattern far more reliably than a description does. If you want a table with three columns, show it a table with three columns. If you want headlines that are engaging but not clickbait, show it one good headline and one bad one, and say, capture the news value without the clickbait.
+
+Mars: So the rule is, show, do not just tell.
+
+Cosmos: When you can, yes. And a useful tip, use examples that are close to your real task, not random ones. If you want captions for your own photos, use your own photos as the examples. The closer the example is to the job, the better the result.
+
+Mars: Okay, we have covered context, role, audience, purpose, format, grounding, and examples. That is a lot to remember. Is there a simple checklist?
+
+Cosmos: There is. Before you send a prompt that matters, run through six questions. What is the role? What is the task? What is the context? What are the constraints? What is the format? And do I have an example? You do not need all six every time. A quick question does not need a checklist. But when the output matters, and it comes back wrong, the fix is almost always one of those six.
+
+Mars: And that brings us to the second half of the episode, which is what to do when the first draft is not right. Because even with a great prompt, the first answer is rarely the last.
+
+Cosmos: This is the part most people get wrong. They read the first draft, they do not like it, and they either accept it anyway, or they delete everything and start over with a brand new chat. Both are mistakes.
+
+Mars: Why is starting over a mistake?
+
+Cosmos: Because a new chat starts from zero. Everything you already explained is gone. The context, the corrections, the draft itself, all of it. The model has to guess all over again. Staying in the same conversation keeps all of that in the room. Your follow up can be short, because the model still remembers the task.
+
+Mars: So the first answer is a draft, not a verdict.
+
+Cosmos: Exactly. Treat it like a draft from a junior colleague. You would not fire the colleague because the first draft was too long. You would say, good start, now make it shorter. That is the mindset shift. It is a conversation, not a vending machine. You put in a prompt, you get a draft, you react, you steer.
+
+Mars: What does good steering sound like?
+
+Cosmos: Specific and small. Name what to keep, and name what to change. Here is a template you can copy. This is close. Keep the headline and the structure exactly as they are. Change only the second paragraph. Make it about half as long, use a warmer tone, and add one concrete example. That is a follow up that works, because it tells the model precisely what to do, and precisely what not to touch.
+
+Mars: And the weak version would be, nope, try again.
+
+Cosmos: Right. Try again tells the model nothing. It has no idea what was wrong, so it just rolls the dice again, and you will probably get something equally wrong in a different way.
+
+Mars: Can you walk us through a full worked example, so listeners can hear the whole conversation?
+
+Cosmos: Let us go back to the landlord email. Suppose the first draft comes back, and it is good, but it is too formal, and it is too long. Maybe it is three hundred words, and it sounds like a legal letter. Here is turn two. This is close. Keep the facts and the timeline exactly as they are. Make it about half as long, and use a warmer, more conversational tone. Keep the request for a reply by Monday.
+
+Mars: Short, specific, and it keeps what worked.
+
+Cosmos: Then suppose the shorter version is good, but you realise you forgot something. The heater is making a strange buzzing noise, and you want that in the email because it might help the repair person. Turn three is one sentence. Add a line saying the heater makes a buzzing noise when it tries to start.
+
+Mars: You did not re-explain the whole situation. The model still has it.
+
+Cosmos: Exactly. That is the power of staying in one conversation. Each follow up is just the change you want. And after three or four turns, you have gone from a blank page to an email you would actually send. Total time, maybe four minutes.
+
+Mars: What about asking for options? Sometimes I do not know which version I like until I see them side by side.
+
+Cosmos: That is a great technique. Say, give me three versions of the opening paragraph, one formal, one friendly, and one very short. Then I will pick one. Comparing versions is much easier than describing the perfect version in advance, and the draft teaches you what you actually want.
+
+Mars: There is a phrase I liked from the research. Iteration lets the draft teach you what you actually want. The output becomes a thinking tool, not just a deliverable.
+
+Cosmos: That is exactly right. Often you do not know what you want until you see what you do not want. The first draft shows you, and then you steer.
+
+Mars: Now, when should you start fresh? Because sometimes iterating just is not working.
+
+Cosmos: There are three situations where a fresh chat is the right move. First, when the topic changes completely. If you were writing a landlord email and now you want a birthday message for your sister, start fresh. Second, when the thread is tangled, and the model keeps repeating an old mistake no matter how many times you correct it. Sometimes the conversation has gone down a wrong path, and it is faster to start clean. Third, when you realise the direction was wrong from the start, and you need a fundamentally different approach.
+
+Mars: So the rule is, keep iterating when you are refining the same piece, and start fresh when the job itself has changed, or the thread is stuck.
+
+Cosmos: Yes. And here is a diagnostic that helps you decide what to fix, before you even write the follow up. When a draft is wrong, sort the problem into one of three buckets. Wrong direction, wrong content, or wrong shape. Check them in that order.
+
+Mars: Explain the buckets.
+
+Cosmos: Wrong direction means the AI did a different job than the one you meant. You wanted an outline, and it wrote a finished essay. You wanted a short social post, and it wrote a press release. No amount of polishing will save a wrong direction. Fix it by naming the verb and the deliverable. Write, list, revise, shortlist, those are verbs. A social post, three headline options, an outline, those are deliverables. Say, write a short recruitment post for a social feed, I want the post copy itself. Direction becomes unambiguous.
+
+Mars: Wrong content?
+
+Cosmos: Wrong content means it is missing something it needed to know. The background, an assumption, a constraint. The AI had no idea what the event was about, what time it started, or where it was held, so it filled the gap with filler. Fix it by adding context. Background, what led up to this. Assumptions, what the reader already knows. Constraints, what must be included, and what must not be mentioned. Once those are in place, the AI finally has as much information as you do.
+
+Mars: And wrong shape?
+
+Cosmos: Wrong shape is the easiest to fix. The direction is right, the content is right, but the length, the tone, or the format is off. Just spell out your requirements directly. How long, who is reading it, and what format. Under one hundred words. For a busy landlord. As a short email with a subject line.
+
+Mars: And the order matters. Check direction first, then content, then shape.
+
+Cosmos: Yes, because if you misclassify the problem, the fix will not land. If the direction is wrong and you only fix the tone, you will get a beautifully toned version of the wrong thing. Sort first, then fix.
+
+Mars: Let us do a quick live test of the whole system. A listener writes in, and I will play the listener. Here is my prompt. Write a job description for a marketing coordinator at a small coffee roasting company. We sell online and to local cafes.
+
+Cosmos: Okay, that is a decent start, but it is missing a few things. What would you add?
+
+Mars: Hmm. I would add the audience, the purpose, and the format. Let me try again. Write a job description for a marketing coordinator at a small coffee roasting company. We sell online and to local cafes. The role is full time, hybrid, two days a week in our roastery in Portland, the rest remote. We need someone who can run our social media and our email newsletter. Write it for job seekers who love coffee but may not have agency experience. Keep it under two hundred and fifty words, friendly tone, with a short intro, five responsibilities, and three requirements.
+
+Cosmos: That is a much stronger prompt. You added the working arrangement, the actual duties, the audience, the length, and the structure. The model now has something real to work with.
+
+Mars: And then I iterate. If it comes back too long, I say, make it shorter, cut it to about one hundred and fifty words and remove the buzzwords. If it sounds too junior, I say, make it more senior, this person will own the marketing strategy, not just execute campaigns.
+
+Cosmos: And notice, each of those follow ups is one sentence, and each one changes one thing. One change per turn means you can clearly see what each adjustment did. If a change makes things worse, you can say, go back to the previous version, but keep the shorter intro.
+
+Mars: That is the whole method in one example. Good prompt, then small, specific follow ups.
+
+Cosmos: Before we wrap up, let us talk about two common traps. The first is the regenerate button. Almost every AI chat has a button that produces the same response again, with no new input from you.
+
+Mars: Is that useful?
+
+Cosmos: Rarely. Regenerate just rolls the dice again on the same prompt. If the prompt was vague, the new answer will be vague in a different way. It is almost always better to change the prompt, even slightly, than to regenerate the same one. Give the model new information, or a new instruction, and then let it try again.
+
+Mars: And the second trap?
+
+Cosmos: Iterating forever. If you have gone four or five rounds and the draft is still not landing, stop and diagnose. Go back to the three buckets. Is the direction wrong? Is content missing? Or is it just the shape? Grinding through a sixth revision without diagnosing the problem is usually a sign that you skipped the sorting step.
+
+Mars: Before we move on, I want to ask about something listeners run into a lot. The five parts work well for writing, but what about other jobs, like summarizing something long, or brainstorming ideas? Do you prompt differently?
+
+Cosmos: Yes, and this is worth a few minutes, because the brief changes with the job. The five parts stay the same, but which ones matter most shifts. Let us take three common jobs, summarizing, brainstorming, and editing, and show how the prompt changes for each.
+
+Mars: Start with summarizing. I get long articles and long meeting notes, and I want the key points.
+
+Cosmos: For summarizing, the two parts that matter most are purpose and format. Why do you need the summary, and what shape should it take? Because a summary for yourself is different from a summary for your boss. Here is a copyable example. Summarize these meeting notes for my manager, who missed the meeting and needs to decide whether to approve the budget. Give me five bullet points, each one sentence long, covering decisions made, open questions, and next steps with owners and dates. Leave out background discussion.
+
+Mars: That is specific. It names the audience, the decision the summary has to support, and exactly what to include and leave out.
+
+Cosmos: And it names the format, five bullets, one sentence each. Without that, the model will give you a generic paragraph that tries to cover everything, and you will have to read the whole thing to find the decisions. The purpose does the filtering for you. If the model knows the summary exists so a manager can approve a budget, it will lead with the money and the decisions, not the small talk.
+
+Mars: What about brainstorming? That feels like the opposite job. You want lots of ideas, not a tight summary.
+
+Cosmos: It is the opposite, and the prompt should say so. For brainstorming, the parts that matter most are constraints and format, because without them you get ten generic ideas. Here is an example. I run a small bakery, and I want ideas for a weekend promotion in December. Give me ten ideas. Each one should cost less than fifty dollars to run, work for a shop with no seating, and appeal to people buying gifts. For each idea, give me a one line description and one sentence on why it might work. Do not suggest discounts, because our margins are already tight.
+
+Mars: I notice you told it what not to do, no discounts. And you gave it a budget, a setting, and an audience.
+
+Cosmos: Exactly. Constraints are what make brainstorming useful. Without a budget and without the no discounts rule, you get the same ten ideas every bakery gets. With them, the model has to actually think inside your situation. And the format, one line plus one sentence, keeps the list scannable, so you can pick the three you like and ask for more detail on those.
+
+Mars: So for brainstorming, you ask for quantity first, then you narrow down.
+
+Cosmos: Yes. First turn, give me ten ideas. Second turn, I like numbers two, five and seven. Expand those into a short plan for each, with cost, timing and what I need to prepare. That is the same iterate habit, applied to ideas instead of a draft.
+
+Mars: And editing? That is the third job. I have a draft I wrote myself, and I want the AI to improve it.
+
+Cosmos: Editing is where grounding matters most, because your draft is the source material. The prompt should paste the draft and name the job precisely. Here is an example. Here is a draft of a cover letter I wrote. Keep my voice and my facts exactly as they are. Fix the grammar and tighten any sentence longer than twenty five words. Do not add new claims about my experience. List the changes you made at the end, so I can check them.
+
+Mars: That last part is clever. List the changes, so I can check them. You are asking the model to show its work again.
+
+Cosmos: And the line, do not add new claims about my experience, is the grounding boundary. Without it, an editing pass can quietly turn into a rewriting pass, and suddenly your cover letter says you managed a team of twelve when you managed a team of three. Editing prompts need that boundary more than any other kind, because the model loves to improve things by inventing them.
+
+Mars: So the method is the same, but the emphasis changes. Summarizing leans on purpose and format. Brainstorming leans on constraints and format. Editing leans on grounding and a clear boundary.
+
+Cosmos: That is a perfect summary. And here is one more habit that ties all three together. When a prompt works well, save it. Keep a small file, or a note on your phone, with the prompts that gave you good results. Next time you need a landlord email, or a meeting summary, or a product description, you are not starting from scratch. You are starting from a prompt that already works, and you just swap in the new facts.
+
+Mars: Like a template. And you can share it with a colleague, too.
+
+Cosmos: Exactly. A good prompt is reusable. The landlord email template, the meeting summary template, the product description template. Over time you build a small library of briefs that work, and prompting stops feeling like a skill you have to summon from nothing, and starts feeling like something you already have.
+
+Mars: That is a good place to land. Let us recap what we covered today.
+
+Cosmos: First, a good prompt is a good brief. Context, role, audience, purpose, and format. When an answer comes back wrong, one of those five is usually missing. Use the colleague test. If a colleague could not write a good version from your prompt alone, the model probably cannot either.
+
+Mars: Second, ground the model in your own material. Paste the facts, and tell it to use only those facts. Do not invent what you did not supply. And ask it to show its work, so you can check it.
+
+Cosmos: Third, show examples when you can. Three to five examples, in an identical format, teach the model the pattern better than a paragraph of description.
+
+Mars: Fourth, treat the first answer as a draft. Stay in the same conversation, name what to keep and what to change, and make one change per turn. Start fresh only when the job changes, or the thread is tangled.
+
+Cosmos: And fifth, when a draft is wrong, sort the problem first. Wrong direction, wrong content, or wrong shape, in that order. Then fix the bucket you found.
+
+Mars: And your homework this week is simple. Pick one real task, an email, a message, a post, anything you actually need to write. Write the prompt using the five parts, paste in your own source material, and then iterate on the draft three times, with one specific change per turn. See how close you get.
+
+Cosmos: And if you want a template to start from, here is one you can copy. Write, and then say what you want made. For, and then say who it is for. Using only this material, and then paste your material. In a, and then say the tone. Keep it under, and then say the length. With, and then say the format. That is the whole method in one sentence.
+
+Mars: Next time on How to Use AI Properly, we will look at what happens when AI gets things wrong, and how to catch the mistakes before they catch you.
+
+Cosmos: Until then, remember, the model is already smart. Your job is not to make it smart. Your job is to remove the ambiguity about what success means. Give it a clear brief, ground it in your material, and steer the draft. Thanks for listening.
+
+Mars: Thanks for listening. We will see you next time.

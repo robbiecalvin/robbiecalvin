@@ -1,0 +1,70 @@
+AI Unlocked — Lesson 9: Thinking with AI (Jupiter/Robbie re-edit)
+=================================================================
+
+Hosts: Jupiter and Robbie
+Date: 29 Nov 2026
+Audio: ~/workspace/podcasts/thinking-with-ai-2026-11-29/thinking-with-ai-2026-11-29.mp3
+
+Full transcript — this is the episode script the audio was generated from, verbatim.
+
+Jupiter: How do I use AI without outsourcing my ability to think?
+
+Robbie: Today we are exploring thinking with ai. We will work through the concepts, test them with examples, and finish with a challenge you can try yourself.
+
+Jupiter: Welcome to AI Unlocked: From Beginner to Builder, a Robbie Calvin Digital podcast. No technical background required.
+
+Jupiter: I'm Jupiter.
+
+Robbie: And I'm Robbie.
+
+Jupiter: What is cognitive enhancement?
+
+Robbie: Using AI to extend investigation and learning while retaining understanding. Attempt a problem first, then compare the assistant’s approach and explain the result in your own words.
+
+Jupiter: Getting an answer and learning a method are different achievements.
+
+Jupiter: What biases should I watch for?
+
+Robbie: Confirmation bias favors supporting evidence, anchoring overweights the first estimate, and sunk-cost thinking favors continuing because of past spending. AI can reinforce the framing you supply.
+
+Jupiter: My first idea is not entitled to special treatment.
+
+Jupiter: How do I challenge assumptions?
+
+Robbie: List claims that must be true for a plan to succeed. Rank them by impact and propose low-cost tests. For a subscription business, willingness to pay matters more than a beautiful logo.
+
+Jupiter: Test the assumption that could kill the plan first.
+
+Jupiter: How do I ask for disagreement?
+
+Robbie: Request the strongest reasonable objection, supporting evidence and a possible improvement. Then request the strongest supporting case. Do not invent evidence or confuse contrarianism with rigor.
+
+Jupiter: A useful critic improves the decision.
+
+Jupiter: What is first-principles thinking?
+
+Robbie: Break a problem into essential requirements. A booking system needs availability, reservations and confirmation; it may not need a custom app. Compare alternatives against the same criteria.
+
+Jupiter: Sometimes the cleverest solution is the smallest one.
+
+Jupiter: How do scenarios help?
+
+Robbie: A workshop with two hundred dollars fixed cost and twenty dollars contribution per attendee breaks even at ten attendees. Five attendees lose one hundred dollars; twenty earn two hundred before other costs. These are scenarios, not demand predictions.
+
+Jupiter: Arithmetic can clarify risk without predicting the future.
+
+Jupiter: How do I make the final decision?
+
+Robbie: Separate facts, estimates and unknowns. Record alternatives, evidence, uncertainties, your choice and a review date. Use AI-free practice for skills you want to retain.
+
+Jupiter: The final judgment stays with me.
+
+Robbie: Here is your builder’s challenge. Write your own proposal for a fictional workshop, request a strong objection, compare alternatives and record what evidence would change your decision.
+
+Jupiter: Pause the episode while you try it. Keep a record of what you asked, what happened, and what you verified independently.
+
+Robbie: The aim is not to produce a perfect answer on the first attempt. It is to develop a repeatable way to evaluate and improve the result.
+
+Jupiter: Next time, we will explore Building Your Personal AI Assistant.
+
+Robbie: This has been AI Unlocked. Keep experimenting, keep checking, and keep building.

@@ -1,0 +1,96 @@
+{
+  "id": "C06",
+  "title": "Building Websites & Apps with AI",
+  "currency": "CAD",
+  "price_cents": 3900,
+  "publication_status": "draft",
+  "lessons": [
+    {
+      "id": "06.01",
+      "title": "Introduction to AI-Assisted Software Development",
+      "content": "lessons/01/AIU-C06-L01-Introduction-to-AI-Assisted-Software-Development.md",
+      "assessment": "lessons/01/AIU-C06-L01-Introduction-to-AI-Assisted-Software-Development.json",
+      "pass_percentage": 80,
+      "preview": true
+    },
+    {
+      "id": "06.02",
+      "title": "Understanding HTML, CSS & JavaScript",
+      "content": "lessons/02/AIU-C06-L02-HTML-CSS-JavaScript.md",
+      "assessment": "lessons/02/AIU-C06-L02-HTML-CSS-JavaScript.json",
+      "pass_percentage": 80,
+      "preview": false
+    },
+    {
+      "id": "06.03",
+      "title": "Building Professional Websites with AI",
+      "content": "lessons/03/AIU-C06-L03-Professional-Websites.md",
+      "assessment": "lessons/03/AIU-C06-L03-Professional-Websites.json",
+      "pass_percentage": 80,
+      "preview": false
+    },
+    {
+      "id": "06.04",
+      "title": "UI/UX Design & Responsive Interfaces",
+      "content": "lessons/04/AIU-C06-L04-UI-UX-Responsive-Interfaces.md",
+      "assessment": "lessons/04/AIU-C06-L04-UI-UX-Responsive-Interfaces.json",
+      "pass_percentage": 80,
+      "preview": false
+    },
+    {
+      "id": "06.05",
+      "title": "Building Interactive Web Applications",
+      "content": "lessons/05/AIU-C06-L05-Building-Interactive-Web-Applications.md",
+      "assessment": "lessons/05/AIU-C06-L05-Building-Interactive-Web-Applications.json",
+      "pass_percentage": 80,
+      "preview": false
+    },
+    {
+      "id": "06.06",
+      "title": "Databases, APIs & Backend Development",
+      "content": "lessons/06/AIU-C06-L06-Databases-APIs-Backend-Development.md",
+      "assessment": "lessons/06/AIU-C06-L06-Databases-APIs-Backend-Development.json",
+      "pass_percentage": 80,
+      "preview": false
+    },
+    {
+      "id": "06.07",
+      "title": "AI Coding Agents & Development Workflows",
+      "content": "lessons/07/AIU-C06-L07-AI-Coding-Agents-Development-Workflows.md",
+      "assessment": "lessons/07/AIU-C06-L07-AI-Coding-Agents-Development-Workflows.json",
+      "pass_percentage": 80,
+      "preview": false
+    },
+    {
+      "id": "06.08",
+      "title": "GitHub, Version Control & Collaboration",
+      "content": "lessons/08/AIU-C06-L08-GitHub-Version-Control-Collaboration.md",
+      "assessment": "lessons/08/AIU-C06-L08-GitHub-Version-Control-Collaboration.json",
+      "pass_percentage": 80,
+      "preview": false
+    },
+    {
+      "id": "06.09",
+      "title": "Hosting, Deployment, Security & Testing",
+      "content": "lessons/09/AIU-C06-L09-Hosting-Deployment-Security-Testing.md",
+      "assessment": "lessons/09/AIU-C06-L09-Hosting-Deployment-Security-Testing.json",
+      "pass_percentage": 80,
+      "preview": false
+    },
+    {
+      "id": "06.10",
+      "title": "Building & Launching Your First Application",
+      "content": "lessons/10/AIU-C06-L10-Building-Launching-First-Application.md",
+      "assessment": "lessons/10/AIU-C06-L10-Building-Launching-First-Application.json",
+      "pass_percentage": 80,
+      "preview": false
+    }
+  ],
+  "final_exam": "supplementary/Final-exam.json",
+  "capstone": {
+    "pass_percentage": 80,
+    "manual_review": true,
+    "integrity_gate": true
+  },
+  "credential_pathway": "AI Unlocked Creator"
+}

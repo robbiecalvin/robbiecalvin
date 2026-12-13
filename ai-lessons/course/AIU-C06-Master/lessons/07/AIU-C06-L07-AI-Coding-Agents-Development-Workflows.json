@@ -1,0 +1,117 @@
+{
+  "course_id": "C06",
+  "lesson_id": "L07",
+  "pass_percentage": 80,
+  "questions": [
+    {
+      "question": "What distinguishes a coding agent?",
+      "options": [
+        "It guarantees correctness",
+        "It may execute tools and edit files",
+        "It replaces testing",
+        "It needs production credentials"
+      ],
+      "correct_index": 1,
+      "explanation": "Agents can act within granted permissions."
+    },
+    {
+      "question": "What should precede edits?",
+      "options": [
+        "Baseline inspection and tests",
+        "Deleting old tests",
+        "Deployment",
+        "Installing random packages"
+      ],
+      "correct_index": 0,
+      "explanation": "A baseline makes regressions identifiable."
+    },
+    {
+      "question": "What belongs in AGENTS.md?",
+      "options": [
+        "Passwords",
+        "Customer records",
+        "Private tokens",
+        "Project conventions and test commands"
+      ],
+      "correct_index": 3,
+      "explanation": "Persistent instructions document engineering rules, not secrets."
+    },
+    {
+      "question": "Which acceptance criterion is measurable?",
+      "options": [
+        "Make it amazing",
+        "Improve everything",
+        "Two 500-cent expenses total 1000 cents",
+        "Use modern code"
+      ],
+      "correct_index": 2,
+      "explanation": "A concrete expected result can be tested."
+    },
+    {
+      "question": "What permission model is preferable?",
+      "options": [
+        "Least privilege",
+        "Unlimited access",
+        "Production admin by default",
+        "No review"
+      ],
+      "correct_index": 0,
+      "explanation": "Limit access to the task requirements."
+    },
+    {
+      "question": "How should parallel agents avoid conflicting edits?",
+      "options": [
+        "Edit the same file simultaneously",
+        "Use separate branches or worktrees",
+        "Disable version control",
+        "Delete each other\u2019s changes"
+      ],
+      "correct_index": 1,
+      "explanation": "Isolated work reduces collisions."
+    },
+    {
+      "question": "What is useful review evidence?",
+      "options": [
+        "Agent confidence",
+        "A thumbs-up",
+        "File references and reproduction steps",
+        "Number of generated lines"
+      ],
+      "correct_index": 2,
+      "explanation": "Evidence allows independent verification."
+    },
+    {
+      "question": "What is the first step in test-driven development?",
+      "options": [
+        "Deploy",
+        "Refactor everything",
+        "Remove assertions",
+        "Write a failing feature test"
+      ],
+      "correct_index": 3,
+      "explanation": "The failing test defines the behavior before implementation."
+    },
+    {
+      "question": "What should happen when a test fails?",
+      "options": [
+        "Hide the result",
+        "Capture the error and investigate",
+        "Claim success",
+        "Delete the test"
+      ],
+      "correct_index": 1,
+      "explanation": "Reproduce and diagnose before patching."
+    },
+    {
+      "question": "What belongs in a handoff?",
+      "options": [
+        "Only a success message",
+        "Only screenshots",
+        "Actual test results and unresolved risks",
+        "Secret credentials"
+      ],
+      "correct_index": 2,
+      "explanation": "A handoff must distinguish verified work from outstanding issues."
+    }
+  ]
+}

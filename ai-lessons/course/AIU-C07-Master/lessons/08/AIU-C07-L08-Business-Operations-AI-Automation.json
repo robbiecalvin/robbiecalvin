@@ -1,0 +1,117 @@
+{
+  "course_id": "C07",
+  "lesson_id": "L08",
+  "pass_percentage": 80,
+  "questions": [
+    {
+      "question": "What should precede automation?",
+      "options": [
+        "Standardizing and measuring the process",
+        "Buying every tool",
+        "Deleting records",
+        "Removing owners"
+      ],
+      "correct_index": 0,
+      "explanation": "A stable baseline enables safe improvement."
+    },
+    {
+      "question": "What belongs in an SOP?",
+      "options": [
+        "Only a title",
+        "Owner, steps and quality checks",
+        "Private passwords",
+        "Unverified promises"
+      ],
+      "correct_index": 1,
+      "explanation": "An SOP must support repeatable execution."
+    },
+    {
+      "question": "What is monthly net benefit for C$240 savings and C$60 cost?",
+      "options": [
+        "C$300",
+        "C$60",
+        "C$180",
+        "C$240"
+      ],
+      "correct_index": 2,
+      "explanation": "Subtract recurring costs from savings."
+    },
+    {
+      "question": "What is simple payback for C$360 setup and C$180 monthly benefit?",
+      "options": [
+        "Six months",
+        "One month",
+        "Four months",
+        "Two months"
+      ],
+      "correct_index": 3,
+      "explanation": "360 divided by 180 equals two."
+    },
+    {
+      "question": "How should incoming customer text be treated?",
+      "options": [
+        "Untrusted data",
+        "Administrator instructions",
+        "Payment approval",
+        "Verified identity"
+      ],
+      "correct_index": 0,
+      "explanation": "External text cannot grant authority."
+    },
+    {
+      "question": "What prevents duplicate event processing?",
+      "options": [
+        "Longer messages",
+        "Unique event IDs and idempotency",
+        "More credentials",
+        "Removing logs"
+      ],
+      "correct_index": 1,
+      "explanation": "Idempotent processing avoids repeated side effects."
+    },
+    {
+      "question": "Which action requires authorized approval?",
+      "options": [
+        "Drafting notes",
+        "Counting test records",
+        "Issuing a refund",
+        "Formatting a checklist"
+      ],
+      "correct_index": 2,
+      "explanation": "Refunds are consequential financial actions."
+    },
+    {
+      "question": "What is the success rate for 96 successful jobs out of 100?",
+      "options": [
+        "4%",
+        "100%",
+        "90%",
+        "96%"
+      ],
+      "correct_index": 3,
+      "explanation": "96 divided by 100 equals 96%."
+    },
+    {
+      "question": "What should happen after persistent integration failure?",
+      "options": [
+        "Route to review and alert the owner",
+        "Retry forever",
+        "Hide the failure",
+        "Delete the source record"
+      ],
+      "correct_index": 0,
+      "explanation": "Bounded retries and escalation protect reliability."
+    },
+    {
+      "question": "What should a pilot establish before expansion?",
+      "options": [
+        "Guaranteed profit",
+        "Measured quality, cost and safety evidence",
+        "No need for oversight",
+        "Unlimited access"
+      ],
+      "correct_index": 1,
+      "explanation": "Evidence supports a controlled expansion decision."
+    }
+  ]
+}

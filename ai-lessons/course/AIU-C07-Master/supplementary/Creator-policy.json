@@ -1,0 +1,17 @@
+{
+  "credential_id": "AIU-CREATOR",
+  "required_courses": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06",
+    "C07"
+  ],
+  "require_verified_course_completion": true,
+  "manual_capstone_approval": true,
+  "accredited": false,
+  "issuance": "server-side idempotent",
+  "status": "draft"
+}

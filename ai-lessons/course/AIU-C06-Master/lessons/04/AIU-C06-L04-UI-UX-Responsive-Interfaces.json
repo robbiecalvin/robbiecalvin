@@ -1,0 +1,117 @@
+{
+  "course_id": "C06",
+  "lesson_id": "L04",
+  "pass_percentage": 80,
+  "questions": [
+    {
+      "question": "What distinguishes UX from UI?",
+      "options": [
+        "UX includes the whole task experience",
+        "UX is only typography",
+        "UI is the database",
+        "They are identical"
+      ],
+      "correct_index": 0,
+      "explanation": "UX concerns the full experience of accomplishing goals."
+    },
+    {
+      "question": "How should unverified persona details be treated?",
+      "options": [
+        "As confirmed facts",
+        "As labeled assumptions",
+        "As customer quotes",
+        "As private credentials"
+      ],
+      "correct_index": 1,
+      "explanation": "Research assumptions require validation."
+    },
+    {
+      "question": "What should a user journey include?",
+      "options": [
+        "Only colors",
+        "Only successful clicks",
+        "Decisions and recovery paths",
+        "Only the final screen"
+      ],
+      "correct_index": 2,
+      "explanation": "Real journeys include failure and recovery."
+    },
+    {
+      "question": "How should overdue status be conveyed?",
+      "options": [
+        "Red alone",
+        "Animation alone",
+        "Hidden metadata",
+        "Text plus visual styling"
+      ],
+      "correct_index": 3,
+      "explanation": "Meaning must not depend on color alone."
+    },
+    {
+      "question": "What is a design token?",
+      "options": [
+        "A reusable named design value",
+        "A password",
+        "A browser cookie",
+        "A database row"
+      ],
+      "correct_index": 0,
+      "explanation": "Tokens centralize design decisions."
+    },
+    {
+      "question": "When should a responsive breakpoint be added?",
+      "options": [
+        "Every 100 pixels",
+        "When content needs a layout change",
+        "Only on desktop",
+        "Never"
+      ],
+      "correct_index": 1,
+      "explanation": "Content needs determine useful breakpoints."
+    },
+    {
+      "question": "Which control should mark a task complete?",
+      "options": [
+        "An unlabeled image",
+        "A decorative span",
+        "A native button",
+        "A heading"
+      ],
+      "correct_index": 2,
+      "explanation": "Buttons provide native action semantics."
+    },
+    {
+      "question": "What should motion respect?",
+      "options": [
+        "Only brand colors",
+        "Only screen size",
+        "Only mouse position",
+        "Reduced-motion preferences"
+      ],
+      "correct_index": 3,
+      "explanation": "Motion preferences support inclusive interaction."
+    },
+    {
+      "question": "What is the normal text WCAG AA contrast threshold?",
+      "options": [
+        "4.5:1",
+        "1:1",
+        "2:1",
+        "No threshold"
+      ],
+      "correct_index": 0,
+      "explanation": "Normal text generally requires 4.5:1 contrast."
+    },
+    {
+      "question": "What makes usability testing useful?",
+      "options": [
+        "Telling users exactly where to click",
+        "Observing task completion and iterating",
+        "Counting decorative icons",
+        "Assuming AI approval is proof"
+      ],
+      "correct_index": 1,
+      "explanation": "Observed behavior identifies actionable defects."
+    }
+  ]
+}

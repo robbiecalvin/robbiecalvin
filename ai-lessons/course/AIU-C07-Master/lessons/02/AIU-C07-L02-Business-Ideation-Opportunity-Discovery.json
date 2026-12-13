@@ -1,0 +1,117 @@
+{
+  "course_id": "C07",
+  "lesson_id": "L02",
+  "pass_percentage": 80,
+  "questions": [
+    {
+      "question": "What is the best starting point for opportunity discovery?",
+      "options": [
+        "A recurring customer problem",
+        "A fashionable model",
+        "A logo",
+        "An expensive subscription"
+      ],
+      "correct_index": 0,
+      "explanation": "Recurring problems provide a basis for investigating value."
+    },
+    {
+      "question": "What should AI-generated market statistics be treated as?",
+      "options": [
+        "Verified facts",
+        "Unverified claims until checked",
+        "Customer interviews",
+        "Revenue"
+      ],
+      "correct_index": 1,
+      "explanation": "AI output is not independent evidence."
+    },
+    {
+      "question": "Which interview question is strongest?",
+      "options": [
+        "Do you love my idea?",
+        "Would AI be fun?",
+        "What happened last time?",
+        "Can you praise my prototype?"
+      ],
+      "correct_index": 2,
+      "explanation": "Past behavior is more informative than hypothetical approval."
+    },
+    {
+      "question": "Which is a meaningful alternative to a new product?",
+      "options": [
+        "Only direct competitors",
+        "Only AI products",
+        "Only paid software",
+        "The existing manual workaround"
+      ],
+      "correct_index": 3,
+      "explanation": "Doing nothing or using a workaround can be the real competitor."
+    },
+    {
+      "question": "Why start with a narrow niche?",
+      "options": [
+        "To make discovery and outreach more specific",
+        "To guarantee revenue",
+        "To avoid all competition",
+        "To eliminate testing"
+      ],
+      "correct_index": 0,
+      "explanation": "Specific segments make hypotheses easier to test."
+    },
+    {
+      "question": "A $120 audit costs $75 to deliver. What is contribution?",
+      "options": [
+        "$195",
+        "$45",
+        "$75",
+        "$120"
+      ],
+      "correct_index": 1,
+      "explanation": "Revenue minus variable cost is $45."
+    },
+    {
+      "question": "At $45 contribution and $180 fixed costs, how many sales break even?",
+      "options": [
+        "Two",
+        "Three",
+        "Four",
+        "Five"
+      ],
+      "correct_index": 2,
+      "explanation": "180 divided by 45 equals four."
+    },
+    {
+      "question": "What overrides a high opportunity score?",
+      "options": [
+        "A new logo",
+        "A competitor slogan",
+        "AI enthusiasm",
+        "An unresolved legal or safety blocker"
+      ],
+      "correct_index": 3,
+      "explanation": "A weighted score cannot justify unsafe or unlawful operations."
+    },
+    {
+      "question": "Which is stronger evidence of willingness to pay?",
+      "options": [
+        "A genuine paid pilot",
+        "An AI prediction",
+        "A social media like",
+        "A hypothetical compliment"
+      ],
+      "correct_index": 0,
+      "explanation": "Actual purchasing behavior is stronger than stated interest."
+    },
+    {
+      "question": "What follows a missed validation threshold?",
+      "options": [
+        "Declare success",
+        "Investigate, revise or stop",
+        "Invent evidence",
+        "Automatically double spending"
+      ],
+      "correct_index": 1,
+      "explanation": "Predefined thresholds guide disciplined decisions."
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Multirow Product Creator for WooCommerce | Robbie Calvin</title><meta name="description" content="Multirow Product Creator for WooCommerce — Add WooCommerce products in bulk using a table or JSON, and save reusable product templates."><link rel="canonical" href="https://robbiecalvin.com/plugins/multirow-product-creator/">
+<meta property="og:title" content="Multirow Product Creator for WooCommerce | Robbie Calvin"><meta property="og:description" content="Multirow Product Creator for WooCommerce — Add WooCommerce products in bulk using a table or JSON, and save reusable product templates."><meta property="og:type" content="website"><meta property="og:url" content="https://robbiecalvin.com/plugins/multirow-product-creator/"><meta property="og:image" content="https://robbiecalvin.com/plugins/multirow-product-creator/overview.jpg"><meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "Multirow Product Creator for WooCommerce", "url": "https://robbiecalvin.com/plugins/multirow-product-creator/", "description": "Add WooCommerce products in bulk using a table or JSON, and save reusable product templates.", "operatingSystem": "WordPress", "applicationCategory": "BusinessApplication", "softwareVersion": "1.0.4", "softwareRequirements": "WordPress 6.2+ \u00b7 PHP 7.4+ \u00b7 WooCommerce required", "license": "https://www.gnu.org/licenses/old-licenses/gpl-2.0.html", "downloadUrl": "https://robbiecalvin.com/assets/plugins/multirow-product-creator.zip", "screenshot": ["https://robbiecalvin.com/plugins/multirow-product-creator/overview.jpg", "https://robbiecalvin.com/plugins/multirow-product-creator/workflow.jpg"], "author": {"@type": "Person", "name": "Robbie Calvin", "url": "https://robbiecalvin.com/aboutme/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://robbiecalvin.com/"}, {"@type": "ListItem", "position": 2, "name": "Plugins", "item": "https://robbiecalvin.com/plugins/"}, {"@type": "ListItem", "position": 3, "name": "Multirow Product Creator for WooCommerce", "item": "https://robbiecalvin.com/plugins/multirow-product-creator/"}]}]}</script>
+<link rel="stylesheet" href="/assets/css/main.css"><link rel="stylesheet" href="/plugins/catalog.css?v=2"><script defer src="/plugins/catalog.js"></script></head><body data-palette="emerald-jade">
+
+<div id="rch-mount"></div>
+
+
+<main class="rcp-page">
+
+    
+<div class="rcp-container collection"><nav aria-label="Breadcrumb"><a href="/plugins/#plugin-catalogue">← All plugins</a> / Multirow Product Creator for WooCommerce</nav>
+<article class="rcp-featured-card" data-platform="WooCommerce">
+ <div class="rcp-featured-content"><span class="rcp-product-category">WooCommerce · Products</span>
+ <h1>Multirow Product Creator for WooCommerce</h1><h3 class="rcp-gradient">More products. Fewer clicks.</h3><p>Add WooCommerce products in bulk using a table or JSON, and save reusable product templates.</p>
+ <ul class="rcp-checklist"><li>Table and JSON entry</li><li>Reusable templates</li></ul>
+ <div class="rcp-actions"><a class="rcp-button rcp-primary" href="/plugins/multirow-product-creator/#plugin-demo">Try interactive demo →</a><a href="#details" class="rcp-button rcp-secondary">Plugin details</a><a class="rcp-button rcp-secondary" download href="/assets/plugins/multirow-product-creator.zip">Download ZIP ↓</a></div></div></article>    <!-- INTERACTIVE DEMO -->
+
+    <section class="rcp-section rcp-demo-section"
+             id="plugin-demo">
+
+        <div class="rcp-container">
+
+            <div class="rcp-section-heading ">
+
+                <span class="rcp-eyebrow">
+                    Experience it yourself
+                </span>
+
+                <h2>
+                    Don't just read about it.
+                    <span class="rcp-gradient">
+                        Try it.
+                    </span>
+                </h2>
+
+                <p>
+                    Add products, edit their details and experience
+                    the concept behind multirow product creation
+                    directly in your browser.
+                </p>
+
+            </div>
+
+            <div class="rcp-demo ">
+
+                <div class="rcp-demo-header">
+
+                    <div class="rcp-demo-brand">
+
+                        <div class="rcp-feature-icon">▦</div>
+
+                        <div>
+                            <h3>Multirow Product Creator</h3>
+                            <p>Interactive product workspace</p>
+                        </div>
+
+                    </div>
+
+                    <span class="rcp-demo-badge">
+                        <span class="rcp-status-dot"></span>
+                        Demo Mode
+                    </span>
+
+                </div>
+
+                <form id="rcp-demo-form">
+
+                    <div class="rcp-demo-table-wrap">
+
+                        <table class="rcp-demo-table">
+
+                            <thead>
+                                <tr>
+                                    <th>#</th>
+                                    <th>Product name</th>
+                                    <th>SKU</th>
+                                    <th>Price ($)</th>
+                                    <th>Category</th>
+                                    <th>Remove</th>
+                                </tr>
+                            </thead>
+
+                            <tbody id="rcp-product-rows"></tbody>
+
+                        </table>
+
+                    </div>
+
+                    <div class="rcp-demo-toolbar">
+
+                        <button type="button"
+                                id="rcp-add-row"
+                                class="rcp-button rcp-secondary">
+                            + Add Product Row
+                        </button>
+
+                        <button type="button"
+                                id="rcp-reset-demo"
+                                class="rcp-text-button">
+                            ↻ Reset Demo
+                        </button>
+
+                    </div>
+
+                    <div class="rcp-demo-stats">
+
+                        <div>
+                            <span>Product rows</span>
+                            <strong id="rcp-product-count">0</strong>
+                        </div>
+
+                        <div>
+                            <span>Completed rows</span>
+                            <strong id="rcp-valid-count">0</strong>
+                        </div>
+
+                        <div>
+                            <span>Combined prices</span>
+                            <strong id="rcp-total-price">$0.00</strong>
+                        </div>
+
+                    </div>
+
+                    <button type="submit"
+                            id="rcp-create-products"
+                            class="rcp-button rcp-primary rcp-full-width">
+
+                        Create Products
+
+                    </button>
+
+                    <div id="rcp-demo-result"
+                         class="rcp-demo-result"
+                         role="status"
+                         aria-live="polite"
+                         hidden>
+                    </div>
+
+                </form>
+
+                <p class="rcp-demo-disclaimer">
+                    This demonstration is a simulation.
+                    No actual WooCommerce products are created
+                    and no product information is transmitted.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+<section id="details" class="copy"><span class="rcp-eyebrow">Plugin details · v1.0.4</span><p>WordPress 6.2+ · PHP 7.4+ · WooCommerce required · GPL-2.0-only</p><h2>What does Multirow Product Creator for WooCommerce do?</h2>
+<p>Multirow Product Creator for WooCommerce helps store managers create multiple WooCommerce products from one admin screen. Enter product details in a table or paste JSON. Save reusable product rows as templates and review import results by row.</p>
+<figure id="screenshots"><a href="/plugins/multirow-product-creator/overview.jpg"><img loading="lazy" src="/plugins/multirow-product-creator/overview.jpg" alt="Multirow Product Creator for WooCommerce — Bulk product entry"></a><figcaption>Bulk product entry ↗</figcaption></figure>
+<h3>Related plugins</h3><p>Generate options for variable products with <a href="/plugins/multirow-variations-for-woocommerce/">Multirow Variations for WooCommerce</a> and update pricing in <a href="/plugins/multirow-product-editor-for-woocommerce/">Multirow Product Editor for WooCommerce</a>.</p><h2>How do I install Multirow Product Creator for WooCommerce?</h2>
+<p>1. Install and activate WooCommerce.<br>2. Install and activate Multirow Product Creator for WooCommerce.<br>3. Open Multirow Product Creator in the WordPress admin menu.</p>
+<h2>Changelog</h2>
+<p><strong>1.0.4</strong><br>* Updated the directory name, text domain, and plugin prefixes.</p>
+<p><strong>1.0.3</strong><br>* Renamed the directory edition and updated its text domain.<br>* Enqueued admin script data and prefixed admin pages and asset handles.</p>
+<p><strong>1.0.2</strong><br>* Matched the translation domain to the WordPress.org submission slug.</p>
+<p><br><strong>1.0.1</strong><br>* Prepared the standalone directory edition.<br>* Fixed the product creation and template form routing.<br>* Prepared template database queries and documented the WooCommerce dependency.</p>
+<a class="rcp-button rcp-secondary" download href="/assets/plugins/multirow-product-creator.zip">Download ZIP ↓</a></section>
+<figure><a href="/plugins/multirow-product-creator/workflow.jpg"><img loading="lazy" src="/plugins/multirow-product-creator/workflow.jpg" alt="Multirow Product Creator for WooCommerce — Creator settings"></a><figcaption>Creator settings ↗</figcaption></figure></div></main>
+
+<div id="rcf-mount"></div>
+
+
+  <script src="/assets/js/main.js?v=20261213-1" defer></script>
+</body>
+</html>

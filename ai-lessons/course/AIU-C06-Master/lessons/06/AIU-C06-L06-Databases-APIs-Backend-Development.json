@@ -1,0 +1,117 @@
+{
+  "course_id": "C06",
+  "lesson_id": "L06",
+  "pass_percentage": 80,
+  "questions": [
+    {
+      "question": "Where must ownership be enforced?",
+      "options": [
+        "CSS",
+        "Trusted backend or database",
+        "Browser title",
+        "Hidden buttons"
+      ],
+      "correct_index": 1,
+      "explanation": "Client-side controls can be bypassed."
+    },
+    {
+      "question": "What identifies a record uniquely?",
+      "options": [
+        "Primary key",
+        "Category",
+        "Date",
+        "Description"
+      ],
+      "correct_index": 0,
+      "explanation": "A primary key uniquely identifies a row."
+    },
+    {
+      "question": "Which SQL operation reads rows?",
+      "options": [
+        "DELETE",
+        "UPDATE",
+        "INSERT",
+        "SELECT"
+      ],
+      "correct_index": 3,
+      "explanation": "SELECT retrieves data."
+    },
+    {
+      "question": "Which HTTP method typically partially updates a resource?",
+      "options": [
+        "GET",
+        "POST",
+        "PATCH",
+        "HEAD"
+      ],
+      "correct_index": 2,
+      "explanation": "PATCH represents partial updates."
+    },
+    {
+      "question": "What does authentication establish?",
+      "options": [
+        "Identity",
+        "Database capacity",
+        "CSS layout",
+        "Ownership of every record"
+      ],
+      "correct_index": 0,
+      "explanation": "Authentication identifies the user; authorization controls access."
+    },
+    {
+      "question": "Which key must never appear in browser code?",
+      "options": [
+        "Publishable client key",
+        "Service-role secret key",
+        "Public project URL",
+        "Record UUID"
+      ],
+      "correct_index": 1,
+      "explanation": "Privileged keys can bypass normal access controls."
+    },
+    {
+      "question": "What does JSON parsing prove?",
+      "options": [
+        "Ownership",
+        "Valid business rules",
+        "Syntactically valid JSON",
+        "Successful database write"
+      ],
+      "correct_index": 2,
+      "explanation": "Schema and business validation are separate."
+    },
+    {
+      "question": "Which policy condition checks new inserted ownership?",
+      "options": [
+        "ORDER BY",
+        "LIMIT",
+        "GROUP BY",
+        "WITH CHECK"
+      ],
+      "correct_index": 3,
+      "explanation": "WITH CHECK validates proposed rows."
+    },
+    {
+      "question": "How should isolation be tested?",
+      "options": [
+        "Change colors",
+        "Use two accounts and direct record requests",
+        "Count tables",
+        "Test only the owner"
+      ],
+      "correct_index": 1,
+      "explanation": "Cross-account requests expose missing authorization."
+    },
+    {
+      "question": "What should happen after a failed save?",
+      "options": [
+        "Display success",
+        "Clear all inputs",
+        "Report failure and retain input",
+        "Disable authentication"
+      ],
+      "correct_index": 2,
+      "explanation": "Preserve input and accurately report the outcome."
+    }
+  ]
+}

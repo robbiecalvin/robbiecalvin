@@ -1,0 +1,117 @@
+{
+  "course_id": "C07",
+  "lesson_id": "L05",
+  "pass_percentage": 80,
+  "questions": [
+    {
+      "question": "What is the primary purpose of a business plan?",
+      "options": [
+        "Guide decisions using evidence and assumptions",
+        "Guarantee profit",
+        "Replace customer research",
+        "Eliminate uncertainty"
+      ],
+      "correct_index": 0,
+      "explanation": "A plan guides decisions and changes as evidence improves."
+    },
+    {
+      "question": "When should an unapproved grant count as available cash?",
+      "options": [
+        "Immediately",
+        "Only when actually available",
+        "When an application is drafted",
+        "When AI predicts approval"
+      ],
+      "correct_index": 1,
+      "explanation": "Unconfirmed funding is not available cash."
+    },
+    {
+      "question": "What is opening cash after C$1,200 setup from C$3,000?",
+      "options": [
+        "C$4,200",
+        "C$1,200",
+        "C$1,800",
+        "C$3,000"
+      ],
+      "correct_index": 2,
+      "explanation": "Subtract setup cash payments from available cash."
+    },
+    {
+      "question": "Which is a variable cost for ClearDesk?",
+      "options": [
+        "Fixed monthly rent",
+        "Annual registration fee",
+        "Fixed salary",
+        "Messaging cost per customer"
+      ],
+      "correct_index": 3,
+      "explanation": "Variable costs change with customer volume."
+    },
+    {
+      "question": "Ten customers plus five additions minus one cancellation equals?",
+      "options": [
+        "14",
+        "16",
+        "15",
+        "10"
+      ],
+      "correct_index": 0,
+      "explanation": "Customer movement reconciles opening and closing counts."
+    },
+    {
+      "question": "What is operating profit at 30 customers under base assumptions?",
+      "options": [
+        "C$1,500",
+        "C$350",
+        "C$1,050",
+        "C$700"
+      ],
+      "correct_index": 1,
+      "explanation": "30 times C$35 contribution minus C$700 fixed costs equals C$350."
+    },
+    {
+      "question": "Opening cash C$1,800 plus C$500 receipts minus C$1,000 payments equals?",
+      "options": [
+        "C$2,300",
+        "C$800",
+        "C$1,300",
+        "C$3,300"
+      ],
+      "correct_index": 2,
+      "explanation": "Cash balances reconcile receipts and payments."
+    },
+    {
+      "question": "Why can profit differ from cash?",
+      "options": [
+        "They are always identical",
+        "Cash ignores payments",
+        "Profit ignores all revenue",
+        "Collection and payment timing can differ from recognition"
+      ],
+      "correct_index": 3,
+      "explanation": "Accrual recognition and cash timing are distinct."
+    },
+    {
+      "question": "Break-even at C$700 fixed costs and C$35 contribution is?",
+      "options": [
+        "20 customers",
+        "35 customers",
+        "700 customers",
+        "10 customers"
+      ],
+      "correct_index": 0,
+      "explanation": "Divide fixed costs by positive unit contribution."
+    },
+    {
+      "question": "How should AI-generated forecasts be checked?",
+      "options": [
+        "Trust confident prose",
+        "Recompute formulas and verify assumptions",
+        "Remove downside cases",
+        "Assume all estimates are facts"
+      ],
+      "correct_index": 1,
+      "explanation": "Independent arithmetic and evidence checks are essential."
+    }
+  ]
+}

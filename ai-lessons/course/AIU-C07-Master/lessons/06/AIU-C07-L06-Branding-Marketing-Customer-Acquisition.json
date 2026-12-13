@@ -1,0 +1,117 @@
+{
+  "course_id": "C07",
+  "lesson_id": "L06",
+  "pass_percentage": 80,
+  "questions": [
+    {
+      "question": "What is a brand promise?",
+      "options": [
+        "An expectation the business can reliably fulfill",
+        "A logo file",
+        "A guaranteed sales forecast",
+        "A social follower target"
+      ],
+      "correct_index": 0,
+      "explanation": "A brand promise defines the customer experience the business commits to deliver."
+    },
+    {
+      "question": "What should positioning explain?",
+      "options": [
+        "Only the company name",
+        "Why a defined buyer should choose the offer",
+        "The founder\u2019s favorite colors",
+        "Every possible market"
+      ],
+      "correct_index": 1,
+      "explanation": "Positioning connects a specific buyer, benefit and differentiation."
+    },
+    {
+      "question": "How should AI-generated testimonials be handled?",
+      "options": [
+        "Publish them as real",
+        "Use them without review",
+        "Never present invented testimonials as genuine",
+        "Add a fake customer name"
+      ],
+      "correct_index": 2,
+      "explanation": "Testimonials must accurately represent real customer experiences."
+    },
+    {
+      "question": "What is the best basis for choosing acquisition channels?",
+      "options": [
+        "Founder preference",
+        "Largest follower count",
+        "Most expensive platform",
+        "Evidence of buyer behavior and measurable economics"
+      ],
+      "correct_index": 3,
+      "explanation": "Channels should match buyer intent and business constraints."
+    },
+    {
+      "question": "What should a content calendar include?",
+      "options": [
+        "Audience, intent, evidence and call to action",
+        "Only publication dates",
+        "Only hashtags",
+        "Only AI prompts"
+      ],
+      "correct_index": 0,
+      "explanation": "Useful content connects customer needs to measurable next steps."
+    },
+    {
+      "question": "What is a sound email acquisition practice?",
+      "options": [
+        "Buy scraped lists",
+        "Record consent and provide unsubscribe",
+        "Hide sender identity",
+        "Ignore applicable rules"
+      ],
+      "correct_index": 1,
+      "explanation": "Consent and transparent opt-out processes protect recipients and the business."
+    },
+    {
+      "question": "What is visitor-to-lead conversion for 50 leads from 1,000 visits?",
+      "options": [
+        "50%",
+        "0.5%",
+        "5%",
+        "20%"
+      ],
+      "correct_index": 2,
+      "explanation": "50 divided by 1,000 equals 5%."
+    },
+    {
+      "question": "What is full CAC for C$300 acquisition expense and four customers?",
+      "options": [
+        "C$50",
+        "C$1,200",
+        "C$35",
+        "C$75"
+      ],
+      "correct_index": 3,
+      "explanation": "Divide total acquisition expense by new paying customers."
+    },
+    {
+      "question": "What is simple payback at C$75 CAC and C$35 monthly contribution?",
+      "options": [
+        "About 2.14 months",
+        "75 months",
+        "0.47 months",
+        "35 months"
+      ],
+      "correct_index": 0,
+      "explanation": "75 divided by 35 is approximately 2.14."
+    },
+    {
+      "question": "When should a marketing experiment be scaled?",
+      "options": [
+        "After one click",
+        "When evidence supports sustainable acquisition and retention",
+        "When followers increase regardless of sales",
+        "Before tracking is installed"
+      ],
+      "correct_index": 1,
+      "explanation": "Scaling requires evidence of customer quality and sustainable economics."
+    }
+  ]
+}

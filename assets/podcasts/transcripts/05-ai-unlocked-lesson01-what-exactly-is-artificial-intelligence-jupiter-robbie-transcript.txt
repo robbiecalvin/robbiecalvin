@@ -1,0 +1,64 @@
+AI Unlocked — Lesson 1: What Exactly Is Artificial Intelligence? (Jupiter/Robbie re-edit)
+=========================================================================================
+
+Hosts: Jupiter and Robbie
+Date: 29 Nov 2026
+Audio: ~/workspace/podcasts/what-exactly-is-artificial-intelligence-2026-11-29/what-exactly-is-artificial-intelligence-2026-11-29.mp3
+
+Full transcript — this is the episode script the audio was generated from, verbatim.
+
+Jupiter: If my phone predicts my next word, is it thinking?
+
+Robbie: Today we are exploring what exactly is artificial intelligence. We will work through the concepts, test them with examples, and finish with a challenge you can try yourself.
+
+Jupiter: Welcome to AI Unlocked: From Beginner to Builder, a Robbie Calvin Digital podcast. No technical background required.
+
+Jupiter: I'm Jupiter.
+
+Robbie: And I'm Robbie.
+
+Jupiter: Is every clever computer program AI?
+
+Robbie: Not necessarily. A calculator follows specified arithmetic rules. A spam classifier can learn patterns from examples. Both are useful, but the mechanisms differ.
+
+Jupiter: So automation and intelligence are not interchangeable labels.
+
+Jupiter: Where does generative AI fit?
+
+Robbie: A classifier might label a photograph as a dog. A generative system might create a new picture of a dog wearing a ridiculous hat. Machine learning, deep learning, language processing and computer vision overlap rather than forming separate boxes.
+
+Jupiter: The job matters more than the marketing label.
+
+Jupiter: Have I already used AI without knowing it?
+
+Robbie: Probably. Recommendations, speech recognition and fraud detection can use learned patterns. A recommendation is a prediction about what you might enjoy, not proof that the system understands your taste.
+
+Jupiter: Which explains why one accidental video can ruin my recommendations for a week.
+
+Jupiter: What about general intelligence?
+
+Robbie: Narrow AI describes systems with limited domains or capabilities. AGI is a debated concept involving broad general capability; superintelligence is hypothetical. There is no universally accepted test that settles every claim about these categories.
+
+Jupiter: So a confident product announcement is not a scientific milestone by itself.
+
+Jupiter: Does fluent conversation prove consciousness?
+
+Robbie: No. Describing a feeling and experiencing it are different claims. Language behavior alone does not establish subjective experience. We can evaluate useful capabilities without pretending to resolve consciousness.
+
+Jupiter: I can appreciate the answer without treating the machine as a person.
+
+Jupiter: How do I start collaborating?
+
+Robbie: Give the assistant a goal, ask for a draft, challenge its assumptions, revise and verify. For a weekend hobby, ask for three realistic options under a budget, then compare them yourself.
+
+Jupiter: The assistant supplies possibilities; I retain the decision.
+
+Robbie: Here is your builder’s challenge. Compare a rule-based calculator with a spam filter trained on examples. Then ask an assistant to suggest three ways to organize a fictional hobby.
+
+Jupiter: Pause the episode while you try it. Keep a record of what you asked, what happened, and what you verified independently.
+
+Robbie: The aim is not to produce a perfect answer on the first attempt. It is to develop a repeatable way to evaluate and improve the result.
+
+Jupiter: Next time, we will explore How AI Actually Works.
+
+Robbie: This has been AI Unlocked. Keep experimenting, keep checking, and keep building.

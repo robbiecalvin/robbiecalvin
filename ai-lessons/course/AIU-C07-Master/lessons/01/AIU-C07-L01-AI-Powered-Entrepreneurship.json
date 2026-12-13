@@ -1,0 +1,117 @@
+{
+  "course_id": "C07",
+  "lesson_id": "L01",
+  "pass_percentage": 80,
+  "questions": [
+    {
+      "question": "What do customers primarily buy?",
+      "options": [
+        "An outcome",
+        "A model name",
+        "A prompt count",
+        "A subscription to your tools"
+      ],
+      "correct_index": 0,
+      "explanation": "Customer value is the outcome delivered."
+    },
+    {
+      "question": "How should AI time savings be validated?",
+      "options": [
+        "Assume all drafting time disappears",
+        "Measure total delivery and review time",
+        "Count generated words",
+        "Ignore corrections"
+      ],
+      "correct_index": 1,
+      "explanation": "Review and correction costs affect real savings."
+    },
+    {
+      "question": "Which interview question is strongest?",
+      "options": [
+        "Would you love my app?",
+        "Is AI exciting?",
+        "What happened the last time this problem occurred?",
+        "Would you recommend an imaginary product?"
+      ],
+      "correct_index": 2,
+      "explanation": "Past behavior provides stronger evidence than hypothetical enthusiasm."
+    },
+    {
+      "question": "When does subscription pricing fit?",
+      "options": [
+        "Every product",
+        "Only expensive products",
+        "Whenever competitors use it",
+        "When customers receive recurring value"
+      ],
+      "correct_index": 3,
+      "explanation": "Recurring charges need recurring benefits."
+    },
+    {
+      "question": "What is a minimum viable business test?",
+      "options": [
+        "A narrow paid pilot",
+        "A full platform before interviews",
+        "A logo alone",
+        "A large advertising budget"
+      ],
+      "correct_index": 0,
+      "explanation": "A pilot tests demand with limited investment."
+    },
+    {
+      "question": "A $150 sale costs $70 in variable costs. What is contribution?",
+      "options": [
+        "$150",
+        "$80",
+        "$70",
+        "$220"
+      ],
+      "correct_index": 1,
+      "explanation": "150 minus 70 equals 80."
+    },
+    {
+      "question": "At $80 contribution and $240 fixed costs, what is break-even volume?",
+      "options": [
+        "One sale",
+        "Two sales",
+        "Three sales",
+        "Four sales"
+      ],
+      "correct_index": 2,
+      "explanation": "240 divided by 80 equals three."
+    },
+    {
+      "question": "Which task requires human approval?",
+      "options": [
+        "Formatting notes",
+        "Drafting a checklist",
+        "Suggesting headings",
+        "Making a binding client commitment"
+      ],
+      "correct_index": 3,
+      "explanation": "Commitments require authorized review."
+    },
+    {
+      "question": "What supports a differentiation claim?",
+      "options": [
+        "Verified customer evidence",
+        "AI confidence",
+        "A slogan",
+        "A fictional testimonial"
+      ],
+      "correct_index": 0,
+      "explanation": "Evidence supports commercial claims."
+    },
+    {
+      "question": "What should happen when a pilot misses its threshold?",
+      "options": [
+        "Invent sales",
+        "Investigate and revise or stop",
+        "Increase spending automatically",
+        "Ignore results"
+      ],
+      "correct_index": 1,
+      "explanation": "Evidence should guide the next decision."
+    }
+  ]
+}

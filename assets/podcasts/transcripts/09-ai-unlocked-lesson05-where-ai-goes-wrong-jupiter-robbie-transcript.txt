@@ -1,0 +1,76 @@
+AI Unlocked — Lesson 5: Where AI Goes Wrong (Jupiter/Robbie re-edit)
+====================================================================
+
+Hosts: Jupiter and Robbie
+Date: 29 Nov 2026
+Audio: ~/workspace/podcasts/where-ai-goes-wrong-2026-11-29/where-ai-goes-wrong-2026-11-29.mp3
+
+Full transcript — this is the episode script the audio was generated from, verbatim.
+
+Jupiter: Why does AI sound most convincing precisely when I need to double-check it?
+
+Robbie: Today we are exploring where ai goes wrong. We will work through the concepts, test them with examples, and finish with a challenge you can try yourself.
+
+Jupiter: Welcome to AI Unlocked: From Beginner to Builder, a Robbie Calvin Digital podcast. No technical background required.
+
+Jupiter: I'm Jupiter.
+
+Robbie: And I'm Robbie.
+
+Jupiter: What is a hallucination?
+
+Robbie: A generated claim that is unsupported or false. Invented citations are a classic example. Ask for the original source and inspect it yourself; a citation-shaped string is not evidence.
+
+Jupiter: Confidence and accuracy are separate variables.
+
+Jupiter: What about bias and outdated facts?
+
+Robbie: Training data and user framing can produce biased outputs. Facts can also change after training. Check dates, seek relevant perspectives and avoid treating a simulated stakeholder as a real interview.
+
+Jupiter: The answer can be internally coherent and still miss reality.
+
+Jupiter: Can it get arithmetic wrong?
+
+Robbie: Yes. Verify calculations with a calculator or spreadsheet. If five tickets cost twelve dollars each, the total is sixty dollars; any other answer needs correction, not a more elegant explanation.
+
+Jupiter: The numbers do not negotiate.
+
+Jupiter: What about code?
+
+Robbie: Generated code may fail to run, mishandle edge cases or expose secrets. Test with safe sample data, inspect errors and verify security-sensitive behavior.
+
+Jupiter: A code block is not a successful deployment.
+
+Jupiter: Why does it forget requirements?
+
+Robbie: Context can be limited, instructions can conflict and the model may misunderstand. Maintain a concise requirements list and compare the output against it.
+
+Jupiter: A checklist is cheaper than rebuilding the project.
+
+Jupiter: Why does it agree with me so much?
+
+Robbie: Models can mirror framing or produce agreeable responses. Ask for the strongest reasonable objection and evidence that would change the conclusion. Evaluate criticism rather than rewarding disagreement for its own sake.
+
+Jupiter: I need a reviewer, not a digital applause machine.
+
+Jupiter: What if it claims to have finished work?
+
+Robbie: Look for the actual artifact, tool result or independently observable change. If it cannot access a system, it cannot honestly claim to have modified it.
+
+Jupiter: Done is a status supported by evidence.
+
+Jupiter: How do I recover from a failure?
+
+Robbie: Identify the exact mismatch, provide the correct evidence, request a targeted revision and retest. Keep the original requirements visible. For high-stakes matters, use qualified professional review.
+
+Jupiter: Fix the process, not just the sentence.
+
+Robbie: Here is your builder’s challenge. Ask for a fictional event budget and a source-backed factual claim. Independently verify arithmetic and the source, then record corrections.
+
+Jupiter: Pause the episode while you try it. Keep a record of what you asked, what happened, and what you verified independently.
+
+Robbie: The aim is not to produce a perfect answer on the first attempt. It is to develop a repeatable way to evaluate and improve the result.
+
+Jupiter: Next time, we will explore Your First AI Conversation.
+
+Robbie: This has been AI Unlocked. Keep experimenting, keep checking, and keep building.

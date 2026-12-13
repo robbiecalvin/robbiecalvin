@@ -1,0 +1,117 @@
+{
+  "course_id": "C07",
+  "lesson_id": "L10",
+  "pass_percentage": 80,
+  "questions": [
+    {
+      "question": "What is the purpose of an MVP?",
+      "options": [
+        "Test a meaningful customer hypothesis",
+        "Include every possible feature",
+        "Avoid customer feedback",
+        "Guarantee profitability"
+      ],
+      "correct_index": 0,
+      "explanation": "An MVP validates demand and delivery with minimal scope."
+    },
+    {
+      "question": "What should happen before live billing?",
+      "options": [
+        "Skip testing",
+        "Test payments and cancellation in a sandbox",
+        "Store card details in a spreadsheet",
+        "Hide renewal terms"
+      ],
+      "correct_index": 1,
+      "explanation": "Sandbox testing and transparent terms reduce billing risk."
+    },
+    {
+      "question": "What establishes compliance?",
+      "options": [
+        "An AI-generated policy alone",
+        "A competitor website",
+        "Verified applicable requirements and implementation",
+        "A logo"
+      ],
+      "correct_index": 2,
+      "explanation": "Compliance requires verified obligations and appropriate action."
+    },
+    {
+      "question": "What should a failed critical release test trigger?",
+      "options": [
+        "More advertising",
+        "A testimonial",
+        "A price increase",
+        "A launch block until resolved"
+      ],
+      "correct_index": 3,
+      "explanation": "Critical failures must prevent release."
+    },
+    {
+      "question": "What is contribution per customer at C$50 price and C$15 variable cost?",
+      "options": [
+        "C$35",
+        "C$65",
+        "C$15",
+        "C$50"
+      ],
+      "correct_index": 0,
+      "explanation": "Subtract variable cost from revenue."
+    },
+    {
+      "question": "How many customers cover C$700 fixed costs at C$35 contribution?",
+      "options": [
+        "10",
+        "20",
+        "35",
+        "40"
+      ],
+      "correct_index": 1,
+      "explanation": "700 divided by 35 equals 20."
+    },
+    {
+      "question": "What is operating surplus at 40 customers under these assumptions?",
+      "options": [
+        "C$2,000",
+        "C$1,400",
+        "C$700",
+        "C$0"
+      ],
+      "correct_index": 2,
+      "explanation": "40 times 35 minus 700 equals 700."
+    },
+    {
+      "question": "What should happen when delivery capacity is exceeded?",
+      "options": [
+        "Ignore complaints",
+        "Double acquisition spend",
+        "Delete records",
+        "Pause acquisition and resolve capacity"
+      ],
+      "correct_index": 3,
+      "explanation": "Growth must not undermine delivery quality."
+    },
+    {
+      "question": "How should simulated capstone evidence be presented?",
+      "options": [
+        "Clearly labelled as simulated",
+        "As verified sales",
+        "As anonymous testimonials",
+        "Not disclosed"
+      ],
+      "correct_index": 0,
+      "explanation": "Transparent evidence distinguishes simulation from real results."
+    },
+    {
+      "question": "What justifies expansion?",
+      "options": [
+        "Founder enthusiasm alone",
+        "Repeatable economics, quality and capacity",
+        "A larger logo",
+        "Unverified forecasts"
+      ],
+      "correct_index": 1,
+      "explanation": "Expansion requires evidence and operational readiness."
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+AI Unlocked — Lesson 2: How AI Actually Works (Jupiter/Robbie re-edit)
+======================================================================
+
+Hosts: Jupiter and Robbie
+Date: 29 Nov 2026
+Audio: ~/workspace/podcasts/how-ai-actually-works-2026-11-29/how-ai-actually-works-2026-11-29.mp3
+
+Full transcript — this is the episode script the audio was generated from, verbatim.
+
+Jupiter: Why can a model explain a complicated idea and still get a simple fact wrong?
+
+Robbie: Today we are exploring how ai actually works. We will work through the concepts, test them with examples, and finish with a challenge you can try yourself.
+
+Jupiter: Welcome to AI Unlocked: From Beginner to Builder, a Robbie Calvin Digital podcast. No technical background required.
+
+Jupiter: I'm Jupiter.
+
+Robbie: And I'm Robbie.
+
+Jupiter: How does training work?
+
+Robbie: In a common language-model training process, the model predicts tokens and numerical parameters are adjusted using feedback from training examples. Additional training can improve instruction following. Training methods vary.
+
+Jupiter: It learns patterns rather than receiving a hand-written answer to every possible question.
+
+Jupiter: What is a neural network?
+
+Robbie: It is a system of mathematical transformations with learned parameters. Transformers use attention to model relationships between tokens. Attention is a computation, not a little person deciding what to notice.
+
+Jupiter: And parameters are not neatly labeled encyclopedia entries.
+
+Jupiter: What are tokens?
+
+Robbie: Tokens are pieces of text, sometimes words and sometimes fragments or punctuation. Tokenizers differ. The model processes numerical representations of these pieces, and token limits constrain the amount of information available.
+
+Jupiter: A long document can consume much more capacity than a short question.
+
+Jupiter: How does a response appear?
+
+Robbie: The model predicts possible next tokens, selects one and repeats. Sampling can produce variation. Some products add search, calculators or extra computation. Those tools can help, but their presence does not guarantee correctness.
+
+Jupiter: That explains why the same prompt can produce different wording.
+
+Jupiter: Does chatting train the model?
+
+Robbie: Ordinary inference uses existing parameters. If you tell a model your fictional bakery is named Northstar, it can use that fact in the current context without retraining. Later training and retention depend on service policies.
+
+Jupiter: Context is not the same thing as learning new parameters.
+
+Jupiter: What happens when context gets too long?
+
+Robbie: Applications may truncate or summarize earlier material. Persistent memory is a separate feature. Preserve important decisions in a short verified brief and supply it again when needed.
+
+Jupiter: So I should not trust a long conversation to function as a perfect archive.
+
+Jupiter: Why do hallucinations happen?
+
+Robbie: Plausible language is not necessarily grounded in verified evidence. A model may invent a source or confuse similar facts. Check important claims against original sources and test calculations independently.
+
+Jupiter: Fluency is a presentation skill, not a truth detector.
+
+Jupiter: Can I improve the odds?
+
+Robbie: Specify the goal, context, constraints and format. Ask the model to label uncertainty, then review the result. A precise prompt reduces ambiguity but does not eliminate error.
+
+Jupiter: Better instructions improve the task, not the laws of reality.
+
+Robbie: Here is your builder’s challenge. Ask for two descriptions of a fictional bakery, first without context and then with a budget, audience and length limit. Compare the results.
+
+Jupiter: Pause the episode while you try it. Keep a record of what you asked, what happened, and what you verified independently.
+
+Robbie: The aim is not to produce a perfect answer on the first attempt. It is to develop a repeatable way to evaluate and improve the result.
+
+Jupiter: Next time, we will explore The AI Ecosystem.
+
+Robbie: This has been AI Unlocked. Keep experimenting, keep checking, and keep building.

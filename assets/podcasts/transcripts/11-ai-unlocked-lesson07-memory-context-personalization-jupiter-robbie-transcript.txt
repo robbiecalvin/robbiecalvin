@@ -1,0 +1,70 @@
+AI Unlocked — Lesson 7: Memory, Context and Personalization (Jupiter/Robbie re-edit)
+====================================================================================
+
+Hosts: Jupiter and Robbie
+Date: 29 Nov 2026
+Audio: ~/workspace/podcasts/memory-context-personalization-2026-11-29/memory-context-personalization-2026-11-29.mp3
+
+Full transcript — this is the episode script the audio was generated from, verbatim.
+
+Jupiter: Why does my assistant remember one detail and forget another?
+
+Robbie: Today we are exploring memory, context & personalization. We will work through the concepts, test them with examples, and finish with a challenge you can try yourself.
+
+Jupiter: Welcome to AI Unlocked: From Beginner to Builder, a Robbie Calvin Digital podcast. No technical background required.
+
+Jupiter: I'm Jupiter.
+
+Robbie: And I'm Robbie.
+
+Jupiter: What is context?
+
+Robbie: Context is the information available to the model for a particular response. It can include conversation turns, instructions and retrieved material. Capacity is finite and measured in tokens.
+
+Jupiter: The conversation is not an infinite filing cabinet.
+
+Jupiter: Is memory different?
+
+Robbie: Yes. Some products retrieve selected information across chats. Availability, controls and retention vary. Memory is not perfect recall and should not be the only copy of important work.
+
+Jupiter: I need my own verified project records.
+
+Jupiter: What are custom instructions?
+
+Robbie: They describe preferences and recurring requirements, such as concise explanations or a preferred output format. They do not grant tools, override safety controls or guarantee obedience.
+
+Jupiter: A persona is a communication choice, not a new capability.
+
+Jupiter: How should I personalize an assistant?
+
+Robbie: Specify useful preferences, skill level and objectives. Ask it to explain disagreements and label uncertainty. Avoid storing secrets or unnecessary personal details.
+
+Jupiter: Useful personalization does not require a complete autobiography.
+
+Jupiter: How do I maintain continuity?
+
+Robbie: Keep a project brief with goals, constraints, decisions, completed work and next actions. At the end of a session, review the updated brief before reusing it.
+
+Jupiter: That gives me a portable source of truth.
+
+Jupiter: What if old and new instructions conflict?
+
+Robbie: Date and version important decisions. State which requirement supersedes the earlier one and ask the assistant to identify conflicts. Verify the resulting work.
+
+Jupiter: The newest instruction should not silently coexist with its opposite.
+
+Jupiter: How do I test personalization?
+
+Robbie: Run a normal task and a conflicting-instruction task in fresh conversations. Check privacy controls and review stored information where the product allows it. Repeat after major changes.
+
+Jupiter: Trust the observed behavior, not the personality description.
+
+Robbie: Here is your builder’s challenge. Write a non-sensitive project brief and test it in a fresh conversation. Update one requirement and check that the new version takes precedence.
+
+Jupiter: Pause the episode while you try it. Keep a record of what you asked, what happened, and what you verified independently.
+
+Robbie: The aim is not to produce a perfect answer on the first attempt. It is to develop a repeatable way to evaluate and improve the result.
+
+Jupiter: Next time, we will explore Privacy, Security & Responsible AI.
+
+Robbie: This has been AI Unlocked. Keep experimenting, keep checking, and keep building.

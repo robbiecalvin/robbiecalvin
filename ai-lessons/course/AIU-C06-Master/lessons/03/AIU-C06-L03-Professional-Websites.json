@@ -1,0 +1,117 @@
+{
+  "course_id": "C06",
+  "lesson_id": "L03",
+  "pass_percentage": 80,
+  "questions": [
+    {
+      "question": "What should determine a website sitemap?",
+      "options": [
+        "Visitor tasks and business goals",
+        "Random page names",
+        "Animation count",
+        "Font choice"
+      ],
+      "correct_index": 0,
+      "explanation": "Architecture serves users and objectives."
+    },
+    {
+      "question": "What should happen to unknown business facts?",
+      "options": [
+        "Invent them",
+        "Flag for verification",
+        "Hide them in metadata",
+        "Publish as testimonials"
+      ],
+      "correct_index": 1,
+      "explanation": "Unverified claims should not be presented as facts."
+    },
+    {
+      "question": "What should wireframes establish first?",
+      "options": [
+        "Hosting invoices",
+        "Final image compression",
+        "Content hierarchy and interactions",
+        "Search ranking"
+      ],
+      "correct_index": 2,
+      "explanation": "Wireframes clarify structure before visual polish."
+    },
+    {
+      "question": "Which AI workflow is easiest to review?",
+      "options": [
+        "Rewrite everything repeatedly",
+        "Publish immediately",
+        "Ignore requirements",
+        "Generate small changes and test them"
+      ],
+      "correct_index": 3,
+      "explanation": "Small changes reduce review complexity."
+    },
+    {
+      "question": "What helps keep styling consistent?",
+      "options": [
+        "Shared CSS custom properties",
+        "Random inline styles",
+        "Different fonts per page",
+        "Duplicated arbitrary colors"
+      ],
+      "correct_index": 0,
+      "explanation": "Shared tokens centralize design decisions."
+    },
+    {
+      "question": "How should a prototype contact form behave?",
+      "options": [
+        "Pretend to send",
+        "Clearly disclose that it does not send",
+        "Collect real data silently",
+        "Expose credentials"
+      ],
+      "correct_index": 1,
+      "explanation": "Users must not be misled about submission."
+    },
+    {
+      "question": "What should each page have for SEO?",
+      "options": [
+        "Identical titles",
+        "Hidden keywords",
+        "A unique descriptive title",
+        "Fake reviews"
+      ],
+      "correct_index": 2,
+      "explanation": "Distinct titles describe page content."
+    },
+    {
+      "question": "Which image optimization reduces layout shift?",
+      "options": [
+        "Remove alt text",
+        "Use only GIFs",
+        "Hide all images",
+        "Specify width and height"
+      ],
+      "correct_index": 3,
+      "explanation": "Dimensions reserve space before loading."
+    },
+    {
+      "question": "What proves accessibility most reliably?",
+      "options": [
+        "Automated checks plus manual testing",
+        "A single screenshot",
+        "A perfect color palette",
+        "AI assurance alone"
+      ],
+      "correct_index": 0,
+      "explanation": "Manual checks complement automated detection."
+    },
+    {
+      "question": "What belongs in a professional handoff?",
+      "options": [
+        "Only screenshots",
+        "Source, setup, tests and known limitations",
+        "Only a logo",
+        "Unverified compatibility claims"
+      ],
+      "correct_index": 1,
+      "explanation": "Handoff documentation supports maintenance and acceptance."
+    }
+  ]
+}

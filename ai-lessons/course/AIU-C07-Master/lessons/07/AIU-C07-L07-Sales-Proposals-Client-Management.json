@@ -1,0 +1,117 @@
+{
+  "course_id": "C07",
+  "lesson_id": "L07",
+  "pass_percentage": 80,
+  "questions": [
+    {
+      "question": "What is a pipeline exit criterion?",
+      "options": [
+        "An observable condition for advancing a deal",
+        "A random sales target",
+        "A logo",
+        "A guaranteed purchase"
+      ],
+      "correct_index": 0,
+      "explanation": "Stages should advance only when defined evidence exists."
+    },
+    {
+      "question": "How should AI prospect research be used?",
+      "options": [
+        "Assume every claim is true",
+        "Verify public facts and record sources",
+        "Collect private information",
+        "Invent buyer needs"
+      ],
+      "correct_index": 1,
+      "explanation": "Verification and data minimization reduce errors and privacy risk."
+    },
+    {
+      "question": "What overrides a high qualification score?",
+      "options": [
+        "A friendly reply",
+        "A large company name",
+        "An unresolved critical privacy or integration blocker",
+        "A colorful proposal"
+      ],
+      "correct_index": 2,
+      "explanation": "Critical blockers must be resolved before proceeding."
+    },
+    {
+      "question": "What is responsible outreach?",
+      "options": [
+        "Bulk unsolicited messages",
+        "Fake familiarity",
+        "Ignoring opt-outs",
+        "Relevant truthful messages with applicable consent safeguards"
+      ],
+      "correct_index": 3,
+      "explanation": "Respect consent, opt-outs and applicable law."
+    },
+    {
+      "question": "What should discovery establish?",
+      "options": [
+        "Confirmed needs, constraints and next steps",
+        "Only the buyer\u2019s name",
+        "A forced purchase",
+        "An invented budget"
+      ],
+      "correct_index": 0,
+      "explanation": "Discovery establishes the facts needed for a suitable offer."
+    },
+    {
+      "question": "Which belongs in a proposal?",
+      "options": [
+        "Unverified guarantees",
+        "Deliverables, exclusions and acceptance criteria",
+        "Hidden fees",
+        "Fabricated testimonials"
+      ],
+      "correct_index": 1,
+      "explanation": "Clear scope and acceptance reduce disputes."
+    },
+    {
+      "question": "What is contribution on C$300 revenue and C$180 direct cost?",
+      "options": [
+        "C$480",
+        "C$180",
+        "C$120",
+        "C$300"
+      ],
+      "correct_index": 2,
+      "explanation": "Revenue minus direct cost is C$120."
+    },
+    {
+      "question": "What is the contribution margin at C$240 revenue and C$180 cost?",
+      "options": [
+        "75%",
+        "40%",
+        "60%",
+        "25%"
+      ],
+      "correct_index": 3,
+      "explanation": "C$60 divided by C$240 equals 25%."
+    },
+    {
+      "question": "What is weighted setup pipeline value for five C$300 deals at 40% probability?",
+      "options": [
+        "C$600",
+        "C$1,500",
+        "C$120",
+        "C$3,000"
+      ],
+      "correct_index": 0,
+      "explanation": "Five times C$300 times 0.4 equals C$600, an estimate."
+    },
+    {
+      "question": "What should happen before AI sends a negotiated agreement?",
+      "options": [
+        "Send automatically",
+        "Human review and approval",
+        "Delete the scope",
+        "Invent signatures"
+      ],
+      "correct_index": 1,
+      "explanation": "External commitments require authorized review."
+    }
+  ]
+}

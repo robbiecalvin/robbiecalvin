@@ -1,0 +1,117 @@
+{
+  "course_id": "C06",
+  "lesson_id": "L09",
+  "pass_percentage": 80,
+  "questions": [
+    {
+      "question": "What does DNS do?",
+      "options": [
+        "Maps names to destinations",
+        "Encrypts database rows",
+        "Runs unit tests",
+        "Stores passwords"
+      ],
+      "correct_index": 0,
+      "explanation": "DNS resolves names to network destinations."
+    },
+    {
+      "question": "Where should a privileged database key live?",
+      "options": [
+        "Public JavaScript",
+        "Trusted server secret store",
+        "README",
+        "Browser local storage"
+      ],
+      "correct_index": 1,
+      "explanation": "Browser-visible values cannot be kept secret."
+    },
+    {
+      "question": "What is staging for?",
+      "options": [
+        "Replacing backups",
+        "Serving all customers",
+        "Rehearsing releases in isolation",
+        "Publishing credentials"
+      ],
+      "correct_index": 2,
+      "explanation": "Staging permits realistic tests without production exposure."
+    },
+    {
+      "question": "What should happen after a failed required CI check?",
+      "options": [
+        "Mark it passed",
+        "Delete the test",
+        "Deploy anyway",
+        "Block promotion and investigate"
+      ],
+      "correct_index": 3,
+      "explanation": "Required checks are release gates."
+    },
+    {
+      "question": "Which test verifies account isolation?",
+      "options": [
+        "Attempt access to another synthetic account record",
+        "Change font size",
+        "Check domain spelling",
+        "Count CSS files"
+      ],
+      "correct_index": 0,
+      "explanation": "Authorization must be verified at the protected operation."
+    },
+    {
+      "question": "Which technique safely renders plain untrusted text?",
+      "options": [
+        "innerHTML with raw input",
+        "textContent",
+        "eval",
+        "A public admin key"
+      ],
+      "correct_index": 1,
+      "explanation": "textContent treats input as text rather than markup."
+    },
+    {
+      "question": "What is a regression test?",
+      "options": [
+        "A domain renewal",
+        "A billing report",
+        "A check for previously working behavior",
+        "A backup schedule"
+      ],
+      "correct_index": 2,
+      "explanation": "Regression tests detect unintended breakage."
+    },
+    {
+      "question": "What should logs avoid?",
+      "options": [
+        "Timestamps",
+        "Error categories",
+        "Request identifiers",
+        "Passwords and access tokens"
+      ],
+      "correct_index": 3,
+      "explanation": "Sensitive credentials must not appear in logs."
+    },
+    {
+      "question": "What establishes backup usefulness?",
+      "options": [
+        "Successful isolated restore",
+        "A filename",
+        "A screenshot of settings",
+        "A green build badge"
+      ],
+      "correct_index": 0,
+      "explanation": "Restoration proves recoverability more directly than backup existence."
+    },
+    {
+      "question": "Why can code rollback be insufficient?",
+      "options": [
+        "DNS always fails",
+        "Database migrations may be incompatible",
+        "CSS cannot be cached",
+        "Git cannot store history"
+      ],
+      "correct_index": 1,
+      "explanation": "Data and schema recovery require separate planning."
+    }
+  ]
+}

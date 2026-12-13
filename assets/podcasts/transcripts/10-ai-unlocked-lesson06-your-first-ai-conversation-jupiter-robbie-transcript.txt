@@ -1,0 +1,70 @@
+AI Unlocked — Lesson 6: Your First AI Conversation (Jupiter/Robbie re-edit)
+===========================================================================
+
+Hosts: Jupiter and Robbie
+Date: 29 Nov 2026
+Audio: ~/workspace/podcasts/your-first-ai-conversation-2026-11-29/your-first-ai-conversation-2026-11-29.mp3
+
+Full transcript — this is the episode script the audio was generated from, verbatim.
+
+Jupiter: What should I type into the empty chat box?
+
+Robbie: Today we are exploring your first ai conversation. We will work through the concepts, test them with examples, and finish with a challenge you can try yourself.
+
+Jupiter: Welcome to AI Unlocked: From Beginner to Builder, a Robbie Calvin Digital podcast. No technical background required.
+
+Jupiter: I'm Jupiter.
+
+Robbie: And I'm Robbie.
+
+Jupiter: How do I start?
+
+Robbie: Use ordinary language. Try asking for an explanation of a topic you know little about, with a concrete example. You do not need special syntax.
+
+Jupiter: The first conversation can be wonderfully mundane.
+
+Jupiter: What makes a request clear?
+
+Robbie: State the outcome, audience, relevant context and constraints. Instead of asking for a plan, ask for a five-day study plan with twenty minutes per day for a beginner.
+
+Jupiter: Now there is something measurable to deliver.
+
+Jupiter: How much context is enough?
+
+Robbie: Provide information that changes the answer, not every detail of your life. Use fictional examples when practicing. If essential information is missing, invite one focused clarification.
+
+Jupiter: More information is not always better information.
+
+Jupiter: How do follow-ups work?
+
+Robbie: Refer to the previous draft and name the change: keep the five days, but move the difficult exercise to day four. Ask the assistant to preserve the other constraints.
+
+Jupiter: Revision should not accidentally erase the original assignment.
+
+Jupiter: What if the answer misses the point?
+
+Robbie: Explain the mismatch specifically. For example, the plan contains forty-minute sessions despite a twenty-minute limit. Ask for a corrected version and check every day.
+
+Jupiter: Specific feedback beats typing wrong in capital letters.
+
+Jupiter: How do I request a deliverable?
+
+Robbie: Name the format and contents: a table with day, task, duration and success criterion. If you need an actual file, verify that it was generated and opens.
+
+Jupiter: A description of a spreadsheet is not a spreadsheet.
+
+Jupiter: How do I know when to stop?
+
+Robbie: Define completion criteria before drafting. Once the output meets them and important facts are verified, stop revising unless new evidence warrants it.
+
+Jupiter: Perfectionism can become a surprisingly expensive hobby.
+
+Robbie: Here is your builder’s challenge. Ask for a one-page fictional study plan, revise its time limit and verify that the final version preserves all requirements.
+
+Jupiter: Pause the episode while you try it. Keep a record of what you asked, what happened, and what you verified independently.
+
+Robbie: The aim is not to produce a perfect answer on the first attempt. It is to develop a repeatable way to evaluate and improve the result.
+
+Jupiter: Next time, we will explore Memory, Context & Personalization.
+
+Robbie: This has been AI Unlocked. Keep experimenting, keep checking, and keep building.

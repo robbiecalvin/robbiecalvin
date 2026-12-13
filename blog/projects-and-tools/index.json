@@ -1,0 +1,226 @@
+[
+  {
+    "title": "FobFather: Building a Focused Vancouver Key-Fob Service Website",
+    "slug": "fobfather",
+    "category": "Projects",
+    "url": "/blog/projects-and-tools/fobfather/",
+    "description": "A look at FobFather, a focused Vancouver key-fob copying service website designed around clarity, trust, and appointment conversion."
+  },
+  {
+    "title": "Myra: An Infrastructure Management Project Built with AI-Assisted Engineering",
+    "slug": "myra",
+    "category": "Projects",
+    "url": "/blog/projects-and-tools/myra/",
+    "description": "How Myra explores infrastructure management, connected digital systems, and the practical discipline of building software with AI assistance."
+  },
+  {
+    "title": "SpeechFlow: Exploring Voice-Driven Software and Speech Experiences",
+    "slug": "speechflow",
+    "category": "Projects",
+    "url": "/blog/projects-and-tools/speechflow/",
+    "description": "A project diary about SpeechFlow, a voice-focused digital product exploring speech technology, interaction design, and useful audio workflows."
+  },
+  {
+    "title": "Crystal Eye: Designing a Mystical Digital Experience Around Astrology",
+    "slug": "crystal-eye",
+    "category": "Projects",
+    "url": "/blog/projects-and-tools/crystal-eye/",
+    "description": "Inside Crystal Eye, a cosmic digital experience combining astrology, tarot, numerology, readings, and an installable web-app direction."
+  },
+  {
+    "title": "Trusted Cash Loans: Making Financial Information Easier to Navigate",
+    "slug": "trusted-cash-loans",
+    "category": "Projects",
+    "url": "/blog/projects-and-tools/trusted-cash-loans/",
+    "description": "A project breakdown of Trusted Cash Loans, a financial-services information website focused on clarity, calculators, and accessible customer journeys."
+  },
+  {
+    "title": "Typing School: Turning Practice into an Interactive Learning Experience",
+    "slug": "typing-school",
+    "category": "Projects",
+    "url": "/blog/projects-and-tools/typing-school/",
+    "description": "How Typing School turns typing practice into a focused interactive learning experience with feedback, progress, and repetition."
+  },
+  {
+    "title": "Launchboard: A Productivity Project for Moving Ideas into Motion",
+    "slug": "launchboard",
+    "category": "Projects",
+    "url": "/blog/projects-and-tools/launchboard/",
+    "description": "A project story about Launchboard, an independent productivity concept for organizing work and turning ideas into clear next actions."
+  },
+  {
+    "title": "KIMIX: A Creative Technology Experiment for Audio and Digital Expression",
+    "slug": "kimix",
+    "category": "Projects",
+    "url": "/blog/projects-and-tools/kimix/",
+    "description": "A look at KIMIX, a digital audio and creative technology project exploring new workflows for sound, identity, and interactive media."
+  },
+  {
+    "title": "Badehaus X: Building a Privacy-Conscious Real-Time Community Application",
+    "slug": "badehaus-x",
+    "category": "Projects",
+    "url": "/blog/projects-and-tools/badehaus-x/",
+    "description": "A behind-the-build look at Badehaus X, a complex application involving authentication, real-time communication, backend infrastructure, and security testing."
+  },
+  {
+    "title": "CodexMaster: Turning AI-Assisted Development into a Repeatable System",
+    "slug": "codexmaster",
+    "category": "Projects",
+    "url": "/blog/projects-and-tools/codexmaster/",
+    "description": "How CodexMaster explores frameworks, workflows, prompts, and tooling for building software with AI while keeping engineering judgment in the loop."
+  },
+  {
+    "title": "QuickWoo and Multirow Product Creator: Simplifying WooCommerce Product Work",
+    "slug": "quickwoo",
+    "category": "Projects",
+    "url": "/blog/projects-and-tools/quickwoo/",
+    "description": "A project story about building practical WooCommerce tools that reduce repetitive product-entry work and make store operations easier to manage."
+  },
+  {
+    "title": "Red Door: The Repository Behind a Real-Time Application Build",
+    "slug": "red-door",
+    "category": "Projects",
+    "url": "/blog/projects-and-tools/red-door/",
+    "description": "A project note on Red Door, the repository associated with a real-time application build involving identity, communication, and operational detail."
+  },
+  {
+    "title": "Multirow Product Creator: A Free WooCommerce Plugin Built for Repetition",
+    "slug": "multirow-product-creator",
+    "category": "WordPress",
+    "url": "/blog/projects-and-tools/multirow-product-creator/",
+    "description": "A practical look at Multirow Product Creator, a free WooCommerce plugin for creating and managing product rows more efficiently."
+  },
+  {
+    "title": "RobbieCalvin.com: Building a Digital Ecosystem Instead of a Static Portfolio",
+    "slug": "robbiecalvin-digital-ecosystem",
+    "category": "Projects",
+    "url": "/blog/projects-and-tools/robbiecalvin-digital-ecosystem/",
+    "description": "The story behind RobbieCalvin.com, a personal digital ecosystem bringing together services, experiments, products, lessons, podcasts, and project work."
+  },
+  {
+    "title": "Cloudflare: The Edge Layer Behind Fast, Resilient Web Projects",
+    "slug": "cloudflare",
+    "category": "Tools & platforms",
+    "url": "/blog/projects-and-tools/cloudflare/",
+    "description": "A practical Robbie Calvin field note on Cloudflare: what it is useful for, where it fits in a digital workflow, and what to verify before relying on it."
+  },
+  {
+    "title": "Supabase: Postgres, Auth, Storage, and the Backend Building Blocks",
+    "slug": "supabase",
+    "category": "Tools & platforms",
+    "url": "/blog/projects-and-tools/supabase/",
+    "description": "A practical Robbie Calvin field note on Supabase: what it is useful for, where it fits in a digital workflow, and what to verify before relying on it."
+  },
+  {
+    "title": "Render: Turning Repositories into Deployable Services",
+    "slug": "render",
+    "category": "Tools & platforms",
+    "url": "/blog/projects-and-tools/render/",
+    "description": "A practical Robbie Calvin field note on Render: what it is useful for, where it fits in a digital workflow, and what to verify before relying on it."
+  },
+  {
+    "title": "Resend: Treating Transactional Email as Product Infrastructure",
+    "slug": "resend",
+    "category": "Tools & platforms",
+    "url": "/blog/projects-and-tools/resend/",
+    "description": "A practical Robbie Calvin field note on Resend: what it is useful for, where it fits in a digital workflow, and what to verify before relying on it."
+  },
+  {
+    "title": "Stripe: Designing Payment Flows Around Trust and State",
+    "slug": "stripe",
+    "category": "Tools & platforms",
+    "url": "/blog/projects-and-tools/stripe/",
+    "description": "A practical Robbie Calvin field note on Stripe: what it is useful for, where it fits in a digital workflow, and what to verify before relying on it."
+  },
+  {
+    "title": "Zapier: Connecting Small Automations to Larger Workflows",
+    "slug": "zapier",
+    "category": "Tools & platforms",
+    "url": "/blog/projects-and-tools/zapier/",
+    "description": "A practical Robbie Calvin field note on Zapier: what it is useful for, where it fits in a digital workflow, and what to verify before relying on it."
+  },
+  {
+    "title": "Make: Visual Automation for Branching Business Processes",
+    "slug": "make",
+    "category": "Tools & platforms",
+    "url": "/blog/projects-and-tools/make/",
+    "description": "A practical Robbie Calvin field note on Make: what it is useful for, where it fits in a digital workflow, and what to verify before relying on it."
+  },
+  {
+    "title": "Meta Business: Managing Social Distribution as a System",
+    "slug": "meta-business",
+    "category": "Tools & platforms",
+    "url": "/blog/projects-and-tools/meta-business/",
+    "description": "A practical Robbie Calvin field note on Meta Business: what it is useful for, where it fits in a digital workflow, and what to verify before relying on it."
+  },
+  {
+    "title": "Neon: Serverless Postgres for Modern Product Experiments",
+    "slug": "neon",
+    "category": "Tools & platforms",
+    "url": "/blog/projects-and-tools/neon/",
+    "description": "A practical Robbie Calvin field note on Neon: what it is useful for, where it fits in a digital workflow, and what to verify before relying on it."
+  },
+  {
+    "title": "Electron: Bringing Web Skills to Desktop Applications",
+    "slug": "electron",
+    "category": "Tools & platforms",
+    "url": "/blog/projects-and-tools/electron/",
+    "description": "A practical Robbie Calvin field note on Electron: what it is useful for, where it fits in a digital workflow, and what to verify before relying on it."
+  },
+  {
+    "title": "GitHub: The Collaboration Layer for Software Projects",
+    "slug": "github",
+    "category": "Tools & platforms",
+    "url": "/blog/projects-and-tools/github/",
+    "description": "A practical Robbie Calvin field note on GitHub: what it is useful for, where it fits in a digital workflow, and what to verify before relying on it."
+  },
+  {
+    "title": "GitHub Pages: A Simple Home for Static Applications",
+    "slug": "github-pages",
+    "category": "Tools & platforms",
+    "url": "/blog/projects-and-tools/github-pages/",
+    "description": "A practical Robbie Calvin field note on GitHub Pages: what it is useful for, where it fits in a digital workflow, and what to verify before relying on it."
+  },
+  {
+    "title": "ChatGPT: A General-Purpose Interface for Thinking and Making",
+    "slug": "chatgpt",
+    "category": "Tools & platforms",
+    "url": "/blog/projects-and-tools/chatgpt/",
+    "description": "A practical Robbie Calvin field note on ChatGPT: what it is useful for, where it fits in a digital workflow, and what to verify before relying on it."
+  },
+  {
+    "title": "Codex: AI-Assisted Software Work with Context and Verification",
+    "slug": "codex",
+    "category": "Tools & platforms",
+    "url": "/blog/projects-and-tools/codex/",
+    "description": "A practical Robbie Calvin field note on Codex: what it is useful for, where it fits in a digital workflow, and what to verify before relying on it."
+  },
+  {
+    "title": "Claude: Long-Context Reasoning and Careful Document Work",
+    "slug": "claude",
+    "category": "Tools & platforms",
+    "url": "/blog/projects-and-tools/claude/",
+    "description": "A practical Robbie Calvin field note on Claude: what it is useful for, where it fits in a digital workflow, and what to verify before relying on it."
+  },
+  {
+    "title": "Grok: Conversational Exploration and Current-Event Context",
+    "slug": "grok",
+    "category": "Tools & platforms",
+    "url": "/blog/projects-and-tools/grok/",
+    "description": "A practical Robbie Calvin field note on Grok: what it is useful for, where it fits in a digital workflow, and what to verify before relying on it."
+  },
+  {
+    "title": "Gemini: Multimodal AI for Research, Creation, and Product Work",
+    "slug": "gemini",
+    "category": "Tools & platforms",
+    "url": "/blog/projects-and-tools/gemini/",
+    "description": "A practical Robbie Calvin field note on Gemini: what it is useful for, where it fits in a digital workflow, and what to verify before relying on it."
+  },
+  {
+    "title": "Muse by Meta: Exploring Generative Creativity and Interactive Media",
+    "slug": "muse",
+    "category": "Tools & platforms",
+    "url": "/blog/projects-and-tools/muse/",
+    "description": "A practical Robbie Calvin field note on Muse by Meta: what it is useful for, where it fits in a digital workflow, and what to verify before relying on it."
+  }
+]

@@ -1,0 +1,64 @@
+AI Unlocked — Lesson 3: The AI Ecosystem (Jupiter/Robbie re-edit)
+=================================================================
+
+Hosts: Jupiter and Robbie
+Date: 29 Nov 2026
+Audio: ~/workspace/podcasts/the-ai-ecosystem-2026-11-29/the-ai-ecosystem-2026-11-29.mp3
+
+Full transcript — this is the episode script the audio was generated from, verbatim.
+
+Jupiter: Do I need six subscriptions just to get started?
+
+Robbie: Today we are exploring the ai ecosystem. We will work through the concepts, test them with examples, and finish with a challenge you can try yourself.
+
+Jupiter: Welcome to AI Unlocked: From Beginner to Builder, a Robbie Calvin Digital podcast. No technical background required.
+
+Jupiter: I'm Jupiter.
+
+Robbie: And I'm Robbie.
+
+Jupiter: What is a model versus a platform?
+
+Robbie: A model is the computational system producing outputs. A platform supplies the interface, tools, accounts and other features around it. Two platforms can use similar models yet offer different workflows.
+
+Jupiter: Choosing a platform is not just choosing a model.
+
+Jupiter: When should I use a general assistant?
+
+Robbie: Use one for flexible tasks such as explaining concepts, drafting and brainstorming. A specialized tool may be better for transcription, image editing or structured analysis. Test the actual deliverable.
+
+Jupiter: One Swiss Army knife does not replace every workshop tool.
+
+Jupiter: What about local models?
+
+Robbie: Some models have downloadable weights and can run on compatible hardware. Local execution may improve control over data, but licensing, hardware, security and maintenance still matter. Open weights do not automatically mean unrestricted use.
+
+Jupiter: Local is a deployment choice, not a magic privacy certificate.
+
+Jupiter: What are APIs and agents?
+
+Robbie: An API provides a defined way for software to communicate. An agent may use a model and tools to carry out multi-step tasks. Permissions and confirmation rules determine what it can actually do.
+
+Jupiter: A chat interface is not automatically an autonomous worker.
+
+Jupiter: Should I pay for a premium service?
+
+Robbie: Compare actual usage limits, supported inputs, tools, reliability and total cost. Features change, so check current documentation. Start with the smallest toolkit that meets your needs.
+
+Jupiter: Subscriptions are expenses, not collectibles.
+
+Jupiter: How do I evaluate a tool?
+
+Robbie: Use the same test task and criteria across candidates. Check factual accuracy, output format, time saved, privacy and accessibility. Keep a record of failures as well as successes.
+
+Jupiter: A flashy demo is not the same as repeatable performance.
+
+Robbie: Here is your builder’s challenge. Compare two available tools using the same fictional writing task. Record accuracy, usability, privacy settings and cost.
+
+Jupiter: Pause the episode while you try it. Keep a record of what you asked, what happened, and what you verified independently.
+
+Robbie: The aim is not to produce a perfect answer on the first attempt. It is to develop a repeatable way to evaluate and improve the result.
+
+Jupiter: Next time, we will explore What AI Can Do.
+
+Robbie: This has been AI Unlocked. Keep experimenting, keep checking, and keep building.

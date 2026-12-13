@@ -1,0 +1,117 @@
+{
+  "course_id": "C06",
+  "lesson_id": "L08",
+  "pass_percentage": 80,
+  "questions": [
+    {
+      "question": "What does Git track?",
+      "options": [
+        "Only remote files",
+        "Versioned snapshots of tracked files",
+        "Passwords automatically",
+        "Hosting invoices"
+      ],
+      "correct_index": 1,
+      "explanation": "Git records project history locally."
+    },
+    {
+      "question": "Which command inspects staged changes?",
+      "options": [
+        "git push",
+        "git clone",
+        "git diff --cached",
+        "git init"
+      ],
+      "correct_index": 2,
+      "explanation": "The cached diff shows what is staged."
+    },
+    {
+      "question": "Why create a feature branch?",
+      "options": [
+        "To isolate changes",
+        "To delete history",
+        "To bypass tests",
+        "To publish secrets"
+      ],
+      "correct_index": 0,
+      "explanation": "Branches isolate work from main."
+    },
+    {
+      "question": "What should a pull request contain?",
+      "options": [
+        "Only a title",
+        "Production tokens",
+        "Unrelated edits",
+        "Scope and test evidence"
+      ],
+      "correct_index": 3,
+      "explanation": "Reviewers need context and evidence."
+    },
+    {
+      "question": "What should you do with conflict markers?",
+      "options": [
+        "Commit them blindly",
+        "Resolve intended changes and test",
+        "Delete the repository",
+        "Force push main"
+      ],
+      "correct_index": 1,
+      "explanation": "Resolve conflicts deliberately and verify behavior."
+    },
+    {
+      "question": "What is an issue acceptance criterion?",
+      "options": [
+        "A measurable expected outcome",
+        "A password",
+        "A random branch name",
+        "A screenshot alone"
+      ],
+      "correct_index": 0,
+      "explanation": "Acceptance criteria define completion."
+    },
+    {
+      "question": "What does CI do?",
+      "options": [
+        "Guarantees no bugs",
+        "Replaces review",
+        "Runs configured checks",
+        "Automatically fixes every defect"
+      ],
+      "correct_index": 2,
+      "explanation": "CI executes configured checks."
+    },
+    {
+      "question": "What if a secret was committed?",
+      "options": [
+        "Ignore it",
+        "Rename it",
+        "Make the repo private only",
+        "Revoke or rotate it immediately"
+      ],
+      "correct_index": 3,
+      "explanation": "Exposed credentials may remain in history."
+    },
+    {
+      "question": "Which stable API change warrants a major version?",
+      "options": [
+        "Typo fix",
+        "Incompatible API change",
+        "Compatible patch",
+        "README update"
+      ],
+      "correct_index": 1,
+      "explanation": "Major versions signal incompatible API changes."
+    },
+    {
+      "question": "What is a tag?",
+      "options": [
+        "A reference to a commit",
+        "A deployed server",
+        "A test result",
+        "A secret"
+      ],
+      "correct_index": 0,
+      "explanation": "Tags identify particular revisions."
+    }
+  ]
+}
